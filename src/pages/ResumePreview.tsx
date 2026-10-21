@@ -29,7 +29,7 @@ const ResumePreview = () => {
   const activeResume = RESUME_URLS[layout];
 
   return (
-    <BackgroundManager showGrid showGradient gradientIntensity="low">
+    <BackgroundManager showGradient gradientIntensity="low">
       <div className="ans-flex ans-flex-col ans-w-full ans-min-h-[90vh] ans-py-6 ans-px-4">
         <motion.div
           initial={{ opacity: 0, y: -20 }}

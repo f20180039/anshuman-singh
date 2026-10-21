@@ -283,7 +283,7 @@ export default function Contact() {
   };
 
   return (
-    <BackgroundManager showGrid showGradient gradientIntensity="medium">
+    <BackgroundManager showGradient gradientIntensity="medium">
       <section
         id="contact"
         className="ans-mx-auto ans-w-full ans-max-w-5xl ans-px-4 ans-py-10 ans-text-th-fg sm:ans-py-14"

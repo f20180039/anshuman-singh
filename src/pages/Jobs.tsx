@@ -91,7 +91,7 @@ const Jobs = () => {
   }, [feed, regionFilter, remoteOnly, sponsorOnly]);
 
   return (
-    <BackgroundManager showGrid showGradient gradientIntensity="medium">
+    <BackgroundManager showGradient gradientIntensity="medium">
       <section className="ans-w-full ans-min-h-screen ans-py-xxlarge ans-px-6 sm:ans-px-12">
         <motion.div
           initial={{ opacity: 0, y: -20 }}

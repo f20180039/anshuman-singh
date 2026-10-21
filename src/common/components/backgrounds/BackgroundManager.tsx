@@ -1,19 +1,18 @@
 import { memo, ReactNode, Suspense, lazy, useEffect, useState } from "react";
-import GridPattern from "./GridPattern";
 import GradientOverlay from "./GradientOverlay";
 import DecorativeElements from "./DecorativeElements";
+import EnergyRibbons from "./EnergyRibbons";
 
-// three.js constellation lives in its own lazy chunk — only fetched when a page
+// three.js galaxy lives in its own lazy chunk — only fetched when a page
 // actually mounts an animated background, and only after first paint.
-const ParticleBackground = lazy(() => import("./ParticleBackground"));
+const GalaxyBackground = lazy(() => import("./GalaxyBackground"));
 
 interface BackgroundManagerProps {
   children: ReactNode;
-  showGrid?: boolean;
   showGradient?: boolean;
   showDecorative?: boolean;
-  /** Render the animated three.js constellation behind the page. */
-  showParticles?: boolean;
+  /** Render the animated three.js galaxy behind the page. */
+  showGalaxy?: boolean;
   gradientIntensity?: "low" | "medium" | "high";
 }
 
@@ -54,33 +53,38 @@ const useDeferredMount = (enabled: boolean, maxDelay = 1200): boolean => {
 
 /**
  * Manages background effects for pages
- * Coordinates grid patterns, gradients, decorative elements, and the optional
- * animated three.js constellation.
+ * Coordinates the gradient wash, the energy ribbons, decorative elements, and
+ * the three.js galaxy.
+ *
+ * Reduced motion still gets the galaxy — just a still frame of it. Dropping it
+ * entirely would leave those visitors with a bare gradient.
  */
 const BackgroundManager = memo(({
   children,
-  showGrid = true,
   showGradient = true,
   showDecorative = true,
-  showParticles = true,
+  showGalaxy = true,
   gradientIntensity = "low",
 }: BackgroundManagerProps) => {
   const allowMotion = useAllowMotion();
-  const particlesEnabled = showParticles && allowMotion;
-  const mountParticles = useDeferredMount(particlesEnabled);
+  const mountGalaxy = useDeferredMount(showGalaxy);
 
   return (
     <div className="ans-relative ans-isolate ans-min-h-full ans-w-full ans-overflow-hidden">
       <div className="ans-absolute ans-inset-0 ans-z-0 ans-pointer-events-none">
         {showGradient && <GradientOverlay intensity={gradientIntensity} />}
-        {particlesEnabled && mountParticles && (
-          <div className="ans-absolute ans-inset-0 ans-opacity-70">
+        {showDecorative && <EnergyRibbons animate={allowMotion} />}
+        {showGalaxy && mountGalaxy && (
+          // Fixed, not absolute: this container spans the whole scrollable page,
+          // so an absolutely positioned galaxy would centre itself at the middle
+          // of the document — usually below the fold. Pinned to the viewport it
+          // reads as a window onto space instead.
+          <div className="ans-fixed ans-inset-0">
             <Suspense fallback={null}>
-              <ParticleBackground />
+              <GalaxyBackground animate={allowMotion} />
             </Suspense>
           </div>
         )}
-        {showGrid && <GridPattern />}
         {showDecorative && <DecorativeElements />}
       </div>
       <div className="ans-relative ans-z-10">{children}</div>

@@ -40,7 +40,7 @@ const LegalPage = ({
   intro: string;
   children: ReactNode;
 }) => (
-  <BackgroundManager showGrid showGradient gradientIntensity="low">
+  <BackgroundManager showGradient gradientIntensity="low">
     <article className="ans-mx-auto ans-w-full ans-max-w-3xl ans-px-4 ans-py-10 ans-text-th-fg sm:ans-px-6 sm:ans-py-14">
       <h1 className="ans-text-5 ans-font-inter-3 ans-text-th-accent retro-glow sm:ans-text-6">
         {title}

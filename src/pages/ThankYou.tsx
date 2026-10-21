@@ -35,7 +35,7 @@ const ThankYou = () => {
   if (!submitted) return null;
 
   return (
-    <BackgroundManager showGrid showGradient gradientIntensity="medium">
+    <BackgroundManager showGradient gradientIntensity="medium">
       <section className="ans-mx-auto ans-flex ans-min-h-[70vh] ans-w-full ans-max-w-2xl ans-flex-col ans-items-center ans-justify-center ans-px-4 ans-py-12 ans-text-center ans-text-th-fg">
         <motion.div
           className="ans-grid ans-h-[5rem] ans-w-[5rem] ans-place-items-center ans-rounded-full ans-bg-th-success/15 ans-text-6 ans-text-th-success"

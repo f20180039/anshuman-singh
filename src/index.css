@@ -205,30 +205,6 @@ body {
   transform: translateY(-2px);
 }
 
-.cyber-grid {
-  background-image:
-    linear-gradient(rgb(var(--th-accent) / 0.14) 1px, transparent 1px),
-    linear-gradient(90deg, rgb(var(--th-accent) / 0.14) 1px, transparent 1px),
-    linear-gradient(rgb(var(--th-fg) / 0.06) 1px, transparent 1px),
-    linear-gradient(90deg, rgb(var(--th-fg) / 0.06) 1px, transparent 1px);
-  background-size: 128px 128px, 128px 128px, 32px 32px, 32px 32px;
-  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 8%, #000 86%, transparent);
-  mask-image: linear-gradient(to bottom, transparent, #000 8%, #000 86%, transparent);
-}
-
-.scanline-field {
-  background:
-    repeating-linear-gradient(
-      to bottom,
-      rgb(255 255 255 / 0.04) 0,
-      rgb(255 255 255 / 0.04) 1px,
-      transparent 1px,
-      transparent 7px
-    );
-  opacity: 0.22;
-  mix-blend-mode: overlay;
-}
-
 .aurora-field {
   background:
     radial-gradient(ellipse at 18% 18%, rgb(var(--th-swirl-a) / 0.36), transparent 34rem),

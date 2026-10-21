@@ -36,7 +36,7 @@ const NotFound = () => {
   const { pathname } = useLocation();
 
   return (
-    <BackgroundManager showGrid showGradient gradientIntensity="medium">
+    <BackgroundManager showGradient gradientIntensity="medium">
       <section className="ans-mx-auto ans-flex ans-min-h-[70vh] ans-w-full ans-max-w-3xl ans-flex-col ans-items-center ans-justify-center ans-px-4 ans-py-12 ans-text-center ans-text-th-fg">
         <motion.p
           className="ans-font-mario ans-text-7 ans-text-th-accent retro-glow sm:ans-text-9"

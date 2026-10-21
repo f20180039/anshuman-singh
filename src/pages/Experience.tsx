@@ -108,7 +108,7 @@ const Experience = () => {
   const { ref: titleRef, isInView: titleVisible } = useInView();
 
   return (
-    <BackgroundManager showGrid showGradient gradientIntensity="medium">
+    <BackgroundManager showGradient gradientIntensity="medium">
       <section className="ans-container ans-mx-auto ans-px-6 ans-py-xxlarge ans-text-th-fg ans-max-w-3xl">
         <h2
           ref={titleRef}

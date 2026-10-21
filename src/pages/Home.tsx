@@ -39,7 +39,7 @@ const Home = () => {
   };
 
   return (
-    <BackgroundManager showGrid showGradient gradientIntensity="medium">
+    <BackgroundManager showGradient gradientIntensity="medium">
       {/*
         Mobile-first single column, splitting into two only at lg. The previous
         sm:flex-row split at 640px, which squeezed both columns on tablets, and

@@ -49,7 +49,7 @@ const App = () => {
         <main
           id="main-content"
           tabIndex={-1}
-          className="ans-relative ans-flex-1 ans-p-4 ans-z-0 focus:ans-outline-none"
+          className="ans-relative ans-flex-1 backdrop:ans-z-0 focus:ans-outline-none"
         >
           <Suspense fallback={<RouteFallback />}>
             <Routes>
@@ -57,9 +57,15 @@ const App = () => {
               <Route path={EAPP_ROUTES.about} element={<About />} />
               <Route path={EAPP_ROUTES.experience} element={<Experience />} />
               <Route path={EAPP_ROUTES.projects} element={<Projects />} />
-              <Route path={EAPP_ROUTES.certificates} element={<Certificates />} />
+              <Route
+                path={EAPP_ROUTES.certificates}
+                element={<Certificates />}
+              />
               <Route path={EAPP_ROUTES.contact} element={<Contact />} />
-              <Route path={EAPP_ROUTES.resumePreview} element={<ResumePreview />} />
+              <Route
+                path={EAPP_ROUTES.resumePreview}
+                element={<ResumePreview />}
+              />
               <Route path={EAPP_ROUTES.test3d} element={<Test3D />} />
               <Route path={EAPP_ROUTES.jobs} element={<Jobs />} />
               <Route path={EAPP_ROUTES.thankYou} element={<ThankYou />} />
@@ -82,8 +88,14 @@ const App = () => {
 
         {/* AI Chat - lazy-loaded for better initial page performance */}
         <Suspense fallback={null}>
-          <AIChatButton onClick={() => setIsChatOpen(true)} isOpen={isChatOpen} />
-          <AIChatWindow isOpen={isChatOpen} onClose={() => setIsChatOpen(false)} />
+          <AIChatButton
+            onClick={() => setIsChatOpen(true)}
+            isOpen={isChatOpen}
+          />
+          <AIChatWindow
+            isOpen={isChatOpen}
+            onClose={() => setIsChatOpen(false)}
+          />
         </Suspense>
       </div>
     </Router>

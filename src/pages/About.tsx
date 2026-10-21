@@ -153,7 +153,7 @@ const Skills = () => (
 
 const About = () => {
   return (
-    <BackgroundManager showGrid showGradient gradientIntensity="medium">
+    <BackgroundManager showGradient gradientIntensity="medium">
       <section className="ans-container ans-mx-auto ans-px-6 ans-py-xxlarge ans-text-th-fg ans-max-w-4xl">
         <AboutMe />
         <Education />
