@@ -122,6 +122,16 @@
       "priority": 12
     },
     {
+      "id": "quiz-wizz",
+      "name": "Quiz Wizz (private tool)",
+      "one_liner": "A practice aid for quiz pages that render as images: on-device OCR reads the question, a ranked set of AI models answers it with two-model agreement, and a shared cache remembers past answers. Shared privately with a small group (v1.4.3), not published.",
+      "stage": "live",
+      "percent_done": 95,
+      "last_activity": "2026-11-11",
+      "next_step": "Check the per-quiz topic and time capture added in 1.4.3 on a real quiz; after that, repairs only.",
+      "priority": 14
+    },
+    {
       "id": "toodler",
       "name": "Toodler (admissions workflow builder prototype)",
       "one_liner": "A clickable prototype of a school-admissions workflow builder, backed by written product research and a decision log.",
