@@ -1,5 +1,8 @@
 import { motion } from "framer-motion";
+import { FaArrowRight } from "react-icons/fa";
+import { Link } from "react-router-dom";
 import BackgroundManager from "../common/components/backgrounds/BackgroundManager";
+import { EAPP_ROUTES } from "../common/constants";
 import { PROJECTS, type Project } from "../data/projects";
 import ProjectCard from "../features/projects/ProjectCard";
 
@@ -49,6 +52,13 @@ export default function Projects() {
         >
           Browse My Recent Projects
         </motion.p>
+        <Link
+          to={EAPP_ROUTES.progress}
+          className="ans-inline-flex ans-items-center ans-gap-2 ans-self-center ans-rounded ans-text-2 ans-text-th-accent ans-underline-offset-4 hover:ans-underline focus-visible:ans-outline focus-visible:ans-outline-2 focus-visible:ans-outline-offset-4 focus-visible:ans-outline-th-accent"
+        >
+          What I&apos;m building now
+          <FaArrowRight aria-hidden="true" />
+        </Link>
         <ProjectSection
           heading="Recent work"
           projects={recentWork}

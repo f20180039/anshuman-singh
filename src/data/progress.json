@@ -1,0 +1,165 @@
+{
+  "generated": "2026-12-14",
+  "projects": [
+    {
+      "id": "shaanti",
+      "name": "Shaanti: Per-App Firewall",
+      "one_liner": "An Android app that takes the apps you choose offline for a timed session or on a schedule, while everything else keeps working.",
+      "stage": "live",
+      "percent_done": 92,
+      "last_activity": "2026-12-13",
+      "next_step": "Get version 1.5 through Play review, confirm a real purchase works, and replace the store screenshots so they match the firewall listing.",
+      "priority": 1
+    },
+    {
+      "id": "honestattempt",
+      "name": "HonestAttempt",
+      "one_liner": "A free web app that turns a question-paper PDF into a strict, timed mock exam in your browser, with no sign-up and nothing leaving your device.",
+      "stage": "paused",
+      "percent_done": 90,
+      "last_activity": "2026-12-14",
+      "next_step": "Sit a full paper end to end in the app, fix what that finds, then add ready-made exam presets.",
+      "priority": 2
+    },
+    {
+      "id": "taxmitra",
+      "name": "TaxMitra",
+      "one_liner": "A tax assistant for salaried Indians that reads your documents, finds every legal saving with its rupee value, and prepares your ITR-1 or ITR-2.",
+      "stage": "building",
+      "percent_done": 65,
+      "last_activity": "2026-12-08",
+      "next_step": "File one real return with it, get a chartered accountant to review the rules, then let a few friends try the advice before the January to March proof season.",
+      "priority": 3
+    },
+    {
+      "id": "solarfile-reels",
+      "name": "SolarFile Reels",
+      "one_liner": "A local pipeline and review studio that turns a topic into a captioned vertical short video for a space-weather channel.",
+      "stage": "building",
+      "percent_done": 70,
+      "last_activity": "2026-11-08",
+      "next_step": "Publish the first batch of fact-checked reels made with NASA footage and measure retention.",
+      "priority": 4
+    },
+    {
+      "id": "cleanmytv",
+      "name": "PruneTV",
+      "one_liner": "An Android TV app that turns off pre-installed apps you don't use, with every change reversible, using only the TV remote.",
+      "stage": "building",
+      "percent_done": 70,
+      "last_activity": "2026-12-14",
+      "next_step": "Freeze the feature list, test the cleaner on a real Android TV, and release a first build with its source code.",
+      "priority": 5
+    },
+    {
+      "id": "yojana-saathi",
+      "name": "Yojana Saathi",
+      "one_liner": "A Hindi and English website that checks which government business loan schemes you fit and prepares a bank-ready project report.",
+      "stage": "prd",
+      "percent_done": 10,
+      "last_activity": "2026-12-08",
+      "next_step": "Test demand by hand: prepare ten project reports for real applicants and talk to two Common Service Centres before writing any code.",
+      "priority": 6
+    },
+    {
+      "id": "ghar-hisab",
+      "name": "Ghar Hisab",
+      "one_liner": "An idea for a household app that turns grocery and food delivery invoices into item-level spending, pantry and bill-split views.",
+      "stage": "prd",
+      "percent_done": 5,
+      "last_activity": "2026-12-14",
+      "next_step": "Check ten friends' invoices by hand to see whether at least five would want the app before anything is built.",
+      "priority": 7
+    },
+    {
+      "id": "mangaka-hue",
+      "name": "MangakaHue",
+      "one_liner": "AI manga colourisation that keeps the artist's original line art and lettering, with consistent character colours across a series.",
+      "stage": "paused",
+      "percent_done": 60,
+      "last_activity": "2026-10-03",
+      "next_step": "Decide whether to deploy the read-only public reader or keep the work as a portfolio case study.",
+      "priority": 8
+    },
+    {
+      "id": "satya-aahar",
+      "name": "Satya Aahar",
+      "one_liner": "A packaged-food label scanner for India that reads a photo of the pack and shows high sugar, salt and fat warnings, additives and allergy flags in English and Hindi.",
+      "stage": "building",
+      "percent_done": 40,
+      "last_activity": "2026-10-15",
+      "next_step": "Measure how accurately the label reader works on 30 real packets, then decide whether to ship a single small channel or stop.",
+      "priority": 9
+    },
+    {
+      "id": "titanforge-site",
+      "name": "TITANFORGE site",
+      "one_liner": "A minimal studio landing page that also hosts the in-app developer-messages feed for the studio's apps.",
+      "stage": "live",
+      "percent_done": 60,
+      "last_activity": "2026-11-27",
+      "next_step": "Put the folder under version control and add an app list with privacy and support links.",
+      "priority": 10
+    },
+    {
+      "id": "anshuman-singh",
+      "name": "Portfolio site",
+      "one_liner": "Personal portfolio site with project case studies, an in-browser resume and a recruiter chat assistant.",
+      "stage": "live",
+      "percent_done": 90,
+      "last_activity": "2026-11-25",
+      "next_step": "Redeploy the chat backend so it knows the newest case studies, and finish the wording pass.",
+      "priority": 11
+    },
+    {
+      "id": "latex-resume-builder",
+      "name": "LaTeX resume builder",
+      "one_liner": "A modular XeLaTeX resume with role-specific variants that builds in CI and syncs the PDF to the portfolio site.",
+      "stage": "live",
+      "percent_done": 85,
+      "last_activity": "2026-11-24",
+      "next_step": "Finish the resume refresh: summary line, regrouped skills and work achievements.",
+      "priority": 12
+    },
+    {
+      "id": "toodler",
+      "name": "Toodler (admissions workflow builder prototype)",
+      "one_liner": "A clickable prototype of a school-admissions workflow builder, backed by written product research and a decision log.",
+      "stage": "paused",
+      "percent_done": 95,
+      "last_activity": "2026-09-02",
+      "next_step": "Decide whether the stashed Round 3 solution design is still needed, then commit or discard it.",
+      "priority": 15
+    },
+    {
+      "id": "job-autofill-extension",
+      "name": "Fast Apply (job autofill extension)",
+      "one_liner": "A Chrome extension that fills job-application forms from a saved profile and drafts cover letters, always leaving review and submit to the user.",
+      "stage": "paused",
+      "percent_done": 70,
+      "last_activity": "2026-08-01",
+      "next_step": "Commit the two changed files and keep using it personally; no product work planned.",
+      "priority": 16
+    },
+    {
+      "id": "multiplayer-game-server",
+      "name": "Multiplayer game hub",
+      "one_liner": "A real-time multiplayer game hub with rooms, chat, guest or Google sign-in and two party games, built on Socket.IO and Redis.",
+      "stage": "paused",
+      "percent_done": 70,
+      "last_activity": "2026-05-11",
+      "next_step": "Commit the pending documentation changes in the parent repo and both submodules so the work is not lost.",
+      "priority": 17
+    },
+    {
+      "id": "conflict-mayhem",
+      "name": "Crashing Productions (Conflict-Mayhem)",
+      "one_liner": "A browser multiplayer card game with room codes and spectators, themed around software teams and production outages.",
+      "stage": "live",
+      "percent_done": 90,
+      "last_activity": "2026-05-11",
+      "next_step": "No work planned; keep the hosted demo running for the portfolio.",
+      "priority": 18
+    }
+  ]
+}

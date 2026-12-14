@@ -16,6 +16,7 @@ const About = lazy(() => import("./pages/About"));
 const Experience = lazy(() => import("./pages/Experience"));
 const Projects = lazy(() => import("./pages/Projects"));
 const CaseStudy = lazy(() => import("./pages/CaseStudy"));
+const Progress = lazy(() => import("./pages/Progress"));
 const Certificates = lazy(() => import("./pages/Certificates"));
 const Contact = lazy(() => import("./pages/Contact"));
 const ResumePreview = lazy(() => import("./pages/ResumePreview"));
@@ -59,6 +60,7 @@ const App = () => {
               <Route path={EAPP_ROUTES.experience} element={<Experience />} />
               <Route path={EAPP_ROUTES.projects} element={<Projects />} />
               <Route path={EAPP_ROUTES.caseStudy} element={<CaseStudy />} />
+              <Route path={EAPP_ROUTES.progress} element={<Progress />} />
               <Route
                 path={EAPP_ROUTES.certificates}
                 element={<Certificates />}

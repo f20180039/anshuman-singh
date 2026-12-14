@@ -53,6 +53,33 @@ describe("App deep links", () => {
     ).toHaveAttribute("aria-current", "page");
   });
 
+  it("renders the progress page at /anshuman-singh/progress", async () => {
+    window.history.pushState({}, "", "/anshuman-singh/progress");
+    render(<App />);
+
+    expect(
+      await screen.findByRole(
+        "heading",
+        { level: 1, name: "What I'm building" },
+        { timeout: 5000 },
+      ),
+    ).toBeInTheDocument();
+    expect(document.title).toBe(
+      "What I'm building — Side-project progress | Anshuman Singh",
+    );
+    expect(
+      document.head.querySelector('link[rel="canonical"]'),
+    ).toHaveAttribute(
+      "href",
+      "https://f20180039.github.io/anshuman-singh/progress",
+    );
+    // Reachable from the footer on every page.
+    const footer = screen.getByRole("contentinfo");
+    expect(
+      within(footer).getByRole("link", { name: "What I'm building" }),
+    ).toHaveAttribute("href", "/anshuman-singh/progress");
+  });
+
   it("renders the 404 page for an unknown case-study slug", async () => {
     window.history.pushState({}, "", "/anshuman-singh/projects/nope");
     render(<App />);

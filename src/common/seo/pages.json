@@ -122,6 +122,14 @@
       "changefreq": "monthly"
     },
     {
+      "path": "/progress",
+      "title": "What I'm building — Side-project progress | Anshuman Singh",
+      "description": "The side projects Anshuman Singh is building now: what each one does, its stage, how far along it is and the next step, most important first.",
+      "indexable": true,
+      "priority": 0.7,
+      "changefreq": "weekly"
+    },
+    {
       "path": "/certificates",
       "title": "Certificates & Credentials | Anshuman Singh",
       "description": "Verified courses and certifications in frontend engineering, JavaScript, React and web development completed by Anshuman Singh.",

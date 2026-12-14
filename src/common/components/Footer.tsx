@@ -7,8 +7,8 @@ import {
   C_LOCATION,
   C_LOCATION_LINE,
   C_MY_MAIL,
+  EXPLORE_LINKS,
   LEGAL_LINKS,
-  NAV_LINKS,
 } from "../constants";
 import { isAnalyticsConfigured } from "../analytics/analytics";
 import { openCookiePreferences } from "../analytics/consent";
@@ -56,7 +56,7 @@ export default function Footer() {
             Explore
           </p>
           <ul className="ans-mt-3 ans-grid ans-grid-cols-2 ans-gap-x-4 ans-gap-y-2">
-            {NAV_LINKS.map(({ name, path }) => (
+            {EXPLORE_LINKS.map(({ name, path }) => (
               <li key={path}>
                 <Link
                   to={path}

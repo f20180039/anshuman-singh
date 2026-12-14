@@ -5,6 +5,7 @@ export const EAPP_ROUTES = {
   about: "/about",
   experience: "/experience",
   projects: "/projects",
+  progress: "/progress",
   /** Route pattern; build a concrete path with `caseStudyPath(slug)`. */
   caseStudy: "/projects/:slug",
   certificates: "/certificates",
@@ -27,6 +28,15 @@ export const NAV_LINKS = [
   { name: "Projects", path: EAPP_ROUTES.projects },
   { name: "Certificates", path: EAPP_ROUTES.certificates },
   { name: "Contact", path: EAPP_ROUTES.contact },
+];
+
+/**
+ * Footer "Explore" list: the header nav plus pages that are worth finding but
+ * not worth a slot in the already-full top bar.
+ */
+export const EXPLORE_LINKS = [
+  ...NAV_LINKS,
+  { name: "What I'm building", path: EAPP_ROUTES.progress },
 ];
 
 export const LEGAL_LINKS = [
