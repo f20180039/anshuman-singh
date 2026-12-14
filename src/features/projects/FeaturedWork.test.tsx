@@ -56,7 +56,7 @@ describe("FeaturedWork", () => {
       ),
     ).toBeInTheDocument();
     expect(
-      within(shaanti).getByText("Play Store release pending"),
+      within(shaanti).getByText("Live on Google Play"),
     ).toBeInTheDocument();
 
     // Either a real screenshot (decorative inside the link, so the link's

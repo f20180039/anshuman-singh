@@ -187,7 +187,7 @@ export const PROJECTS: Project[] = [
         href: "https://www.youtube.com/watch?v=b3z-wqRHSsA",
       },
     ],
-    status: { kind: "in-progress", label: "Play Store release pending" },
+    status: { kind: "live", label: "Live on Google Play" },
     caseStudy: {
       problem:
         "Airplane mode takes the whole phone offline when what you usually want is to lose one or two apps for a while. Shaanti cuts the internet for only the apps you pick, for a timed session, and leaves everything else working.",
@@ -337,7 +337,7 @@ export const PROJECTS: Project[] = [
     tech: [SiNextdotjs, SiSupabase, SiPostgresql],
     repo: { visibility: "private" },
     links: [],
-    status: { kind: "in-progress", label: "Closed beta soon" },
+    status: { kind: "in-progress", label: "On hold" },
     caseStudy: {
       problem:
         "Colourising manga with a generic image model tends to repaint the page and lose the line work that makes it the artist's. MangakaHue colourises while keeping the original line art, and takes colour clues from the speech-bubble text instead of guessing.",
@@ -577,7 +577,7 @@ export const PROJECTS: Project[] = [
     tagline:
       "Chrome MV3 extension: OCR on canvas-rendered questions, multi-model consensus answers",
     description:
-      "A practice aid for quiz pages that render as canvas: Tesseract OCR reads the question, a ranked queue of LLMs answers it with two-model consensus voting, and a shared Upstash Redis cache remembers what has already been answered. v1.3.2, shared privately.",
+      "A practice aid for quiz pages that render as canvas: Tesseract OCR reads the question, a ranked queue of LLMs answers it with two-model consensus voting, and a shared Upstash Redis cache remembers what has already been answered. v1.4.3, shared privately.",
     // Store promo tile; the extension has no capturable UI of its own, so
     // there is no gallery.
     image: {
@@ -589,7 +589,7 @@ export const PROJECTS: Project[] = [
     tech: [SiGooglechrome, SiGooglegemini, SiUpstash],
     repo: { visibility: "private" },
     links: [],
-    status: { kind: "build", label: "Private release (v1.3.2)" },
+    status: { kind: "build", label: "Private release (v1.4.3)" },
     caseStudy: {
       problem:
         "Quiz pages drawn on a canvas expose no selectable text, so ordinary study tools cannot read them. Quiz Wizz works from the pixels: Tesseract OCR extracts the question, a ranked queue of models answers it, and two-model consensus voting decides what to show.",
@@ -611,7 +611,7 @@ export const PROJECTS: Project[] = [
         "No-dependency build: the extension ships as plain files with no bundler or framework, which keeps it small and auditable.",
       ],
       numbers: [
-        "v1.3.2, shared privately",
+        "v1.4.3, shared privately",
         "4 LLM providers in the ranked queue",
         "2-model consensus",
       ],
@@ -635,7 +635,7 @@ export const PROJECTS: Project[] = [
     tech: [SiNextdotjs, SiTypescript, SiTailwindcss],
     repo: { visibility: "private" },
     links: [{ label: "Live app", href: "https://honestattempt.vercel.app" }],
-    status: { kind: "live", label: "Live, in active development" },
+    status: { kind: "live", label: "Live, development on hold" },
     caseStudy: {
       problem:
         "Practising from a previous-year paper PDF makes it easy to fool yourself by accident: the answers and solutions are often printed on the page, the clock is whatever you decide, and nothing stops you going back. The real online exam is strict about all of that. HonestAttempt turns the PDF into a practice exam that runs like the real one, so the score is one you earned. It was built first for RBI Grade B prep and works for other exams.",

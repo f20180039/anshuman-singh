@@ -42,7 +42,7 @@ describe("ProjectCard", () => {
 
     expect(screen.queryByRole("link", { name: /GitHub/ })).toBeNull();
     expect(screen.getByText("Private code")).toBeInTheDocument();
-    expect(screen.getByText("Play Store release pending")).toBeInTheDocument();
+    expect(screen.getByText("Live on Google Play")).toBeInTheDocument();
   });
 
   it("public card shows GitHub link with safe rel in a centred row", () => {

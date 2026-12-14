@@ -100,7 +100,7 @@ describe("chat knowledge of the case studies", () => {
   it.each(COPIES)(
     "%s uses the case studies' status labels and credits",
     (_label, copy) => {
-      expect(copy).toMatch(/Play Store release pending/);
+      expect(copy).toMatch(/live on Google Play/i);
       expect(copy).toMatch(/Built with a teammate/i);
       expect(copy).toMatch(
         /Seeded from a friend's open-source reels-generator/i,

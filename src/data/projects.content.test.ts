@@ -32,20 +32,21 @@ const PRIVATE_SLUGS = [
 
 /** Case studies whose product is genuinely live; every other one must not say so. */
 const LIVE_SLUGS = new Set<string>([
+  "shaanti",
   "toodler",
   "honestattempt",
   "azentio-portal",
 ]);
 
 const STATUS_LABELS: Record<(typeof CASE_STUDY_SLUGS)[number], string> = {
-  shaanti: "Play Store release pending",
+  shaanti: "Live on Google Play",
   "satya-aahar": "In development",
-  mangakahue: "Closed beta soon",
+  mangakahue: "On hold",
   "solarfile-reels": "In development",
   "signal-desk": "Hackathon build",
   toodler: "Live prototype",
-  "quiz-wizz": "Private release (v1.3.2)",
-  honestattempt: "Live, in active development",
+  "quiz-wizz": "Private release (v1.4.3)",
+  honestattempt: "Live, development on hold",
   taxmitra: "In development",
   "azentio-portal": "Hackathon build, live",
   "azentio-csm-voice": "Hackathon build",

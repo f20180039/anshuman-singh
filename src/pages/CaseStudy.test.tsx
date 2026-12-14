@@ -80,7 +80,7 @@ describe("CaseStudy page", () => {
 
     expect(screen.getByText("Private code")).toBeInTheDocument();
     expect(screen.queryByRole("link", { name: /GitHub/ })).toBeNull();
-    expect(screen.getByText("Play Store release pending")).toBeInTheDocument();
+    expect(screen.getByText("Live on Google Play")).toBeInTheDocument();
 
     for (const [name, href] of [
       ["Website", "https://shaanti.pages.dev"],
@@ -115,7 +115,7 @@ describe("CaseStudy page", () => {
     ).toBeInTheDocument();
     expect(screen.getByText("Private code")).toBeInTheDocument();
     expect(screen.queryByRole("link", { name: /GitHub/ })).toBeNull();
-    expect(screen.getByText("Live, in active development")).toBeInTheDocument();
+    expect(screen.getByText("Live, development on hold")).toBeInTheDocument();
 
     const live = screen.getByRole("link", { name: /Live app/ });
     expect(live).toHaveAttribute("href", "https://honestattempt.vercel.app");
