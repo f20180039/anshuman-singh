@@ -98,7 +98,7 @@
       "stage": "live",
       "percent_done": 60,
       "last_activity": "2026-11-27",
-      "next_step": "Put the folder under version control and add an app list with privacy and support links.",
+      "next_step": "Add the app list with privacy and support links for each published app.",
       "priority": 10
     },
     {
@@ -128,7 +128,7 @@
       "stage": "paused",
       "percent_done": 95,
       "last_activity": "2026-09-02",
-      "next_step": "Decide whether the stashed Round 3 solution design is still needed, then commit or discard it.",
+      "next_step": "Complete as a prototype and case study; no further work planned.",
       "priority": 15
     },
     {
@@ -138,7 +138,7 @@
       "stage": "paused",
       "percent_done": 70,
       "last_activity": "2026-08-01",
-      "next_step": "Commit the two changed files and keep using it personally; no product work planned.",
+      "next_step": "Used personally for job applications; no product work planned.",
       "priority": 16
     },
     {
@@ -148,12 +148,12 @@
       "stage": "paused",
       "percent_done": 70,
       "last_activity": "2026-05-11",
-      "next_step": "Commit the pending documentation changes in the parent repo and both submodules so the work is not lost.",
+      "next_step": "Feature-complete as a real-time systems exercise; no further work planned.",
       "priority": 17
     },
     {
       "id": "conflict-mayhem",
-      "name": "Crashing Productions (Conflict-Mayhem)",
+      "name": "Exploding Production Game",
       "one_liner": "A browser multiplayer card game with room codes and spectators, themed around software teams and production outages.",
       "stage": "live",
       "percent_done": 90,
