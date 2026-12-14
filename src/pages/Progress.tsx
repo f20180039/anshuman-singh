@@ -32,7 +32,7 @@ function StageBadge({ stage }: { stage: ProgressStage }) {
   const { label, classes } = STAGES[stage];
   return (
     <span
-      className={`ans-inline-flex ans-items-center ans-rounded-full ans-px-3 ans-py-1 ans-text-xs ans-font-inter-1 ${classes}`}
+      className={`ans-inline-flex ans-shrink-0 ans-items-center ans-rounded-full ans-px-2.5 ans-py-0.5 ans-text-0 ans-font-inter-2 ${classes}`}
     >
       {label}
     </span>
@@ -41,68 +41,101 @@ function StageBadge({ stage }: { stage: ProgressStage }) {
 
 function PercentBar({ name, percent }: { name: string; percent: number }) {
   return (
-    <div className="ans-flex ans-items-center ans-gap-3">
+    <div className="ans-flex ans-flex-col ans-gap-1.5">
+      <div className="ans-flex ans-items-baseline ans-gap-1.5">
+        <span className="ans-text-6 ans-font-inter-3 ans-leading-7 ans-tabular-nums ans-text-th-accent">
+          {percent}%
+        </span>
+        <span className="ans-text-0 ans-text-th-muted-fg">complete</span>
+      </div>
       <div
         role="progressbar"
         aria-label={`${name} progress`}
         aria-valuemin={0}
         aria-valuemax={100}
         aria-valuenow={percent}
-        className="ans-h-2 ans-flex-1 ans-overflow-hidden ans-rounded-full ans-bg-th-muted"
+        className="ans-h-1.5 ans-w-full ans-overflow-hidden ans-rounded-full ans-bg-th-muted"
       >
         <div
           className="ans-h-full ans-rounded-full ans-bg-th-accent"
           style={{ width: `${percent}%` }}
         />
       </div>
-      <span className="ans-w-12 ans-text-right ans-text-1 ans-tabular-nums ans-text-th-secondary-fg">
-        {percent}%
-      </span>
     </div>
   );
 }
 
 function ProgressCard({ project }: { project: ProgressProject }) {
   return (
-    <article className="ans-flex ans-flex-col ans-gap-3 ans-rounded-lg ans-border ans-border-th-border/40 ans-bg-th-surface/80 ans-p-5 ans-shadow-md ans-backdrop-blur-sm">
-      <div className="ans-flex ans-flex-wrap ans-items-center ans-justify-between ans-gap-2">
-        <h2 className="ans-text-4 ans-font-inter-2 ans-text-th-fg">
+    <article className="ans-flex ans-h-full ans-flex-col ans-gap-4 ans-rounded-lg ans-border ans-border-th-border/40 ans-bg-th-surface/80 ans-p-5 ans-shadow-md ans-backdrop-blur-sm ans-transition-colors hover:ans-border-th-accent/50">
+      <header className="ans-flex ans-items-start ans-justify-between ans-gap-3">
+        <h2 className="ans-text-3 ans-font-inter-3 ans-leading-9 ans-text-th-fg">
           {project.name}
         </h2>
         <StageBadge stage={project.stage} />
-      </div>
-      <p className="ans-text-2 ans-leading-relaxed ans-text-th-secondary-fg">
+      </header>
+      <PercentBar name={project.name} percent={project.percent_done} />
+      <p className="ans-text-1 ans-leading-10 ans-text-th-secondary-fg">
         {project.one_liner}
       </p>
-      <PercentBar name={project.name} percent={project.percent_done} />
-      <dl className="ans-grid ans-gap-1 ans-text-1 ans-text-th-secondary-fg sm:ans-grid-cols-[auto_1fr] sm:ans-gap-x-4">
-        <dt className="ans-font-inter-2 ans-text-th-muted-fg">Next</dt>
-        <dd className="ans-leading-relaxed">{project.next_step}</dd>
-        <dt className="ans-font-inter-2 ans-text-th-muted-fg">Last updated</dt>
-        <dd>
+      <div className="ans-mt-auto ans-flex ans-flex-col ans-gap-1 ans-border-t ans-border-th-border/30 ans-pt-3">
+        <span className="ans-text-0 ans-font-inter-2 ans-uppercase ans-text-th-muted-fg">
+          Next
+        </span>
+        <p className="ans-text-1 ans-leading-10 ans-text-th-fg">
+          {project.next_step}
+        </p>
+        <p className="ans-mt-1 ans-text-0 ans-text-th-muted-fg">
+          Updated{" "}
           <time dateTime={project.last_activity}>
             {formatProgressDate(project.last_activity)}
           </time>
-        </dd>
-      </dl>
+        </p>
+      </div>
     </article>
+  );
+}
+
+/** Count of projects per stage, in the order the stages are defined. */
+function StageSummary({ projects }: { projects: ProgressProject[] }) {
+  const counts = (Object.keys(STAGES) as ProgressStage[])
+    .map((stage) => ({
+      stage,
+      count: projects.filter((p) => p.stage === stage).length,
+    }))
+    .filter(({ count }) => count > 0);
+  return (
+    <ul
+      aria-label="Projects by stage"
+      className="ans-flex ans-list-none ans-flex-wrap ans-gap-2"
+    >
+      {counts.map(({ stage, count }) => (
+        <li
+          key={stage}
+          className="ans-flex ans-items-center ans-gap-2 ans-rounded-full ans-border ans-border-th-border/40 ans-bg-th-surface/60 ans-py-1 ans-pl-1 ans-pr-3 ans-text-1 ans-text-th-secondary-fg"
+        >
+          <StageBadge stage={stage} />
+          <span className="ans-tabular-nums">{count}</span>
+        </li>
+      ))}
+    </ul>
   );
 }
 
 /** The page body, independent of the data module so tests can pass fixtures. */
 export function ProgressList({ data }: { data: ProgressData }) {
   return (
-    <section className="ans-mx-auto ans-flex ans-w-full ans-max-w-3xl ans-flex-col ans-gap-8 ans-px-4 ans-py-10 ans-text-th-fg sm:ans-px-6 sm:ans-py-14">
+    <section className="ans-mx-auto ans-flex ans-w-full ans-max-w-7xl ans-flex-col ans-gap-8 ans-px-4 ans-py-10 ans-text-th-fg sm:ans-px-6 sm:ans-py-14">
       <motion.header
         className="ans-flex ans-flex-col ans-gap-3"
         initial={{ opacity: 0, y: 16 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.4 }}
       >
-        <h1 className="ans-text-5 ans-font-inter-3 ans-text-th-accent retro-glow sm:ans-text-6">
+        <h1 className="ans-text-6 ans-font-inter-3 ans-text-th-accent retro-glow sm:ans-text-7">
           What I&apos;m building
         </h1>
-        <p className="ans-text-3 ans-leading-relaxed ans-text-th-secondary-fg">
+        <p className="ans-max-w-3xl ans-text-3 ans-leading-8 ans-text-th-secondary-fg">
           The side projects I&apos;m working on outside my day job, most
           important first, with how far along each one is and what comes next.
         </p>
@@ -112,12 +145,15 @@ export function ProgressList({ data }: { data: ProgressData }) {
             {formatProgressDate(data.generated)}
           </time>
         </p>
+        {data.projects.length > 0 && (
+          <StageSummary projects={data.projects} />
+        )}
       </motion.header>
 
       {data.projects.length > 0 ? (
         <ol
           role="list"
-          className="ans-flex ans-list-none ans-flex-col ans-gap-5"
+          className="ans-grid ans-list-none ans-grid-cols-1 ans-gap-5 sm:ans-grid-cols-2 lg:ans-grid-cols-3 xl:ans-grid-cols-4"
         >
           {data.projects.map((project) => (
             <li key={project.id}>
