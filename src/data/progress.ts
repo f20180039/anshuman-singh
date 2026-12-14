@@ -17,6 +17,7 @@ export const PROGRESS_STAGES = [
   "building",
   "beta",
   "live",
+  "done",
   "paused",
 ] as const;
 

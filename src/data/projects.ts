@@ -930,7 +930,7 @@ export const PROJECTS: Project[] = [
     title: "Snapgram",
     tagline: "Full-stack Instagram clone",
     description:
-      "Full-stack Instagram clone with authentication, posts, likes, comments, and real-time updates.",
+      "Full-stack Instagram-style app built from a tutorial: authentication, posts, likes, saves, explore with search, and profiles.",
     image: {
       src: SnapgramImage,
       alt: "Snapgram login screen beside a collage of user posts from the feed",

@@ -162,7 +162,7 @@ Birla Institute of Technology and Science (BITS), Pilani - 2022
 11. **CSM Voice Agent** - Customer-service voice agent for a bank, built by a team for problem #05 at Azentio.ai Build Labs; I owned the voice pipeline and hardened the system-of-record API. Callers speak English, Kannada or Hindi over the browser microphone, uploaded recordings or an optional phone call (Pipecat, Groq Whisper speech-to-text, Edge-TTS); the agent verifies them by mobile number and date of birth before sharing any record, answers only from what its tools retrieved from a bank simulator, raises service requests, complaints, routed queries and escalations with references, and every call lands on an operator desk with its transcript, intents and tool trace, backed by a system of record with a hash-chained audit log and a review queue. FastAPI, SQLite, React 18 + Vite; synthetic data only. Status: Hackathon build. Code: https://github.com/f20180039/azentio-csm
 12. **Portfolio** - React + TypeScript portfolio with a 3D hero (React Three Fiber), an AI chat assistant, and an automated CI pipeline that syncs the resume PDF
 13. **Multiplayer Game Hub** - Real-time multiplayer platform with WebSocket-driven game rooms and bi-directional state sync
-14. **Snapgram** - Full-stack social app with authentication, posts, likes, comments, and real-time feed updates (React, Tailwind, Appwrite)
+14. **Snapgram** - Full-stack Instagram-style app built from a tutorial: authentication, posts, likes, saves, explore with search, and profiles (React, Tailwind, Appwrite)
 
 ## Interests
 

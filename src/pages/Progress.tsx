@@ -25,6 +25,7 @@ const STAGES: Record<ProgressStage, { label: string; classes: string }> = {
   },
   beta: { label: "Beta", classes: "ans-bg-th-warning/15 ans-text-th-warning" },
   live: { label: "Live", classes: "ans-bg-th-success/15 ans-text-th-success" },
+  done: { label: "Done", classes: "ans-bg-th-accent-subtle ans-text-th-accent" },
   paused: { label: "Paused", classes: "ans-bg-th-muted ans-text-th-muted-fg" },
 };
 

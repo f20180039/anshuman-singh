@@ -170,6 +170,56 @@
       "last_activity": "2026-05-11",
       "next_step": "No work planned; keep the hosted demo running for the portfolio.",
       "priority": 18
+    },
+    {
+      "id": "snapgram",
+      "name": "Snapgram",
+      "one_liner": "An Instagram-style social app with sign-in, image posts, likes, saves, search and infinite scroll, built with React, TypeScript and Appwrite.",
+      "stage": "live",
+      "percent_done": 90,
+      "last_activity": "2024-03-25",
+      "next_step": "Correct the feature wording on the portfolio card and confirm the hosted demo still signs users in.",
+      "priority": 25
+    },
+    {
+      "id": "corepoint-detection-in-fingerprint",
+      "name": "Fingerprint core point detection",
+      "one_liner": "A 2021 university study project that trains stacked-hourglass neural networks to locate the core point of a fingerprint image.",
+      "stage": "paused",
+      "percent_done": 85,
+      "last_activity": "2021-07-21",
+      "next_step": "Archived coursework; add a short README stating the result and mark the repo as archived.",
+      "priority": 26
+    },
+    {
+      "id": "signal-desk",
+      "name": "Signal Desk (MoveInSync hackathon)",
+      "one_liner": "Agentic ops intelligence for enterprise commute: rules compute Pass / Watch / Concern / Breach findings with evidence SQL, and the LLM only writes the prose. Built with a teammate at the MoveInSync hackathon.",
+      "stage": "done",
+      "percent_done": 100,
+      "last_activity": "2026-09-05",
+      "next_step": "Complete as a hackathon build; kept as a case study.",
+      "priority": 40
+    },
+    {
+      "id": "azentio-portal",
+      "name": "Azentio Portal (Build Labs hackathon)",
+      "one_liner": "A solo hackathon build of a company public site plus a governed client-collaboration portal, where market observations become moderated, de-identified shared learning. Synthetic data only.",
+      "stage": "done",
+      "percent_done": 100,
+      "last_activity": "2026-10-31",
+      "next_step": "Complete as a hackathon build; the live demo stays up as a case study.",
+      "priority": 41
+    },
+    {
+      "id": "azentio-csm-voice",
+      "name": "CSM Voice Agent (Build Labs hackathon)",
+      "one_liner": "A customer-service voice agent for a bank, built by a team at Azentio.ai Build Labs: callers speak English, Kannada or Hindi and are verified before any record is shared. I owned the voice pipeline.",
+      "stage": "done",
+      "percent_done": 100,
+      "last_activity": "2026-10-31",
+      "next_step": "Complete as a hackathon build; kept as a case study.",
+      "priority": 42
     }
   ]
 }
