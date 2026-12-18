@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T10:14:56.526Z",
-  "count": 42,
+  "generatedAt": "2026-12-18T09:54:55.123Z",
+  "count": 38,
   "sourcesLive": 3,
   "jobs": [
     {
@@ -41,28 +41,28 @@
       ]
     },
     {
-      "id": "remoteok-1138880",
-      "title": "Senior Software Engineer (Backend, C#/.NET)",
-      "company": "Climavision",
-      "location": "US Only",
+      "id": "remoteok-1139086",
+      "title": "SDE II Frontend (Contract)",
+      "company": "Netomi",
+      "location": "Canada Only",
       "remote": true,
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880",
-      "description": "Senior Software Engineer (Backend, C#/.NET) Remote | United States About Climavision At Climavision, weâre rebuilding climate technology from the ground up and changing the way we see weather. We merge the power of a proprietary, high-resolution weather radar network with advanced weather prediction modeling and decades of industry expertise to reduce existing coverage gaps and drastically improve forecasting ability. Our revolutionary new approach to climate technology weather solutions is poised to help reduce the economic risks of climate change on companies, governments, and societies alike. We are backed by The Rise Fund, the worldâs largest global impact platform committed to achieving measurable, positive social and environmental outcomes alongside competitive financial returns. Climavision is headquartered in Louisville, KY, with research and development operations in Raleigh, NC. The Work We are hiring a Senior Software Engineer to own the backend of our customer-facing weather data APIs. Our APIs reach customers through Azure API Management, and you will build both the services behind the gateway and the gateway layer itself: authentication, routing, rate limiting, ve",
+      "url": "https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086",
+      "description": "About the Company: Netomi is the leading agentic AI platform for enterprise customer experience. We work with the largest global brands like Delta Airlines, MetLife, United, and others to enable agentic automation at scale across the entire customer journey. Our no-code platform delivers the fastest time to market, lowest total cost of ownership, and simple, scalable management of AI agents for any CX use case. Backed by WndrCo, Y Combinator, and Index Ventures, we help enterprises drive efficiency, lower costs, and deliver higher quality customer experiences.Â Â Want to be part of the AI revolution and transform how the worldâs largest global brands do business? Join us! We are looking for a skilled Frontend Engineer with strong expertise in modern JavaScript frameworks, hands-on experience in building scalable and responsive web applications, and a solid understanding of frontend architecture, performance optimization, and UI/UX best practices. Responsibilities: Ownership of key UI modules Own front-end build and test systems Ensure the technical feasibility of UI/UX designs and implement them. Translating designs and wireframes into high-quality code Building reusable componen",
       "tags": [
         "programming"
       ],
       "source": "RemoteOK",
-      "posted": "2026-12-11T18:40:08+00:00",
+      "posted": "2026-12-17T06:40:06+00:00",
       "score": 85,
       "regions": [
-        "Remote"
+        "Europe"
       ],
       "sponsorshipFriendly": false,
       "roleRelevant": true,
       "reasons": [
         "role in title",
         "seniority fit",
-        "region: Remote",
+        "region: Europe",
         "remote"
       ]
     },
@@ -103,6 +103,52 @@
       ]
     },
     {
+      "id": "remoteok-1139082",
+      "title": "Senior Software Engineer (UI/UX)",
+      "company": "FinStrat Management",
+      "location": "Asia",
+      "remote": true,
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082",
+      "description": "About FinStrat Management FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds. We are developing FinStrat OS , our proprietary accounting and financial agentic platform designed to provide clients with real-time visibility into their accounting operations, financial performance, and business insights. The Role We are seeking a highly experienced Senior Frontend Engineer with strong React expertise, UI/UX design skills, and experience leveraging AI to build enterprise frontend solutions. The ideal candidate combines strong technical expertise with exceptional design sensibility and has hands-on experience creating dashboard- and chart-heavy user interfaces. You will take ownership of transforming complex financial data and accounting workflows into intuitive, scalable, and visually compelling user experiences. Responsibilities Design, develop, and maintain scalable frontend applications using React and TypeScript. Create intuitive and visually compelling UI/UX for enterprise accounting and financial applications. Build interactive dashboards, chart-heavy interfaces, and financial dat",
+      "tags": [
+        "design"
+      ],
+      "source": "RemoteOK",
+      "posted": "2026-12-17T05:20:06+00:00",
+      "score": 70,
+      "regions": [],
+      "sponsorshipFriendly": false,
+      "roleRelevant": true,
+      "reasons": [
+        "role in title",
+        "seniority fit",
+        "remote"
+      ]
+    },
+    {
+      "id": "remoteok-1139081",
+      "title": "Senior Frontend Engineer (React",
+      "company": "FinStrat Management",
+      "location": "Latin America",
+      "remote": true,
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081",
+      "description": "About FinStrat Management FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds. We are developing FinStrat OS , our proprietary accounting and financial agentic platform designed to provide clients with real-time visibility into their accounting operations, financial performance, and business insights. The Role We are seeking a highly experienced Senior Frontend Engineer with strong React expertise, UI/UX design skills, and experience leveraging AI to build enterprise frontend solutions. The ideal candidate combines strong technical expertise with exceptional design sensibility and has hands-on experience creating dashboard- and chart-heavy user interfaces. You will take ownership of transforming complex financial data and accounting workflows into intuitive, scalable, and visually compelling user experiences. Responsibilities Design, develop, and maintain scalable frontend applications using React and TypeScript. Create intuitive and visually compelling UI/UX for enterprise accounting and financial applications. Build interactive dashboards, chart-heavy interfaces, and financial dat",
+      "tags": [
+        "programming"
+      ],
+      "source": "RemoteOK",
+      "posted": "2026-12-17T05:00:08+00:00",
+      "score": 70,
+      "regions": [],
+      "sponsorshipFriendly": false,
+      "roleRelevant": true,
+      "reasons": [
+        "role in title",
+        "seniority fit",
+        "remote"
+      ]
+    },
+    {
       "id": "remoteok-1138911",
       "title": "AI Software Engineer",
       "company": "Ensono",
@@ -128,18 +174,18 @@
       ]
     },
     {
-      "id": "arbeitnow-senior-frontend-engineer-react-berlin-370713",
-      "title": "Senior Frontend Engineer - React",
-      "company": "Researchgate",
-      "location": "Berlin",
+      "id": "arbeitnow-senior-software-engineer-ai-enabler-133320",
+      "title": "Senior Software Engineer / AI Enabler (m/f/d)",
+      "company": "leasingmarkt",
+      "location": "Not specified",
       "remote": false,
-      "url": "https://www.arbeitnow.com/jobs/companies/researchgate/senior-frontend-engineer-react-berlin-370713",
-      "description": "ResearchGate is the professional network for scientists and researchers. From climate change and emerging diseases to food security and the responsible development of AI, the challenges facing our world are complex. Still, we’re optimistic about the power of millions of scientists working together to tackle them. We provide scientists with the help and support they need by connecting them to the world’s most active scientific community. We've built a platform that gives the world's scientists the tools and services they need to connect, collaborate, and advance their research. Over 25 million members from 193 countries use ResearchGate to share, discover, and discuss research. Objective of the role We're looking for an enthusiastic frontend engineer with the skills and ability to turn great ideas into reality. You should have an in-depth understanding of current web technologies and front-end development, and be passionate about creating a great user experience. Your input will help us grow and maintain our React front-end. Join a team that encourages you to explore, learn, and go beyond, while seeing your work lead to actionable results. Put your creative problem-solving and devel",
+      "url": "https://www.arbeitnow.com/jobs/companies/leasingmarkt/senior-software-engineer-ai-enabler-133320",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;img style=&quot;max-width: 100%;&quot;&gt;&lt;img style=&quot;max-width: 100%;&quot;&gt;&lt;img style=&quot;max-width: 100%;&quot;&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;A career driven by you. &lt;/span&gt;&lt;/strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;At LeasingMarkt.de, we bring customers and dealers together to make car leasing more accessible, transparent, and efficient. With over 1,000 partner dealerships and&amp;nbsp;nearly 2&amp;nbsp;million users across the DACH region and the Netherlands,&amp;nbsp;we’ve&amp;nbsp;become Germany’s #1 leasing platform. To keep growing and driving innovation in the mobility space,&amp;nbsp;we’re&amp;nbsp;looking for a Senior Software Engineer to join our high-performance team at our Düsseldorf office.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134233118&amp;quot;:false,&amp;quot;335559738&amp;quot;:240,&amp;quot;335559739&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt; &lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;As a Senior Software Engineer, you will play a key ",
       "tags": [
         "Engineering"
       ],
       "source": "Arbeitnow",
-      "posted": "2026-12-17T03:06:47.000Z",
+      "posted": "2026-12-18T06:55:21.000Z",
       "score": 70,
       "regions": [
         "Europe"
@@ -153,19 +199,69 @@
       ]
     },
     {
-      "id": "arbeitnow-plc-software-engineer-satigny-355219",
-      "title": "PLC Software Engineer",
-      "company": "Secheron S Dot A",
-      "location": "Satigny, Switzerland",
+      "id": "arbeitnow-senior-systems-software-engineer-gpu-compute-415297",
+      "title": "Senior Systems Software Engineer, GPU Compute",
+      "company": "Nebius",
+      "location": "Not specified",
       "remote": false,
-      "url": "https://www.arbeitnow.ch/jobs/companies/secheron-s-dot-a/plc-software-engineer-satigny-355219",
-      "description": "With over 140 years of Swiss engineering heritage, Sécheron Hasler Group is a global leader in high-power electrical and electronic equipment. Our solutions power railways, renewable energy, DC and AC networks, and industrial systems worldwide trusted for their precision, reliability, and innovation. At the heart of modern rail infrastructure, our Traction Power Systems unit delivers cutting-edge DC and AC traction substations, protection systems, power conversion and digital monitoring solutions. Join us to shape the future of sustainable mobility with technology that keeps cities and countries moving. For the expansion of our team, we are seeking to hire in&nbsp;Geneva a dynamic and motivated&nbsp;PLC Software Engineer (permanent contract at 100%; 80% can be evaluated). Tasks: Design, develop, and implement PLC software solutions for customer projects involving Traction Power Systems. Participate in internal and customer project kick-off meetings. Review tender documentation against customer requirements, Sécheron specifications, and cost calculations. Perform PLC software engineering activities, including flowcharts, software design, and PLC/HMI programming. Develop PLC/HMI appl",
+      "url": "https://www.arbeitnow.com/jobs/companies/nebius/senior-systems-software-engineer-gpu-compute-415297",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Nebius:&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.&lt;/p&gt; &lt;p&gt;Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.&lt;/p&gt; &lt;p&gt;Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&amp;amp;D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&amp;amp;D.&lt;/p&gt;&lt;/div&gt;&lt;h3&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;The role&lt;/span&gt;&lt;/strong&gt;&lt;/h3&gt; &lt;p&gt;We’re looking for a Senior Software Systems Engineer to join our team and play a key role in the development of our cutting-edge hyperscaler platfor",
       "tags": [
-        "Electrical/Electronic Manufacturing",
-        "Engineering & R&D"
+        "System Engineers"
       ],
       "source": "Arbeitnow",
-      "posted": "2026-12-16T15:20:13.000Z",
+      "posted": "2026-12-18T03:55:25.000Z",
+      "score": 70,
+      "regions": [
+        "Europe"
+      ],
+      "sponsorshipFriendly": false,
+      "roleRelevant": true,
+      "reasons": [
+        "role in title",
+        "seniority fit",
+        "region: Europe"
+      ]
+    },
+    {
+      "id": "arbeitnow-software-engineer-leeds-210760",
+      "title": "Software Engineer",
+      "company": "Genio",
+      "location": "Leeds",
+      "remote": false,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/genio/software-engineer-leeds-210760",
+      "description": "&lt;h2&gt;&lt;strong&gt;Hi 👋 we’re Genio. We create beautifully simple learning tools that boost knowledge, skills, and confidence.&lt;/strong&gt;&lt;/h2&gt; &lt;ul&gt; &lt;li&gt;There’s 90+ of us around the UK with our HQ in Leeds.&lt;/li&gt; &lt;li&gt;Our software is award-winning and used by 100,000s of students at over 1,000 universities &amp;amp; colleges worldwide.&lt;/li&gt; &lt;li&gt;Our mission is to support 1 million students to become better learners by 2030.&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&amp;nbsp;&lt;/p&gt; &lt;p&gt;&lt;/p&gt; &lt;h3&gt;🎅 Applying over Christmas?&lt;/h3&gt; &lt;p&gt;Genio closes from 24th December to 4th January so we can all enjoy a well-deserved break. We won&#39;t be responding until the new year, but every application will be read, and we&#39;ll start reviewing them from Monday 4th January 2027.&lt;/p&gt; &lt;p&gt;&amp;nbsp;&lt;/p&gt; &lt;p&gt;&lt;/p&gt; &lt;h3&gt;&lt;strong&gt;🚀 About the role&lt;/strong&gt;&lt;/h3&gt; &lt;p&gt;Level: IC3&amp;nbsp;&lt;/p&gt; &lt;p&gt;&amp;nbsp;&lt;/p&gt; &lt;p&gt;Join a team that’s passionate about solving real problems for users, making a difference to learners, and adopting new technologies to move faster a",
+      "tags": [
+        "AT Solutions"
+      ],
+      "source": "Arbeitnow",
+      "posted": "2026-12-18T06:55:30.000Z",
+      "score": 70,
+      "regions": [
+        "Europe",
+        "Remote"
+      ],
+      "sponsorshipFriendly": false,
+      "roleRelevant": true,
+      "reasons": [
+        "role in title",
+        "region: Europe/Remote",
+        "remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-analista-programador-a-full-stack-java-angular-switzerland-285088",
+      "title": "Analista Programador/a Full Stack Java & Angular",
+      "company": "Jobgether",
+      "location": "Switzerland",
+      "remote": false,
+      "url": "https://www.arbeitnow.ch/jobs/companies/jobgether/analista-programador-a-full-stack-java-angular-switzerland-285088",
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Analista Programador/a Full Stack Java &amp; Angular based in Switzerland. Join a collaborative technology team as a Full Stack Developer, contributing to the design, development, and maintenance of modern software applications. In this role, you will work across backend and frontend environments, using Java and Angular to deliver reliable, scalable solutions. You will leverage technologies such as Spring Boot, Oracle, microservices architecture, and OpenShift to support robust application development. Working alongside experienced professionals, you will contribute to technical projects in an environment that values teamwork, innovation, and continuous improvement. This opportunity offers a fully remote working arrangement, providing flexibility while allowing you to take ownership of your development responsibilities. Accountabilities: As a Full Stack Developer, you will contribute to the development and maintenance of software applications, ensuring high-quality solutions across backend and frontend components. Your main responsibilities will include",
+      "tags": [
+        "IT"
+      ],
+      "source": "Arbeitnow",
+      "posted": "2026-12-18T03:07:39.000Z",
       "score": 70,
       "regions": [
         "Remote"
@@ -179,41 +275,18 @@
       ]
     },
     {
-      "id": "arbeitnow-professional-fullstack-entwickler-angular-php-ux-ui-80-refnr-48599-bern-203857",
-      "title": "Professional Fullstack Entwickler - Angular / PHP / UX/UI (80%) (Ref.Nr.: 48599)",
-      "company": "Wavestone Germany AG",
-      "location": "Bern",
+      "id": "arbeitnow-senior-frontend-entwicklerin-ux-ui-zurich-306450",
+      "title": "Senior Frontend Entwickler:in (UX/UI)",
+      "company": "Coopers Group AG",
+      "location": "Zürich",
       "remote": false,
-      "url": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/professional-fullstack-entwickler-angular-php-ux-ui-80-refnr-48599-bern-203857",
-      "description": "Für ein langfristiges Projekt bei unserem Kunden in Bern (mit Remote-Anteil - pro Woche) suchen wir einen Professional Fullstack Entwickler – Angular / PHP / UX/UI. Key Facts Start: 01.02.2027 Dauer: 6 Monate / Auslastung: 80 % Einsatzart: Einsatzort: Bern Einsatzland: Schweiz Ihre Aufgaben • Mitarbeit an anwendungsspezifischen UI/UX-Designs und -Prinzipien unter Berücksichtigung der geltenden Designrichtlinien • Entwicklung und Wartung der Frontends der Vulnerability-Management-Anwendung • Zusammenarbeit mit dem Lead Full-Stack Developer und Unterstützung bei Architekturfragen • Verantwortlich für die Entwicklung von APIs in PHP sowie Integration der APIs in Angular • Zuständig für die Sicherstellung der Codequalität und Einhaltung von Designstandards Muss-Anforderungen • Mehrjährige Erfahrung als Professional Fullstack Entwickler mit Fokus auf Angular, PHP und UX/UI • Technologiekompetenz in Angular, HTML, CSS, JavaScript, UX/UI-Design und API-Entwicklung mit PHP • Kenntnisse in Entwicklungs- und Kollaborationstools wie GitLab und Figma • Coaching-Skills zur Unterstützung anderer Teammitglieder • Fähigkeit zur Interaktion mit anderen Rollen, um eine konsistente User Experience si",
+      "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-frontend-entwicklerin-ux-ui-zurich-306450",
+      "description": "................ Für unseren Kunden aus der Versicherungsbranche in Luzern, suchen wir eine:n motivierte:n und aufgeschlossene:n Senior Frontend Entwickler:in (UX/UI). Deine Aufgaben: Konzeption, Entwicklung und Weiterentwicklung moderner Frontend-Lösungen in einem agilen Umfeld Eigenständige Analyse und Umsetzung komplexer fachlicher und technischer Anforderungen Sicherstellung von Codequalität, Performance, Wartbarkeit und Skalierbarkeit der Anwendungen Aktive Mitarbeit bei Architektur- und Technologieentscheidungen Enge Zusammenarbeit mit Product Ownern, UX/UI Designern und Backend-Entwicklern Förderung von Best Practices in Software Engineering, Testing und Code Reviews Verantwortung für eine zuverlässige und termingerechte Delivery innerhalb des Produktteams Identifikation und Umsetzung von Optimierungspotenzialen in Entwicklungsprozessen und Anwendungen Konstruktive Mitgestaltung technischer Diskussionen und kontinuierliche Weiterentwicklung der Frontend-Landschaft Professioneller Einsatz moderner AI-basierter Coding-Assistants (z. B. GitHub Copilot) zur Steigerung von Entwicklungsqualität und Effizienz Dein Profil: Fundierte praktische Erfahrung als Frontend-Entwickler:in mi",
       "tags": [
         "Software Development"
       ],
       "source": "Arbeitnow",
-      "posted": "2026-12-16T13:00:53.000Z",
-      "score": 70,
-      "regions": [
-        "Remote"
-      ],
-      "sponsorshipFriendly": false,
-      "roleRelevant": true,
-      "reasons": [
-        "role in title",
-        "region: Remote",
-        "remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-senior-full-stack-developer-zeewolde-433302",
-      "title": "Senior Full Stack Developer",
-      "company": "Friday Recruitment",
-      "location": "Zeewolde, Flevoland, Nederland",
-      "remote": false,
-      "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/senior-full-stack-developer-zeewolde-433302",
-      "description": "Je vindt hier een korte omschrijving van deze vacature. Nog vragen? Of benieuwd of dit een passende rol voor jou is? Neem contact met ons op! Als Senior Full Stack Developer heb jij kennis van AWS en Front End.&nbsp;Dit bedrijf heeft zijn eigen systeem om de productieprocessen te optimaliseren en te monitoren. Jij draagt, met een team, bij aan de doorontwikkeling van dit systeem. Samen met de teams Manufacturing en IT implementeer jij verbeteringen waardoor het bedrijf efficiënter en effectiever kan werken. Ook ondersteun en coach jij junior en medior teamleden.&nbsp; Deze werkgever is producent van overheaddeuren voor bedrijfsgebouwen en woonhuizen. Op de werkvloer voel je een familiaire en respectvolle sfeer in een dynamische omgeving.. Dit bedrijf heeft de drive voor constante innovatie en kwaliteit en vakmanschap staan hoog in het vaandel. Jij bent een oplossingsgerichte developer met uitstekende communicatievaardigheden. Je hebt ervaring met het ontwikkelen en onderhouden van grote, schaalbare applicaties. Ook heb je eerder gewerkt met agile ontwikkelingsmethodologieën. Je komt in een team te werken, maar jij bent ook zelfstandig en pakt eigen projecten aan.&nbsp;Daarnaast heb",
-      "tags": [],
-      "source": "Arbeitnow",
-      "posted": "2026-12-16T21:31:50.000Z",
+      "posted": "2026-12-17T14:01:22.000Z",
       "score": 70,
       "regions": [
         "Europe"
@@ -227,35 +300,12 @@
       ]
     },
     {
-      "id": "arbeitnow-full-stack-java-developer-amersfoort-172000",
-      "title": "Full-stack Java Developer",
-      "company": "Friday Recruitment",
-      "location": "Amersfoort, Utrecht, Nederland",
-      "remote": false,
-      "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/full-stack-java-developer-amersfoort-172000",
-      "description": "Je vindt hier een korte omschrijving van deze vacature. Nog vragen? Of benieuwd of dit een passende rol voor jou is? Neem contact met ons op! Als Senior Java Developer&nbsp;ben je&nbsp;verantwoordelijk voor het ontwikkelen van applicaties van het begin tot aan het eind voor onze klant, voornamelijk uit&nbsp;FinTech, HealthTech, Retail, Industrie of Overheid.&nbsp;Daarnaast ben je altijd bezig met verbeteringen en innovaties. Deze werkgever is gespecialiseerd in software-development, consultancy en training voor klanten in diverse markten. Dit bedrijf staat voor persoonlijke benadering richting klanten en expertise. Er heerst een no-nonsense cultuur en er is veel aandacht voor jouw persoonlijke ontwikkeling. Je streeft altijd naar de hoogste kwaliteit en wilt jouw kennis blijven ontwikkelen.&nbsp;Daarnaast heb je: Afgeronde hbo of wo ICT opleiding in ICT of Software Engineering; Vier jaar werkervaring met Java of Kotlin; Ervaring met Angular, React en/of Vue; Ervaring met Agile/Scrum, Design Patterns en enterprise Java frameworks zoals Spring Boot of JavaEE; Ervaring met hetvolgende is pre: Quarkus of een ander JVM (microservice) framework CI/CD &amp; DevOps (testautomatisering, gea",
-      "tags": [],
-      "source": "Arbeitnow",
-      "posted": "2026-12-16T21:31:50.000Z",
-      "score": 70,
-      "regions": [
-        "Europe"
-      ],
-      "sponsorshipFriendly": false,
-      "roleRelevant": true,
-      "reasons": [
-        "role in title",
-        "seniority fit",
-        "region: Europe"
-      ]
-    },
-    {
-      "id": "arbeitnow-remote-machine-learning-engineer-germany-122102",
+      "id": "arbeitnow-remote-machine-learning-engineer-switzerland-459829",
       "title": "Machine Learning Engineer (m/f/d)",
       "company": "Hilobyaktiia",
-      "location": "Germany",
+      "location": "Switzerland",
       "remote": true,
-      "url": "https://www.arbeitnow.com/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-germany-122102",
+      "url": "https://www.arbeitnow.ch/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-switzerland-459829",
       "description": "About Hilo by Aktiia High blood pressure is the world's most common disease, causing 18M deaths each year. At Hilo by Aktiia, we're building a world where no lives are lost to its effects, with technology that helps people take control of their health. We're a venture-backed scale-up with $96M raised from investors in Europe and the US. Rooted in 18 years of research at the Swiss Center for Electronics and Microtechnology (CSEM), our device is the world's only medically accurate, cuffless, continuous blood pressure monitor for daily use, clinically validated and CE Marked as a Class IIa medical device, now available in 12 countries. In July 2026, we launched in the US. We're a remote-first company headquartered in Neuchâtel, Switzerland, united by our passion for impact and innovation. Applicants must already hold a valid visa or work permit for their country of residence, as Hilo is not able to provide visa sponsorship. Role overview We are looking for a Machine Learning Engineer to join the Algorithm Team at Hilo and contribute to the development of next-generation algorithms for continuous, non-invasive cardiovascular monitoring. The successful candidate will work at the interse",
       "tags": [
         "Medical Devices",
@@ -263,7 +313,7 @@
         "Remote"
       ],
       "source": "Arbeitnow",
-      "posted": "2026-12-17T00:20:03.000Z",
+      "posted": "2026-12-18T03:20:12.000Z",
       "score": 60,
       "regions": [
         "Europe",
@@ -279,42 +329,18 @@
       ]
     },
     {
-      "id": "arbeitnow-forward-deployed-software-engineer-munich-germany-182607",
-      "title": "Forward Deployed Software Engineer",
-      "company": "Palantir",
-      "location": "Munich, Germany",
+      "id": "arbeitnow-senior-software-engineer-ai-platform-engineering-86472",
+      "title": "Senior Software Engineer, AI Platform Engineering (m/f/d)",
+      "company": "autoscout24",
+      "location": "Not specified",
       "remote": false,
-      "url": "https://www.arbeitnow.com/jobs/companies/palantir/forward-deployed-software-engineer-munich-germany-182607",
-      "description": "A World-Changing Company &nbsp; Palantir builds the world’s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more. The Role &nbsp; Forward Deployed Software Engineers (FDSEs) work directly with customers to quickly understand their greatest problems and design and implement solutions to use data against them. Our customers rely on Palantir’s platforms for some of their most critical operations, and projects often start with an open ended question like “Why are we delaying so many flights?” or “How can we better identify instances of money laundering?” As an FDSE, you’ll apply your problem solving ability, creativity, and technical skills to help organizations use their data to drive a real impact in the world. You’ll have the opportunity to gain rare insight into and contribute to some of the world’s most important industries and institutions. As an FDSE, your responsibilities look similar to those of a startup CTO: you’ll work in small teams with minimal supervision and own end-to-end executi",
+      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-software-engineer-ai-platform-engineering-86472",
+      "description": "&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;A career driven by you. &lt;/span&gt;&lt;/strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Join AutoScout24 Group and experience life in the fast lane. We’re not just leading the market; we’re creating it. We’re constantly innovating, evolving and transforming things for our customers. We’re driven, ambitious and determined to do our best work, together. For a career that doesn’t stand still, where you can put your ideas in the driving seat and change the way the world moves, join our international community.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134233118&amp;quot;:false,&amp;quot;201341983&amp;quot;:0,&amp;quot;335551550&amp;quot;:1,&amp;quot;335551620&amp;quot;:1,&amp;quot;335559685&amp;quot;:0,&amp;quot;335559737&amp;quot;:0,&amp;quot;335559738&amp;quot;:0,&amp;quot;335559739&amp;quot;:160,&amp;quot;335559740&amp;quot;:257}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;&lt;span data-ccp-charstyle=&quot;Strong&quot;&gt;About the role&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&",
       "tags": [
-        "Delta"
+        "Engineering"
       ],
       "source": "Arbeitnow",
-      "posted": "2026-12-17T03:06:42.000Z",
-      "score": 55,
-      "regions": [
-        "Europe"
-      ],
-      "sponsorshipFriendly": false,
-      "roleRelevant": true,
-      "reasons": [
-        "role in title",
-        "region: Europe"
-      ]
-    },
-    {
-      "id": "arbeitnow-senior-software-engineer-distributed-systems-paris-71802",
-      "title": "Senior Software Engineer - Distributed Systems",
-      "company": "Datadog",
-      "location": "Paris",
-      "remote": false,
-      "url": "https://www.arbeitnow.fr/jobs/companies/datadog/senior-software-engineer-distributed-systems-paris-71802",
-      "description": "&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Distributed Systems engineers at Datadog design, implement and run in production the foundational platforms powering our applications. Your data pipelines will ingest, store, analyze and query in real-time billions of events per second from companies all over the globe. The platforms are optimized for durability, high availability, low latency, internet-scale footprint and operability.&amp;nbsp;&lt;/span&gt;&lt;/p&gt; &lt;p&gt;&lt;em&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;At Datadog, we place value in our office culture - the relationships that it builds, the creativity it brings to the table, and the collaboration of being together. We operate as a hybrid workplace to ensure our employees can create a work-life harmony that best fits them.&lt;/span&gt;&lt;/em&gt;&lt;/p&gt; &lt;p&gt;&amp;nbsp;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;What You’ll Do:&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt; &lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Build fault-tolerant, horizontally scalable solutions running in multi-tenant environments&lt;/span&gt;&lt;/li&gt; &lt;li style=&quot;font-weight: ",
-      "tags": [
-        "Dev Eng"
-      ],
-      "source": "Arbeitnow",
-      "posted": "2026-12-17T03:55:18.000Z",
+      "posted": "2026-12-18T00:55:22.000Z",
       "score": 55,
       "regions": [],
       "sponsorshipFriendly": false,
@@ -325,64 +351,40 @@
       ]
     },
     {
-      "id": "arbeitnow-fullstack-developer-angular-php-bern-370312",
-      "title": "Fullstack Developer (Angular / PHP)",
-      "company": "PROSTAFF Schweiz GmbH",
-      "location": "Bern",
+      "id": "arbeitnow-senior-software-engineer-paris-269779",
+      "title": "Senior Software Engineer",
+      "company": "Uncovr",
+      "location": "Paris",
       "remote": false,
-      "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/fullstack-developer-angular-php-bern-370312",
-      "description": "Für unseren Kunden aus der Transportbranche suchen wir eine erfahrene und engagierte Persönlichkeit als Fullstack Developer mit Schwerpunkt Angular, PHP und UI/UX Design. Im Rahmen eines spannenden Cyber-Security-Projekts entwickelst und optimierst du gemeinsam mit einem interdisziplinären Team ein unternehmensweit eingesetztes Vulnerability Management Cockpit (VMC). Die Applikation dient der zentralen Erkennung, Analyse und Steuerung von Schwachstellen innerhalb der IT-Landschaft. Mitgestaltung applikationsspezifischer UI/UX-Designs und Designprinzipien unter Berücksichtigung bestehender Unternehmensrichtlinien Entwicklung, Wartung und kontinuierliche Optimierung des Angular-Frontends Kritische Beurteilung von Architekturentscheidungen und Unterstützung der Lead-Fullstack-Entwicklerin Entwicklung von APIs mit PHP und deren Integration in Angular Sicherstellung einer hohen Codequalität und Einhaltung bestehender Designstandards Enge Zusammenarbeit mit unterschiedlichen Stakeholdern zur Gewährleistung einer konsistenten User Experience Coaching und fachliche Unterstützung anderer Teammitglieder Fundierte Kenntnisse in der Frontend-Entwicklung mit Angular, HTML, CSS und JavaScript Er",
+      "url": "https://www.arbeitnow.fr/jobs/companies/uncovr/senior-software-engineer-paris-269779",
+      "description": "About Uncovr Uncovr is building AI-powered infrastructure for the future of surgery. We work at the intersection of artificial intelligence, surgical video, clinical workflows, and healthcare technology. Our mission is to help surgical teams better understand, document, and improve surgical procedures by turning complex clinical data into structured, useful, and trustworthy reports. We are a fast-moving startup working on technically ambitious problems with real-world clinical impact. As we expand our platform, we are looking for an exceptional Senior Full-Stack Engineer to help us build the product and infrastructure layer that connects AI systems with real-world clinical users. About the Role We are looking for a Senior Full-Stack Engineer with strong experience building scalable, production-ready applications across web, mobile, cloud, edge, and AI-driven systems. In this role, you will design and build the interfaces, services, and infrastructure that allow clinicians and surgical teams to interact with Uncovr’s AI systems. You will work across user-facing dashboards, backend services, cloud systems, and clinical integrations. This is a high-ownership role for someone who can b",
       "tags": [
-        "Software Development"
+        "Engineering"
       ],
       "source": "Arbeitnow",
-      "posted": "2026-12-16T13:31:10.000Z",
+      "posted": "2026-12-17T21:40:21.000Z",
       "score": 55,
-      "regions": [
-        "Europe"
-      ],
+      "regions": [],
       "sponsorshipFriendly": false,
       "roleRelevant": true,
       "reasons": [
         "role in title",
-        "region: Europe"
+        "seniority fit"
       ]
     },
     {
-      "id": "arbeitnow-software-engineer-huisartsenzorg-oosterhout-176915",
-      "title": "Software Engineer Huisartsenzorg",
-      "company": "PharmaPartners",
-      "location": "Oosterhout, Noord-Brabant, Nederland",
+      "id": "arbeitnow-experienced-c-software-engineer-amsterdam-186418",
+      "title": "Experienced C++ Software Engineer",
+      "company": "Davinciderivatives",
+      "location": "Amsterdam",
       "remote": false,
-      "url": "https://www.arbeitnow.nl/jobs/companies/pharmapartners/software-engineer-huisartsenzorg-oosterhout-176915",
-      "description": "Met je hoofd in AI-first engineering en je hart bij betrouwbare zorgsoftware! PharmaPartners ontwikkelt en beheert software waarmee duizenden zorgverleners dagelijks werken. Binnen onze Business Unit Huisartsenzorg ondersteunen we huisartsenpraktijken, zorggroepen en huisartsenposten met innovatieve softwareoplossingen zoals Medicom. Om onze oplossingen verder te ontwikkelen zoeken wij een: Software Engineer Huisartsenzorg 32-40 uur per week Jouw impact Softwareontwikkeling verandert snel. Waar je vroeger elke regel code zelf schreef, werk je nu samen met AI-agents die een groot deel van het bouwwerk voor hun rekening nemen. Maar de verantwoordelijkheid voor het eindresultaat blijft bij jou, en in de zorg telt dat extra zwaar. Als Software Engineer bouw je full stack aan de oplossingen die huisartsenpraktijken dagelijks gebruiken. Je werkt AI-first en spec-driven: je stuurt AI-agents aan, reviewt en valideert wat ze opleveren en bewaakt dat de software technisch samenhangend, veilig, schaalbaar en onderhoudbaar is. Van prototype tot productie. Je werkt in een klein, zelfsturend team met een tweede Software Engineer, een Product Engineer en een Test Engineer. Vanaf de eerste refinem",
+      "url": "https://www.arbeitnow.nl/jobs/companies/davinciderivatives/experienced-c-software-engineer-amsterdam-186418",
+      "description": "&lt;p&gt;As a Software Engineer at Da Vinci, you’ll work closely with a team of highly skilled traders and quant researchers. You will have direct, immediate, and large-scale impact on the company, whether you focus on our trading algorithms or the architecture of our technology’s core components.&lt;/p&gt; &lt;p&gt;Da Vinci engineers are hired for their passion and knack for coding and solving technical challenges. They love to think outside the box and see their code in production only hours after the initial idea was born. All our software engineers take full ownership of projects directly relevant to the core business, seeing them through from idea to implementation to optimisation and maintenance. Combined with the fast feedback loops and multidisciplinary collaboration, this lays the groundwork for an intellectually stimulating and exciting day-to-day life in our engineering team.&lt;/p&gt; &lt;p&gt;Da Vinci offers a dynamic work environment, where employees are given the freedom to come up with great ideas and the space to push these to completion. This is a once-in-a-lifetime opportunity to be part of a successful and fast-growing company.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;R",
       "tags": [
-        "Research and Development"
+        "Development"
       ],
       "source": "Arbeitnow",
-      "posted": "2026-12-16T21:31:51.000Z",
-      "score": 55,
-      "regions": [
-        "Europe"
-      ],
-      "sponsorshipFriendly": false,
-      "roleRelevant": true,
-      "reasons": [
-        "role in title",
-        "region: Europe"
-      ]
-    },
-    {
-      "id": "arbeitnow-full-stack-developer-zwolle-244269",
-      "title": "Full-Stack Developer",
-      "company": "Friday Recruitment",
-      "location": "Zwolle, Overijssel, Nederland",
-      "remote": false,
-      "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/full-stack-developer-zwolle-244269",
-      "description": "Je vindt hier een korte omschrijving van deze vacature. Nog vragen? Of benieuwd of dit een passende rol voor jou is? Neem contact met ons op! Als Full-Stack Developer werk je voor en met klanten aan innovatieve projecten. Je weet goed samen te werken in Agile development teams en kunt goed communiceren met andere disciplines. Samen met jouw team van full stackers denk je mee en adviseer je over de implementatie en haalbaarheid van de software. Dit bedrijf creëert platforms, software en applicaties&nbsp;en helpen andere bedrijven daarmee in te spelen op de veranderende digitale wereld. Deze organisatie bestaat grotendeels uit jonge medewerkers. Ook organiseert het team geregeld momenten om samen te komen, voor lunch of gezellige avonden. Je bent leergierig en niet bang om je mening uit te spreken. Wanneer jij iets niet weet, zoek je net zolang door totdat je het wel weet en je deelt deze kennis met je collega's.&nbsp;Daarnaast heb je: Meerdere jaren ontwikkelervaring als Full-Stack&nbsp;Developer; Aantoonbare ervaring met een van de drie grote JS frameworks Angular, React of Vue; Je hebt kennis van C#, MVC, ASP.NET, .NET Core, Azure en/of TypeScript; Je hebt kennis van NPM, MSBuild ",
-      "tags": [],
-      "source": "Arbeitnow",
-      "posted": "2026-12-16T21:31:50.000Z",
+      "posted": "2026-12-17T21:55:33.000Z",
       "score": 55,
       "regions": [
         "Europe"
@@ -463,44 +465,18 @@
       ]
     },
     {
-      "id": "arbeitnow-seo-content-experience-manager-hanover-141734",
-      "title": "SEO Content Experience Manager (m/w/d)",
-      "company": "Better Sell Online GmbH",
-      "location": "Hanover",
+      "id": "arbeitnow-ai-software-developer-m-w-d-bonn-370510",
+      "title": "AI & Software Developer (m / w / d)",
+      "company": "prettyTELCO GmbH",
+      "location": "Bonn",
       "remote": false,
-      "url": "https://www.arbeitnow.com/jobs/companies/better-sell-online-gmbh/seo-content-experience-manager-hanover-141734",
-      "description": "Festanstellung, Vollzeit, ab sofort, Hannover (hybrid) und remote In unserer schnelllebigen Welt ist kreatives SEO-Copywriting der Schlüssel, um blitzschnell eine Verbindung zwischen Unternehmen und ihrer Community herzustellen. Hast du das Zeug dazu, komplexe Themen in packende Inhalte zu verwandeln, die nicht nur die Menschen begeistern, sondern auch top Google Rankings erzielen? Dann bist du bei uns genau richtig! Werde Teil von Better Sell Online und hilf uns dabei, die Content-Identitäten namhafter Shopify Shops auf das nächste Level zu heben. SEO Content Experience Manager tasks Strategische Entwicklung von Inhalten für Shops, Websites, Blogs und Social-Media-Kanäle Durchführung von Keyword-Recherchen und -Analysen zur Identifizierung relevanter Themen und Keywords Erstellung von SEO-optimierten Meta-Angaben Überprüfung und Optimierung bestehender Inhalte auf ihrer SEO-Leistung Enge Zusammenarbeit mit unseren SEO Growth Managern bei der Entwicklung und Umsetzung von Content-Strategien, Keyword-Prioritäten und SEO-Anforderungen Verwaltung und Pflege der Redaktionspläne Aufbau und Pflege von Seiten und Inhalten in Shopify sowie Abstimmung mit unseren Shopify Frontend-Entwickler",
+      "url": "https://www.arbeitnow.com/jobs/companies/prettytelco-gmbh/ai-software-developer-m-w-d-bonn-370510",
+      "description": "Was prettyTELCO von anderen Personalvermittlungen abhebt, ist unser Fokus auf die Vermittlung von Menschen, die nicht nur fachlich qualifiziert sind, sondern auch menschlich perfekt ins Unternehmen passen. 🤝🏻 Wir agieren deutschlandweit innerhalb der Telekommunikationsbranche und legen großen Wert auf einen persönlichen Ansatz. Wir nehmen uns Zeit, sowohl Unternehmen als auch Kandidaten kennenzulernen, um deren Wünsche und Anforderungen genau zu verstehen. Denn bei uns steht der Mensch im Mittelpunkt – niemand ist nur eine Nummer bei uns! 🚀 Aufgaben Entwicklung und Betrieb Python-basierter Backend- und API-Anwendungen inkl. Tests und Deployment Umsetzung agentischer KI-Lösungen mit LLMs, Tool-Calling und Retrieval sowie MCP-Servern für den sicheren Zugriff auf Systeme und Daten Definition von Qualitätsstandards sowie Code Reviews und Mentoring im Team Qualifikation Mehrjährige Erfahrung in der Softwareentwicklung mit Senior-Verantwortung in produktiven Systemen Sehr gute Python-Kenntnisse und Erfahrung mit Softwarearchitektur, Clean Code und automatisierten Tests, Kenntnisse in React und C++ von Vorteil Praxiserfahrung mit agentischen LLM-Anwendungen, Tool-Calling oder Multi-Age",
       "tags": [
-        "Online Marketing"
+        "Software Development"
       ],
       "source": "Arbeitnow",
-      "posted": "2026-12-17T06:00:41.000Z",
-      "score": 50,
-      "regions": [
-        "Europe",
-        "Remote"
-      ],
-      "sponsorshipFriendly": false,
-      "roleRelevant": true,
-      "reasons": [
-        "role in description",
-        "region: Europe/Remote",
-        "remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-customer-advocacy-storytelling-manager-london-206895",
-      "title": "Customer Advocacy & Storytelling Manager",
-      "company": "Mistral.ai",
-      "location": "London",
-      "remote": false,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/mistralai/customer-advocacy-storytelling-manager-london-206895",
-      "description": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms. We are a dynamic, collaborative team passionate about AI and its potential to transform society. Our diverse workforce thrives in competitive environments and is committed to driving innovation. Our teams are distributed between Europe, North America, Asia and the Middle East. We are creative, low-ego and team-spirited. The most credible voice in enterprise AI isn't the vendor. It's the customer. As Customer Advocacy &amp; Storytelling Manager, you will turn Mistral's customer outcomes into the proof points that win deals, shape the market and build our brand. You'll work with some of the world's most demanding organisations, from global banks to defense ministries, and help them tell the story of what AI makes possible when you control it. This is a build-from-scratch role. Our customer advocacy programme is young, the opportunity is ",
-      "tags": [
-        "Marketing"
-      ],
-      "source": "Arbeitnow",
-      "posted": "2026-12-17T06:40:15.000Z",
+      "posted": "2026-12-18T08:30:56.000Z",
       "score": 50,
       "regions": [
         "Europe"
@@ -514,193 +490,18 @@
       ]
     },
     {
-      "id": "arbeitnow-executive-engagement-manager-london-230237",
-      "title": "Executive Engagement Manager",
-      "company": "Mistral.ai",
-      "location": "London",
+      "id": "arbeitnow-senior-backend-engineer-platform-developer-experience-berlin-218114",
+      "title": "Senior Backend Engineer - Platform (Developer Experience)",
+      "company": "Taktile",
+      "location": "Berlin Office",
       "remote": false,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/mistralai/executive-engagement-manager-london-230237",
-      "description": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms. We are a dynamic, collaborative team passionate about AI and its potential to transform society. Our diverse workforce thrives in competitive environments and is committed to driving innovation. Our teams are distributed between Europe, North America, Asia and the Middle East. We are creative, low-ego and team-spirited. The Role Mistral's most powerful marketing channel isn't us. It's our customers, sitting across the table from their own boards, their peers, and the analysts who move markets. As Executive Engagement Manager, you will own the programmes that bring our most strategic customers into the closest possible relationship with Mistral: our Customer Advisory Board, our Executive Briefing Center, our Speakers Bureau, and our bench of Customer Champions. You'll design and run experiences that C-level executives genuinely value, a",
-      "tags": [
-        "Marketing"
-      ],
-      "source": "Arbeitnow",
-      "posted": "2026-12-17T06:40:15.000Z",
-      "score": 50,
-      "regions": [
-        "Europe"
-      ],
-      "sponsorshipFriendly": false,
-      "roleRelevant": true,
-      "reasons": [
-        "role in description",
-        "seniority fit",
-        "region: Europe"
-      ]
-    },
-    {
-      "id": "arbeitnow-senior-product-marketing-manager-london-193074",
-      "title": "Senior Product Marketing Manager",
-      "company": "Mistral.ai",
-      "location": "London",
-      "remote": false,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/mistralai/senior-product-marketing-manager-london-193074",
-      "description": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms. We are a dynamic, collaborative team passionate about AI and its potential to transform society. Our diverse workforce thrives in competitive environments and is committed to driving innovation. Our teams are distributed between Europe, North America, Asia and the Middle East. We are creative, low-ego and team-spirited. We're hiring outstanding product marketers and will place them where they'll have the most impact: Enterprise Platforms (positioning Vibe, Studio, Forge and our enterprise platform), Industries (vertical GTM for priority sectors like financial services, manufacturing and public sector), Growth (developer-first, self-serve motion from first API call to production to adoption of our subscription product), or Science (positioning Mistral's frontier research and model family, and making the lab's science legible to the mark",
-      "tags": [
-        "Marketing"
-      ],
-      "source": "Arbeitnow",
-      "posted": "2026-12-17T06:40:15.000Z",
-      "score": 50,
-      "regions": [
-        "Europe"
-      ],
-      "sponsorshipFriendly": false,
-      "roleRelevant": true,
-      "reasons": [
-        "role in description",
-        "seniority fit",
-        "region: Europe"
-      ]
-    },
-    {
-      "id": "arbeitnow-field-cto-uk-london-432417",
-      "title": "Field CTO, UK",
-      "company": "Mistral.ai",
-      "location": "London",
-      "remote": false,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/mistralai/field-cto-uk-london-432417",
-      "description": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms. We are a dynamic, collaborative team passionate about AI and its potential to transform society. Our diverse workforce thrives in competitive environments and is committed to driving innovation. Our teams are distributed between Europe, North America, Asia and the Middle East. We are creative, low-ego and team-spirited. The Role As a Field CTO, you will build strategic enterprise partnerships alongside Mistral's regional sales VP. Together with account teams, you will work on high priority markets and accounts to pursue and turn AI ambition into funded programmes that change how customers operate. You will engage CIOs, CTOs, business leaders and boards as a peer on their AI strategy and investment decisions. That requires technical depth and business judgment, alongside the persistence to bring a partnership from an initial conversatio",
-      "tags": [
-        "Solutions"
-      ],
-      "source": "Arbeitnow",
-      "posted": "2026-12-17T06:40:15.000Z",
-      "score": 50,
-      "regions": [
-        "Europe"
-      ],
-      "sponsorshipFriendly": false,
-      "roleRelevant": true,
-      "reasons": [
-        "role in description",
-        "seniority fit",
-        "region: Europe"
-      ]
-    },
-    {
-      "id": "arbeitnow-applied-scientist-chip-design-semiconductor-paris-270074",
-      "title": "Applied Scientist - Chip Design / Semiconductor",
-      "company": "Mistral.ai",
-      "location": "Paris",
-      "remote": false,
-      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/applied-scientist-chip-design-semiconductor-paris-270074",
-      "description": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms. We are a dynamic, collaborative team passionate about AI and its potential to transform society. Our diverse workforce thrives in competitive environments and is committed to driving innovation. Our teams are distributed between Europe, North America, Asia and the Middle East. We are creative, low-ego and team-spirited. About The Job Mistral AI is seeking Applied Scientists and Research Engineers with deep domain and industrial expertise in semiconductors and chip design. You will post-train SOTA large language models to excel at building chips - from specification and RTL design through verification, synthesis and physical implementation - and apply them to real-world use cases with leading enterprises in the semiconductor industry. You will contribute across the full stack: leveraging your hands-on chip design experience to understan",
-      "tags": [
-        "Solutions"
-      ],
-      "source": "Arbeitnow",
-      "posted": "2026-12-17T06:40:15.000Z",
-      "score": 50,
-      "regions": [
-        "Europe"
-      ],
-      "sponsorshipFriendly": false,
-      "roleRelevant": true,
-      "reasons": [
-        "role in description",
-        "seniority fit",
-        "region: Europe"
-      ]
-    },
-    {
-      "id": "arbeitnow-ai-scientist-ai4science-domain-experts-paris-418663",
-      "title": "AI Scientist - AI4Science (Domain experts)",
-      "company": "Mistral.ai",
-      "location": "Paris",
-      "remote": false,
-      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/ai-scientist-ai4science-domain-experts-paris-418663",
-      "description": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms. We are a dynamic, collaborative team passionate about AI and its potential to transform society. Our diverse workforce thrives in competitive environments and is committed to driving innovation. Our teams are distributed between Europe, North America, Asia and the Middle East. We are creative, low-ego and team-spirited. About the Team You will join Mistral Discovery , an interdisciplinary team that both develops innovative AI frameworks for accelerating scientific discovery, and improves Mistral's models for scientific research. This track is mostly for AI for discovery endeavor, where we design and use architectures based on LLMs or other ML architectures for research, mostly to accelerate computational sciences. We tackle ambitious, open-ended problems, aiming for high-impact papers, open tools and industrial applications, and put do",
-      "tags": [
-        "Science"
-      ],
-      "source": "Arbeitnow",
-      "posted": "2026-12-17T06:40:15.000Z",
-      "score": 50,
-      "regions": [
-        "Europe"
-      ],
-      "sponsorshipFriendly": false,
-      "roleRelevant": true,
-      "reasons": [
-        "role in description",
-        "seniority fit",
-        "region: Europe"
-      ]
-    },
-    {
-      "id": "arbeitnow-data-center-infrastructure-engineer-paris-143581",
-      "title": "Data Center Infrastructure Engineer",
-      "company": "Mistral.ai",
-      "location": "Paris",
-      "remote": false,
-      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/data-center-infrastructure-engineer-paris-143581",
-      "description": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms. We are a dynamic, collaborative team passionate about AI and its potential to transform society. Our diverse workforce thrives in competitive environments and is committed to driving innovation. Our teams are distributed between Europe, North America, Asia and the Middle East. We are creative, low-ego and team-spirited. The Role As a DC Infrastructure Engineer on the Data Center Engineering Operations team, you will protect the availability, safety and reliability of Mistral AI's compute infrastructure across high-density data center environments. You will identify infrastructure risks early, verify the quality of critical work, and support the delivery of new capacity without compromising live AI workloads. You will work in close partnership with the Critical Infrastructure Engineering Lead, Facility Managers, site management, IT Oper",
-      "tags": [
-        "Engineering & Infra"
-      ],
-      "source": "Arbeitnow",
-      "posted": "2026-12-17T06:40:15.000Z",
-      "score": 50,
-      "regions": [
-        "Europe"
-      ],
-      "sponsorshipFriendly": false,
-      "roleRelevant": true,
-      "reasons": [
-        "role in description",
-        "seniority fit",
-        "region: Europe"
-      ]
-    },
-    {
-      "id": "arbeitnow-senior-agile-test-engineer-bern-174732",
-      "title": "Senior Agile Test Engineer",
-      "company": "SwissPeak Partners GmbH",
-      "location": "Bern, Berne, Switzerland",
-      "remote": false,
-      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-agile-test-engineer-bern-174732",
-      "description": "Wir suchen einen Senior Agile Test Engineer für eine IT-Beratung in Bern. Die Position richtet sich an erfahrene Fachkräfte im Softwaretesting, die gerne in agilen Entwicklungsteams arbeiten und zur zuverlässigen Qualität von Software beitragen möchten. Deine Aufgaben Du arbeitest mit dem Entwicklungsteam zusammen, um die Softwarequalität zu beurteilen und Verbesserungspotenziale zu erkennen. Du bereitest manuelle Tests vor und führst diese durch, um sicherzustellen, dass die Software den vorgesehenen Anforderungen entspricht. Du entwickelst geeignete Testansätze und erstellst auf Basis von Anforderungen, Funktionen und User Stories aussagekräftige Testfälle. Du organisierst und koordinierst teamübergreifende Testaktivitäten, einschliesslich End-to-End-Tests. Du stimmst dich mit Product Ownern, Entwicklern und weiteren Stakeholdern ab, um Anforderungen zu klären und Ergebnisse zu überprüfen. Du überprüfst, ob sowohl funktionale als auch nicht-funktionale Abnahmekriterien erfüllt sind. Dein Profil Du bringst Erfahrung im Softwaretesting mit, idealerweise in einer Funktion als Agile Test Engineer. Du verfügst über einen Hochschulabschluss in einem technischen oder betriebswirtschaftl",
-      "tags": [
-        "Software Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted": "2026-12-16T12:31:33.000Z",
-      "score": 50,
-      "regions": [
-        "Europe"
-      ],
-      "sponsorshipFriendly": false,
-      "roleRelevant": true,
-      "reasons": [
-        "role in description",
-        "seniority fit",
-        "region: Europe"
-      ]
-    },
-    {
-      "id": "arbeitnow-senior-it-recruiter-80-100-zug-83159",
-      "title": "Senior IT Recruiter (w/m/d) 80-100%",
-      "company": "Callista Group AG",
-      "location": "Zug, Zug, Switzerland",
-      "remote": false,
-      "url": "https://www.arbeitnow.ch/jobs/companies/callista-group-ag/senior-it-recruiter-80-100-zug-83159",
-      "description": "Wir suchen keine Lebensläufe. Wir suchen Persönlichkeiten. Und jemanden, der Verantwortung übernimmt, sie findet und für den Erfolg dranbleibt. &nbsp; Callista ist eine inhabergeführte Schweizer IT-Beratung mit Sitz in Zug. Seit 2010 setzen wir mit über 150 Expertinnen und Experten anspruchsvolle Projekte für Versicherungen, Banken und die Industrie um, vom Intent bis zur Produktion. Unsere Schwerpunkte sind Dataplattformen und Agentic AI. Dazu kommt breite Erfahrung in Software Engineering, Cloud, CRM und Security. &nbsp; Deine Rolle Du übernimmst die Verantwortung für den gesamten Recruiting-Prozess – von der gezielten Suche bis zur erfolgreichen Besetzung. Du erkennst, welche Persönlichkeiten und Kompetenzen unsere Projekte voranbringen, sprichst IT-Spezialisten auf Augenhöhe an und gewinnst sie für Callista. Dabei arbeitest du eigenständig, denkst mit und bleibst auch dann konsequent dran, wenn die Suche anspruchsvoll wird. Du wartest nicht auf Ergebnisse, sondern treibst sie aktiv voran. Der Arbeitsort ist Zug, wobei eine Präsenz vor Ort von mindestens 40 % vorausgesetzt wird. &nbsp; Was du machst Du identifizierst und gewinnst IT-Spezialistinnen und -Spezialisten gezielt an, ",
+      "url": "https://www.arbeitnow.com/jobs/companies/taktile/senior-backend-engineer-platform-developer-experience-berlin-218114",
+      "description": "About the Role Taktile helps financial institutions make smarter, safer decisions with the power of AI. Internally, AI coding agents have made writing code dramatically faster. The bottleneck is now everything around the code: builds, tests, reviews, merges, and deploys. We're looking for a Senior Backend Engineer focused on Developer Productivity and Developer Experience to remove that bottleneck. This is a high-leverage, internal engineering role in our Platform group : your users are Taktile's backend and frontend engineers and the AI agents working alongside them, and your product is the path from first commit to production. You'll make CI fast and reliable, make our serverless stack easier to build on, and turn \"how fast can we ship safely?\" into metrics we move every quarter. What you’ll do Build the deployment services that ship Taktile. Own the systems behind tens of thousands of stack deployments a week across dev, staging, production, and per-customer AWS accounts: progressive rollouts through monitoring and canary stages, deployment windows and gates, and fast rollbacks. Keep our AI developer tooling sharp. Maintain and extend Claudius, our in-house AI engineering agent ",
       "tags": [
         "Engineering"
       ],
       "source": "Arbeitnow",
-      "posted": "2026-12-16T12:31:30.000Z",
+      "posted": "2026-12-18T03:40:16.000Z",
       "score": 50,
       "regions": [
         "Europe"
@@ -711,6 +512,158 @@
         "role in description",
         "seniority fit",
         "region: Europe"
+      ]
+    },
+    {
+      "id": "arbeitnow-praktikantin-ai-automation-operations-berlin-380283",
+      "title": "Praktikant:in (m/w/d) AI & Automation – Operations",
+      "company": "1KOMMA5˚",
+      "location": "Berlin",
+      "remote": true,
+      "url": "https://www.arbeitnow.com/jobs/companies/1komma50/praktikantin-ai-automation-operations-berlin-380283",
+      "description": "1KOMMA5° Bei 1KOMMA5° verfolgen wir eine Vision: Living on wind and sunlight forever for free . Dafür bauen wir mit Heartbeat AI das Energiesystem der Zukunft. Bist du dabei? Wir bringen regionales Handwerk und skalierbare Software zusammen: Solar, Speicher, Wärmepumpe und E-Mobilität denken wir nicht einzeln, sondern steuern sie als intelligentes, integriertes Gesamtsystem in unserem virtuellen Kraftwerk. Direkt verbunden mit dem Strommarkt – in Echtzeit, vollautomatisiert. So wird Energie dann genutzt, wenn sie erneuerbar verfügbar und besonders günstig ist. Bis 2030 wollen wir 1,5 Millionen Haushalte auf erneuerbare Energien umstellen. Über 3.000 Menschen arbeiten jeden Tag daran, an mehr als 80 Standorten weltweit, von Finnland bis Australien. Du willst Verantwortung übernehmen und Lösungen bauen, die wirklich zählen? Bewirb dich jetzt und gestalte mit uns die Energiewelt von morgen. Deine Position Automatisierungs-Pipelines: Du baust in Windmill (TypeScript/Python) Automatisierungen vom Prototyp bis in die Produktion, die OS, CRM, BigQuery und den E-Mail-Versand über APIs verbinden. KI-Agenten & LLM-Flows: Du entwickelst KI-Agenten und LLM-Workflows – unter anderem für Dokumen",
+      "tags": [
+        "Remote",
+        "Software Development"
+      ],
+      "source": "Arbeitnow",
+      "posted": "2026-12-17T19:00:37.000Z",
+      "score": 50,
+      "regions": [
+        "Europe"
+      ],
+      "sponsorshipFriendly": false,
+      "roleRelevant": true,
+      "reasons": [
+        "role in description",
+        "region: Europe",
+        "remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-remote-product-engineer-web-germany-196248",
+      "title": "Product Engineer (Web)",
+      "company": "Searoutes",
+      "location": "Germany",
+      "remote": true,
+      "url": "https://www.arbeitnow.com/jobs/companies/searoutes/remote-product-engineer-web-germany-196248",
+      "description": "We are looking for a Product Engineer (Web) to join our Product Engineering team and contribute to the development and continuous improvement of our web platform. This role combines strong frontend engineering skills with a product-oriented mindset. You will be responsible for building and maintaining user-facing web applications using React and TypeScript, while actively contributing to product strategy, UX decisions and technical discussions. Beyond implementation, you will work closely with Product, Design, Backend and DevOps teams to identify user needs, define solutions and deliver features that create measurable business value. You will contribute to the entire user journey, from the first interaction with our marketing website to product onboarding, API integration and customer conversion. Key Responsibilities 1. Web Development &amp; Frontend Engineering Design, develop and maintain responsive, high-performance web applications using React and TypeScript. Build and improve our marketing website, product interfaces and internal applications. Develop data-intensive interfaces, including dashboards, charts, maps, calculators and reporting tools. Ensure consistent user experien",
+      "tags": [
+        "Engineering",
+        "Logistics and Supply Chain",
+        "Tech",
+        "Remote"
+      ],
+      "source": "Arbeitnow",
+      "posted": "2026-12-17T18:20:17.000Z",
+      "score": 50,
+      "regions": [
+        "Europe"
+      ],
+      "sponsorshipFriendly": false,
+      "roleRelevant": true,
+      "reasons": [
+        "role in description",
+        "region: Europe",
+        "remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-product-manager-vertical-search-london-448554",
+      "title": "Senior Product Manager, Vertical Search",
+      "company": "Nebius",
+      "location": "London",
+      "remote": false,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-product-manager-vertical-search-london-448554",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Nebius:&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.&lt;/p&gt; &lt;p&gt;Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.&lt;/p&gt; &lt;p&gt;Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&amp;amp;D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&amp;amp;D.&lt;/p&gt;&lt;/div&gt;&lt;h3&gt;&lt;strong&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;The role&lt;/span&gt;&lt;/strong&gt;&lt;/h3&gt; &lt;p&gt;Tavily, part of Nebius, is the web access layer for AI agents. Over two million developers use us, and our customers include Fortune 500 companies ru",
+      "tags": [
+        "Product (AS)"
+      ],
+      "source": "Arbeitnow",
+      "posted": "2026-12-18T03:55:25.000Z",
+      "score": 50,
+      "regions": [
+        "Europe"
+      ],
+      "sponsorshipFriendly": false,
+      "roleRelevant": true,
+      "reasons": [
+        "role in description",
+        "seniority fit",
+        "region: Europe"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-product-manager-search-infrastructure-london-492843",
+      "title": "Senior Product Manager, Search Infrastructure",
+      "company": "Nebius",
+      "location": "London",
+      "remote": false,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-product-manager-search-infrastructure-london-492843",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Nebius:&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.&lt;/p&gt; &lt;p&gt;Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.&lt;/p&gt; &lt;p&gt;Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&amp;amp;D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&amp;amp;D.&lt;/p&gt;&lt;/div&gt;&lt;h3&gt;&lt;strong&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;The role&lt;/span&gt;&lt;/strong&gt;&lt;/h3&gt; &lt;p&gt;Tavily, part of Nebius, is the web access layer for AI agents. Over two million developers use us, and our customers include Fortune 500 companies ru",
+      "tags": [
+        "Product (AS)"
+      ],
+      "source": "Arbeitnow",
+      "posted": "2026-12-18T03:55:25.000Z",
+      "score": 50,
+      "regions": [
+        "Europe"
+      ],
+      "sponsorshipFriendly": false,
+      "roleRelevant": true,
+      "reasons": [
+        "role in description",
+        "seniority fit",
+        "region: Europe"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-engineering-manager-platform-paris-447852",
+      "title": "Senior Engineering Manager - Platform",
+      "company": "Malt",
+      "location": "Paris",
+      "remote": false,
+      "url": "https://www.arbeitnow.fr/jobs/companies/malt/senior-engineering-manager-platform-paris-447852",
+      "description": "🪐&nbsp;Discover our galaxy &nbsp; Join the Future of Work ! Malt is Europe's leading freelance marketplace, connecting over 1,000,000 talented freelancers with 100,000+ companies. Founded in 2013, we're transforming how work gets done through our tech-powered, human-centered platform. What makes us different: &nbsp; - A diverse team of 600 Malters across 6 European countries - A culture that champions equality (50% of our Comex are women) and inclusive growth - Backed by top investors including ISAI, Serena Capital, Eurazeo Growth, Goldman Sachs, and BPI - A mission to give everyone the freedom to work differently &nbsp; Ready to help shape the future of work? Your next chapter starts here! 🪐 Explore your future career 🔭 We are looking for a Senior Engineering Manager to lead our platform team, the foundation every Malt product engineer builds on. You will own the roadmap and the delivery of the team. The scope covers our front-end and back-end platform foundations (Kotlin/Java, VueJS/Nuxt), including our design system. Infrastructure and operations sit with our SRE team, which will be one of your closest partners. Today, AI agents at Malt live in promising but siloed experiment",
+      "tags": [
+        "Platform"
+      ],
+      "source": "Arbeitnow",
+      "posted": "2026-12-18T03:07:41.000Z",
+      "score": 50,
+      "regions": [
+        "Europe"
+      ],
+      "sponsorshipFriendly": false,
+      "roleRelevant": true,
+      "reasons": [
+        "role in description",
+        "seniority fit",
+        "region: Europe"
+      ]
+    },
+    {
+      "id": "remoteok-1139093",
+      "title": "Staff Software Engineer, Full Stack",
+      "company": "NVIDIA",
+      "location": "US Only",
+      "remote": true,
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-full-stack-nvidia-1139093",
+      "description": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people. Today, weâre tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing whatâs never been done before takes vision, innovation, and the worldâs best talent. As an NVIDIAN, youâll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world. We are looking for a Staff Software Engineer focused on data engineering to join NVIDIAâs FinOps team. What you will be doing: Design and deliver scalable web applications spanning frontend, backend, service provisioning, and integration with internal and external services using diverse authentication methods, supported by high-performance databases and data lakes with clearly defined reliability and performance targets (SLOs/SLAs). Own features end to end: design reviews, impleme",
+      "tags": [
+        "programming"
+      ],
+      "source": "RemoteOK",
+      "posted": "2026-12-17T09:00:08+00:00",
+      "score": 40,
+      "regions": [],
+      "sponsorshipFriendly": false,
+      "roleRelevant": true,
+      "reasons": [
+        "role in title",
+        "seniority mismatch",
+        "remote"
       ]
     },
     {
@@ -737,66 +690,102 @@
       ]
     },
     {
-      "id": "arbeitnow-software-engineering-internship-london-bolton-423691",
-      "title": "Software Engineering Internship - London",
-      "company": "Samsara",
-      "location": "Bolton, England, United Kingdom",
+      "id": "arbeitnow-software-engineer-core-platform-paris-396116",
+      "title": "Software Engineer - Core Platform",
+      "company": "Signal Processing Engineer (RF Processing & Analytics)",
+      "location": "Paris",
       "remote": false,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/samsara/software-engineering-internship-london-bolton-423691",
-      "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing — and we are excited to help digitally transform their operations at scale. Working at Samsara means you'll help define the future of physical operations and be on a team that's shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you'll have the autonomy and support to make an impact as we build for the long term. About the role: Samsara interns dive into challenging, real-world projects with the same freedom and responsibility as our full-time engineers. You won't just be ",
-      "tags": [],
-      "source": "Arbeitnow",
-      "posted": "2026-12-17T08:45:29.000Z",
-      "score": 40,
-      "regions": [
-        "Europe"
+      "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/software-engineer-core-platform-paris-396116",
+      "description": "About Us Harmattan AI is a next-generation defense prime building autonomous and scalable defense systems. Following the close of a $200M Series B, valuing the company at $1.4 billion, we are expanding our teams and capabilities to deliver mission-critical systems to allied forces. Our work is guided by clear values: building technologies with real-world impact, pursuing excellence in everything we do, setting ambitious goals, and taking on the hardest technical challenges. We operate in a demanding environment where rigor, ownership, and execution are expected. About the role We are building a new software platform that helps our teams and our customers put the data from autonomous systems to work in defense operations. Our software runs in customers' own environments, often with no internet connection, so simplicity and reliability matter as much as speed. You will join the core platform team, a small team that is starting from a blank page. You will design, build and run backend services from day one, and own real parts of the system. Your work will be used by our engineers and by customers in the field. Responsibilities : Build: Design, build and run the backend services that m",
+      "tags": [
+        "R&D"
       ],
+      "source": "Arbeitnow",
+      "posted": "2026-12-18T00:40:28.000Z",
+      "score": 40,
+      "regions": [],
       "sponsorshipFriendly": false,
       "roleRelevant": true,
       "reasons": [
-        "role in title",
-        "seniority mismatch",
-        "region: Europe"
+        "role in title"
       ]
     },
     {
-      "id": "arbeitnow-forward-deployed-software-engineer-internship-paris-france-285976",
-      "title": "Forward Deployed Software Engineer, Internship",
-      "company": "Palantir",
-      "location": "Paris, France",
+      "id": "arbeitnow-software-engineer-c-c-rust-villars-sur-glane-fribourg-213675",
+      "title": "Software Engineer - C/C++/Rust",
+      "company": "Verisign",
+      "location": "Villars-sur-Glâne, Fribourg",
       "remote": false,
-      "url": "https://www.arbeitnow.fr/jobs/companies/palantir/forward-deployed-software-engineer-internship-paris-france-285976",
-      "description": "Le poste Les Forward Deployed Software Engineers (FDSE) travaillent directement avec les clients afin de comprendre rapidement leurs problèmes les plus importants et ainsi concevoir et implémenter des solutions qui vont utiliser leurs données afin de résoudre ces problématiques. Nos clients s’appuient sur les plateformes de Palantir pour certaines de leurs opérations les plus critiques, et les projets débutent souvent par une question ouverte, par exemple : « Comment évaluer le risque d’incendie de forêt et, par conséquent, comment optimiser le réseau électrique ? » ou « Comment évaluer rapidement notre chaîne d’approvisionnement alimentaire et l’adapter afin d’apporter à temps une aide vitale ? » En tant que FDSE, vous appliquez votre capacité à résoudre les problèmes, votre créativité et vos compétences techniques pour aider les organisations à exploiter au mieux leurs données et avoir ainsi un impact réel sur le monde. Vous avez l’opportunité d’obtenir des informations rares et de contribuer à certaines des industries et institutions les plus importantes au monde. &nbsp; La durée du stage est de 6 mois, avec un minimum de 4 mois. Responsabilités principales En tant que stagiaire",
+      "url": "https://www.arbeitnow.ch/jobs/companies/verisign/software-engineer-c-c-rust-villars-sur-glane-fribourg-213675",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Verisign helps enable the security, stability, and resiliency of the internet. We are a trusted provider of internet infrastructure services for the networked world and deliver unmatched performance in domain name system (DNS) services.&amp;nbsp;&lt;/p&gt; &lt;p&gt;We are a mission focused, values driven company where each individual can contribute to building a stronger, more secure internet.&amp;nbsp; We offer a dynamic and flexible work environment with competitive benefits and the ability to grow your career.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;The Team:&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Verisign’s Resolution Engineering team is a high performing, Agile team who builds horizontally scalable, high performance, and highly available systems.&amp;nbsp; As part of the team, you will be responsible for designing and implementing new features for resolution products. You will be writing the software that fundamentally enables the internet to operate at scale. We are seeking a motivated Software Engineer to join our team. The successful candidate will support the design, development, integration, testing, deployment, and maint",
       "tags": [
-        "Delta"
+        "Architecture & Infrastructure"
       ],
       "source": "Arbeitnow",
-      "posted": "2026-12-17T03:06:42.000Z",
+      "posted": "2026-12-17T18:55:32.000Z",
       "score": 40,
-      "regions": [
-        "Europe"
-      ],
+      "regions": [],
       "sponsorshipFriendly": false,
       "roleRelevant": true,
       "reasons": [
-        "role in title",
-        "seniority mismatch",
-        "region: Europe"
+        "role in title"
       ]
     },
     {
-      "id": "arbeitnow-full-stack-engineer-marketplace-toulouse-occitanie-456243",
-      "title": "Full Stack Engineer - Marketplace",
-      "company": "Loftorbital",
-      "location": "Toulouse, Occitanie",
+      "id": "arbeitnow-software-engineer-backend-devops-full-time-dubendorf-20955",
+      "title": "Software Engineer - Backend/DevOps (Full-time)",
+      "company": "Dufour Aerospace",
+      "location": "Dübendorf",
       "remote": false,
-      "url": "https://www.arbeitnow.fr/jobs/companies/loftorbital/full-stack-engineer-marketplace-toulouse-occitanie-456243",
-      "description": "Wanna join the adventure? Within Loft Orbital's AI for Space team, we are building the first marketplace for space-based AI applications: the store where partners publish, deploy, and monetize AI solutions that run on satellites in orbit. Loft Orbital flies other people's payloads and software on standardized satellites. We are hiring the founding developer of that marketplace. You will work directly with the Director of Marketplace to take the platform from MVP to the system behind dozens of partner solutions, on a small team where you own features end-to-end and ship weekly. &nbsp; We’re hiring for one position across multiple locations - you only need to apply once. About this role: Build the Marketplace storefront, partner portal, and admin tooling. Design and implement the APIs and services behind them: catalog, onboarding, entitlements, and metering. Integrate with our mission platform (authentication, workflow triggers, solution deployment) and build connectors for third-party constellations and data providers, including asynchronous flows such as tasking requests, order status, and delivery. Own quality in production: tests, CI/CD, monitoring, and incident response. Must Ha",
+      "url": "https://www.arbeitnow.ch/jobs/companies/dufour-aerospace/software-engineer-backend-devops-full-time-dubendorf-20955",
+      "description": "Dufour Aerospace develops efficient and sustainable aircraft for cargo transportation, logistics, and public safety. We use distributed electric propulsion and hybrid modules to meet the demands of today’s Advanced Air Mobility and medium-sized drone market. We are looking for a passionate Backend Software Engineer to join our team and assist with developing and scaling our aircraft management & control systems. Tasks Create reliable, secure and scalable integration, automation and monitoring backend solutions for our aircrafts’ distributed systems. Support development, testing and flight operations by designing, improving and maintaining continuous integration, automated test and deployment systems in cloud-based environments. Write clean, maintainable code and contribute to the evolution of our aircraft management & control systems. Facilitate a rapid prototyping approach, evolving requirements through real-world exposure. Participate in code reviews, attend team meetings, and contribute to discussions on design patterns and best practices. Steer the packaging, distribution and deployment strategy of the DufourOS. Requirements General: Bachelor’s/Master’s Degree in Computer Scien",
       "tags": [
-        "AI Marketplace"
+        "Software Development"
       ],
       "source": "Arbeitnow",
-      "posted": "2026-12-17T00:08:21.000Z",
+      "posted": "2026-12-17T14:31:33.000Z",
+      "score": 40,
+      "regions": [],
+      "sponsorshipFriendly": false,
+      "roleRelevant": true,
+      "reasons": [
+        "role in title"
+      ]
+    },
+    {
+      "id": "arbeitnow-iam-software-engineer-waardenburg-gelderland-430641",
+      "title": "IAM Software Engineer",
+      "company": "Sitsgroup",
+      "location": "Waardenburg, Gelderland",
+      "remote": false,
+      "url": "https://www.arbeitnow.nl/jobs/companies/sitsgroup/iam-software-engineer-waardenburg-gelderland-430641",
+      "description": "&lt;div class=&quot;sc-1fwbcuw-0 kmPvct&quot;&gt; &lt;div class=&quot;sc-1fwbcuw-0 kmPvct&quot;&gt; &lt;p&gt;&lt;/p&gt; &lt;div class=&quot;sc-1fwbcuw-0 kmPvct&quot;&gt; &lt;div class=&quot;sc-1fwbcuw-0 kmPvct&quot;&gt; &lt;p&gt;&lt;/p&gt; &lt;div class=&quot;sc-1fwbcuw-0 kmPvct&quot;&gt; &lt;div class=&quot;sc-1fwbcuw-0 kmPvct&quot;&gt; &lt;div class=&quot;sc-1fwbcuw-0 kmPvct&quot;&gt; &lt;div class=&quot;sc-1fwbcuw-0 kmPvct&quot;&gt; &lt;p&gt;&lt;/p&gt; &lt;div class=&quot;sc-1fwbcuw-0 kmPvct&quot;&gt; &lt;div class=&quot;sc-1fwbcuw-0 kmPvct&quot;&gt; &lt;div class=&quot;sc-1fwbcuw-0 kmPvct&quot;&gt; &lt;div class=&quot;sc-1fwbcuw-0 kmPvct&quot;&gt; &lt;div class=&quot;sc-1fwbcuw-0 kmPvct&quot;&gt; &lt;div class=&quot;sc-1fwbcuw-0 kmPvct&quot;&gt; &lt;p&gt;&lt;span data-contrast=&quot;none&quot;&gt;As an&lt;span style=&quot;color: rgb(222, 220, 0);&quot;&gt; &lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;color: rgb(222, 220, 0);&quot;&gt;&lt;strong&gt;&lt;span data-contrast=&quot;none&quot;&gt;IAM Software Engineer&lt;/span&gt;&lt;/strong&gt;&lt;/span&gt;&lt;span data-contrast=&quot;none&quot;&gt;, &lt;/span&gt;you’ll focus on Identity Governance and Administration (IGA) solution",
+      "tags": [
+        "Software Development"
+      ],
+      "source": "Arbeitnow",
+      "posted": "2026-12-18T06:55:27.000Z",
+      "score": 40,
+      "regions": [],
+      "sponsorshipFriendly": false,
+      "roleRelevant": true,
+      "reasons": [
+        "role in title"
+      ]
+    },
+    {
+      "id": "arbeitnow-rd-software-engineer-delft-293957",
+      "title": "R&D - Software Engineer",
+      "company": "Quantware",
+      "location": "Delft",
+      "remote": false,
+      "url": "https://www.arbeitnow.nl/jobs/companies/quantware/rd-software-engineer-delft-293957",
+      "description": "About Us QuantWare is building the world’s most powerful quantum processors to solve humanity's greatest challenges. We do this with our unique VIO™ technology, the only QPU architecture that breaks the hardware barriers that have held quantum computing back, unlocking the path to MegaQubit quantum processors. With VIO, we are paving the way for the hyper-scale quantum computers that will change the world. And delivering on that vision demands people who don’t shy away from tackling the hardest challenges of our time. That’s where you come in! We are looking for an R&amp;D Software Engineer to bring production-grade software and data practices into our R&amp;D measurement work. As we scale up VIO, our measurement data, metadata, and codebase are growing fast. You will take our existing measurement software and data practices to the next level, making them robust and maintainable, and building on how we organize data so it supports analysis, yield, and root cause investigations at scale. As channel counts grow, PCMs and test vehicles multiply, and test setups become more varied, you will standardize our experimental workflows so measurement throughput never becomes the bottleneck. Y",
+      "tags": [
+        "Research & Development"
+      ],
+      "source": "Arbeitnow",
+      "posted": "2026-12-17T18:40:16.000Z",
       "score": 40,
       "regions": [],
       "sponsorshipFriendly": false,
@@ -831,18 +820,18 @@
       ]
     },
     {
-      "id": "arbeitnow-ai-software-architect-zurich-264589",
-      "title": "AI Software Architect",
-      "company": "SwissPeak Partners GmbH",
-      "location": "Zurich, Zürich, Switzerland",
+      "id": "arbeitnow-working-student-spaceops-berlin-432432",
+      "title": "Working Student, SpaceOps",
+      "company": "planetlabs",
+      "location": "Berlin",
       "remote": false,
-      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/ai-software-architect-zurich-264589",
-      "description": "We are currently looking for an experienced AI Software Architect to join our client, a world-leading high-end CAE software company, and contribute to the development of its next-generation application platform. You will play a key role in shaping the architecture, engineering standards and development practices required to build and operate scalable AI-powered applications. In this position, you will work closely with product and platform engineering teams, helping them turn machine learning models into maintainable production applications. Combining strong software engineering expertise with a pragmatic architectural mindset, you will establish reusable solutions, improve integration with the AI platform and support teams in making sound technical decisions. Responsibilities &amp; Tasks Define and establish practical application architecture patterns and interfaces for integrating machine learning models, data processing and inference capabilities into product applications. Support product and platform teams in developing scalable, maintainable and production-ready AI-powered applications. Drive cross-team architectural decisions through focused architecture reviews, technical pr",
+      "url": "https://www.arbeitnow.com/jobs/companies/planetlabs/working-student-spaceops-berlin-432432",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;Welcome to Planet. We believe in using space to help life on Earth.&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Planet designs, builds, and operates the largest constellation of imaging satellites in history. This constellation delivers an unprecedented dataset of empirical information via a revolutionary cloud-based platform to authoritative figures in commercial, environmental, and humanitarian sectors. We are both a space company and data company all rolled into one.&lt;/p&gt; &lt;p&gt;Customers and users across the globe use Planet&#39;s data to develop new technologies, drive revenue, power research, and solve our world’s toughest obstacles.&lt;/p&gt; &lt;p&gt;As we control every component of hardware design, manufacturing, data processing, and software engineering, our office is a truly inspiring mix of experts from a variety of domains.&lt;/p&gt; &lt;p&gt;We have a people-centric approach toward culture and community and we strive to iterate in a way that puts our team members first and prepares our company for growth. Join Planet and be a part of our mission to change the way people see the world.&lt;/p&gt; &lt;p&gt;Pl",
       "tags": [
-        "Data & AI"
+        "Space Operations"
       ],
       "source": "Arbeitnow",
-      "posted": "2026-12-16T12:31:33.000Z",
+      "posted": "2026-12-18T06:55:26.000Z",
       "score": 35,
       "regions": [
         "Europe"
@@ -855,113 +844,41 @@
       ]
     },
     {
-      "id": "arbeitnow-software-developer-harderwijk-269897",
-      "title": "Software developer",
-      "company": "Friday Recruitment",
-      "location": "Harderwijk, Gelderland, Nederland",
-      "remote": false,
-      "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/software-developer-harderwijk-269897",
-      "description": "Je vindt hier een korte omschrijving van deze vacature. Nog vragen? Of benieuwd of dit een passende rol voor jou is? Neem contact met ons op! Dit bedrijf bouwt applicaties en koppelingen op basis van Low-code. Als software developer bij dit bedrijf ga je&nbsp;innovatieve onderdelen ontwikkelen die het potentieel van Low-Code nog krachtiger maken. Jij gaat verder waar Low-code stopt.&nbsp;De onderdelen zullen onder andere bestaan uit front-end componenten, API’s en jobs voor geavanceerde algoritmes, die gebruik maken van de kracht van Microsoft Azure. Je gaat werken met moderne technieken, waaronder Docker, Dapr, Cosmos DB en Azure API Management. Je kunt vaak programmeren in .NET (C#) en React (Typescript). Je zult zowel vrijheid als ondersteuning krijgen in je werkzaamheden. Uiteraard besteed je ook aandacht aan de kwaliteit van je code. Dit bedrijf bouwt applicaties en koppelingen op basis van Low-code. Ze helpen bedrijven in het MKB zodat zij zelf applicaties kunnen ontwikkelen en hiermee organisaties kunnen digitaliseren. Dit bedrijf haalt daarmee de drempel weg voor niet-it-ers om bedrijfsapps te bouwen. Jij bent leergierig en gedreven om programmeeruitdagingen zo goed mogelij",
-      "tags": [],
-      "source": "Arbeitnow",
-      "posted": "2026-12-16T21:31:50.000Z",
-      "score": 35,
-      "regions": [
-        "Europe"
-      ],
-      "sponsorshipFriendly": false,
-      "roleRelevant": true,
-      "reasons": [
-        "role in description",
-        "region: Europe"
-      ]
-    },
-    {
-      "id": "arbeitnow-principal-software-engineer-search-infra-elasticsearch-416882",
-      "title": "Principal Software Engineer - Search Infra - Elasticsearch",
-      "company": "Elastic",
+      "id": "arbeitnow-senior-ai-engineer-agentic-ai-business-automation-102739",
+      "title": "Senior AI Engineer – Agentic AI & Business Automation (m/f/d)",
+      "company": "autoscout24",
       "location": "Not specified",
       "remote": false,
-      "url": "https://www.arbeitnow.ch/jobs/companies/elastic/principal-software-engineer-search-infra-elasticsearch-416882",
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data — securing and protecting private information more effectively — Elastic’s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.&lt;/p&gt;&lt;/div&gt;&lt;h3&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;&lt;strong&gt;What is The Role:&lt;/strong&gt;&lt;/span&gt;&lt;/h3&gt; &lt;p&gt;We&#39;re looking for a Principal Software Engineer to join the Elasticsearch - Search Infra team.&amp;nbsp; This globally-distributed team of experienced engineers focuses on delivering a robust and feature-rich search experience, including contributing to improving the search experience in Lucene. This is a principle software engineering role that entail",
-      "tags": [
-        "Platform - Elasticsearch"
-      ],
-      "source": "Arbeitnow",
-      "posted": "2026-12-16T21:55:38.000Z",
-      "score": 25,
-      "regions": [],
-      "sponsorshipFriendly": false,
-      "roleRelevant": true,
-      "reasons": [
-        "role in title",
-        "seniority mismatch"
-      ]
-    },
-    {
-      "id": "arbeitnow-account-director-enterprise-dach-munich-496840",
-      "title": "Account Director, Enterprise (DACH)",
-      "company": "Cognition",
-      "location": "Munich",
-      "remote": false,
-      "url": "https://www.arbeitnow.com/jobs/companies/cognition/account-director-enterprise-dach-munich-496840",
-      "description": "We are an applied AI lab building end-to-end software agents. We're the makers of Devin, the first AI software engineer. Our team is extremely talent-dense. Among our founding team, we have world-class competitive programmers, former founders, and leaders from companies at the cutting edge of AI including Scale AI, Palantir, Cursor, Waymo, Tesla, Lunchclub, Modal, Google DeepMind, and Nuro. Building Devin is just the first step—our hardest challenges still lie ahead. If you’re excited to solve some of the world’s biggest problems and build AI that can reason on real-world tasks, apply to join us. Account Director, Enterprise Munich, Germany About the Role As an Account Director, Enterprise , you will be responsible for sourcing, closing and activating large, established enterprises outside the software industry: companies whose core business is not technology, but whose engineering organizations are ready to be transformed by AI. You will be a crucial contributor to Cognition's revenue growth and Devin's development, while providing critical product feedback to the Cognition team. You'll work closely with the whole Cognition team including engineering, product and go-to-market to a",
-      "tags": [
-        "Sales"
-      ],
-      "source": "Arbeitnow",
-      "posted": "2026-12-17T06:40:13.000Z",
-      "score": 20,
-      "regions": [
-        "Europe"
-      ],
-      "sponsorshipFriendly": false,
-      "roleRelevant": true,
-      "reasons": [
-        "role in description",
-        "seniority mismatch",
-        "region: Europe"
-      ]
-    },
-    {
-      "id": "arbeitnow-account-director-majors-germany-south-austria-dach-munich-391066",
-      "title": "Account Director, Majors - Germany South & Austria (DACH)",
-      "company": "Cognition",
-      "location": "Munich",
-      "remote": false,
-      "url": "https://www.arbeitnow.com/jobs/companies/cognition/account-director-majors-germany-south-austria-dach-munich-391066",
-      "description": "We are an applied AI lab building end-to-end software agents. We're the makers of Devin, the first AI software engineer. Our team is extremely talent-dense. Among our founding team, we have world-class competitive programmers, former founders, and leaders from companies at the cutting edge of AI including Scale AI, Palantir, Cursor, Waymo, Tesla, Lunchclub, Modal, Google DeepMind, and Nuro. Building Devin is just the first step—our hardest challenges still lie ahead. If you’re excited to solve some of the world’s biggest problems and build AI that can reason on real-world tasks, apply to join us. Account Director, Majors Germany South &amp; Austria Munich, Germany About the Role As an Account Director, Majors , you will be responsible for sourcing, closing and activating our largest strategic customers: top Fortune-ranked companies and large strategic enterprises operating at global scale. You will be a crucial contributor to Cognition's revenue growth and Devin's development, while providing critical product feedback to the Cognition team. You'll work closely with the whole Cognition team including engineering, product and go-to-market to accelerate the sales cycle and help build ",
-      "tags": [
-        "Sales"
-      ],
-      "source": "Arbeitnow",
-      "posted": "2026-12-17T06:40:13.000Z",
-      "score": 20,
-      "regions": [
-        "Europe"
-      ],
-      "sponsorshipFriendly": false,
-      "roleRelevant": true,
-      "reasons": [
-        "role in description",
-        "seniority mismatch",
-        "region: Europe"
-      ]
-    },
-    {
-      "id": "arbeitnow-staff-data-engineer-belfast-northern-ireland-284005",
-      "title": "Staff Data Engineer",
-      "company": "Insider",
-      "location": "Belfast, Northern Ireland",
-      "remote": false,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/insider/staff-data-engineer-belfast-northern-ireland-284005",
-      "description": "&lt;p&gt;&lt;strong&gt;Business Insider is hiring a Staff Data Engineer to build and run the pipelines and data models that make trusted data available for analytics, reporting, AI and product use cases. &lt;/strong&gt;Our data platform team builds the pipelines and platforms that help people and systems across the organization use data to make a difference. We value insightful technical decisions, clear communication and people who listen, learn and make space for different perspectives. Business Insider is for people who are driven, optimistic and always looking forward. Our mission is to inspire action through thought-provoking stories. We tell our audience what they want and need to know to improve their lives and the world with storytelling that is accessible, smart, sometimes unexpected, and always helpful. Our team members embody and uphold Business Insider&#39;s three core values: we are all one team, we are effective, and we strive to get better every day.&amp;nbsp;&lt;/p&gt; &lt;p&gt;As a member of Business Insider&#39;s Software Engineering team, you will be part of a diverse, distributed team of talented and experienced technologists working together to build world-clas",
+      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-ai-engineer-agentic-ai-business-automation-102739",
+      "description": "&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;A career driven by you. &lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134233118&amp;quot;:false,&amp;quot;201341983&amp;quot;:0,&amp;quot;335551550&amp;quot;:1,&amp;quot;335551620&amp;quot;:1,&amp;quot;335559685&amp;quot;:0,&amp;quot;335559737&amp;quot;:0,&amp;quot;335559738&amp;quot;:0,&amp;quot;335559739&amp;quot;:160,&amp;quot;335559740&amp;quot;:257}&quot;&gt;Join our AI Accelerators team at AutoScout24 Group, where we turn emerging AI capabilities into real business impact. We are a growing, cross-functional team working at the intersection of software engineering, applied AI, and business transformation.&lt;br&gt;We partner directly with business teams across functions and markets to identify AI opportunities, develop intelligent applications and autonomous agents, and bring them into production – from internal business workflows to customer- and dealer-facing processes. Alongside individual solutions, we are building a shared agentic AI foundation to accelerate development and scale AI across the Group.&lt;br&gt;We value autonomy, curiosity, and entrep",
       "tags": [
         "Engineering"
       ],
       "source": "Arbeitnow",
-      "posted": "2026-12-17T06:55:16.000Z",
-      "score": 20,
+      "posted": "2026-12-18T00:55:22.000Z",
+      "score": 35,
+      "regions": [],
+      "sponsorshipFriendly": false,
+      "roleRelevant": true,
+      "reasons": [
+        "role in description",
+        "seniority fit"
+      ]
+    },
+    {
+      "id": "arbeitnow-product-engineer-tekkr-network-berlin-351488",
+      "title": "Product Engineer - Tekkr Network",
+      "company": "Tekkr",
+      "location": "Berlin",
+      "remote": false,
+      "url": "https://www.arbeitnow.com/jobs/companies/tekkr/product-engineer-tekkr-network-berlin-351488",
+      "description": "Product Engineer, AI Agents (Partner Company, Berlin) About us We run a talent network that hires for fast-growing B2B startups. This role is with one of our Partner companies, an early-stage startup building AI agents that already run in production with enterprise customers. The role As a Product Engineer, you'll turn the founders' vision into a working product and get the first AI agents into the hands of real users. You'll own a lot and work closely every day with the founding team and with customers. What you'll do Talk directly with customers and turn what you learn into product direction and system architecture Ship full-stack features, from user-facing interfaces to the backend logic behind LLM orchestration, agent workflows and data pipelines Solve the hard problems of running LLMs and agents in production: reliability, latency and evaluation Turn prototype code into solid production systems, making deliberate trade-offs between speed and durability Help shape the company's technical vision and product strategy You'll likely thrive here if you Have owned technical projects end to end, from architecture through delivery Move fast early on and raise the quality bar as the pro",
+      "tags": [
+        "Software Development"
+      ],
+      "source": "Arbeitnow",
+      "posted": "2026-12-17T17:30:47.000Z",
+      "score": 35,
       "regions": [
         "Europe"
       ],
@@ -969,24 +886,23 @@
       "roleRelevant": true,
       "reasons": [
         "role in description",
-        "seniority mismatch",
         "region: Europe"
       ]
     },
     {
-      "id": "arbeitnow-regional-sales-director-majors-fsi-uki-london-403045",
-      "title": "Regional Sales Director, Majors - FSI (UKI)",
-      "company": "Cognition",
+      "id": "arbeitnow-affiliate-account-specialist-london-96161",
+      "title": "Affiliate Account Specialist",
+      "company": "Quantum",
       "location": "London",
       "remote": false,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/cognition/regional-sales-director-majors-fsi-uki-london-403045",
-      "description": "We are an applied AI lab building end-to-end software agents. We're the makers of Devin, the first AI software engineer. Our team is extremely talent-dense. Among our founding team, we have world-class competitive programmers, former founders, and leaders from companies at the cutting edge of AI including Scale AI, Palantir, Cursor, Waymo, Tesla, Lunchclub, Modal, Google DeepMind, and Nuro. Building Devin is just the first step—our hardest challenges still lie ahead. If you’re excited to solve some of the world’s biggest problems and build AI that can reason on real-world tasks, apply to join us. Regional Sales Director, Majors FSI London, United Kingdom About the Role We're looking for a Regional Sales Director to lead a team of Account Directors driving net-new and expansion revenue across our largest strategic accounts: top Fortune-ranked companies and large enterprises operating at global scale. This is a player-coach role in a high-ownership environment. You will set strategy, close alongside your team on the largest deals, and build one of the most consequential enterprise sales teams in AI. You will be a key player in the Majors segment, and work in close partnership with De",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/quantum/affiliate-account-specialist-london-96161",
+      "description": "Our Company At Quantum, we connect brands with the right people at the right moment, wherever the decision happens. We do it by understanding intent better than anyone else and building audiences that come back to us direct. Our growth is driven by data-driven affiliate marketing built for performance from day one. Every campaign is measurable, optimised in real time and designed to scale. With in-house tech, full-stack analytics and a compliance-first mindset, we give our partners an edge in regulated and high-growth sectors. We’ve helped ambitious brands grow faster, smarter and globally. The Role Our Affiliate team is growing and we're looking for an Affiliate Account Specialist to join us in London. In this role you will support the day-to-day management, activation, and optimisation of affiliate publishers across the Quantum Network. You will work closely with our Affiliate, Marketing, and Data teams to help drive performance across our core markets, while building strong commercial, analytical, and relationship management skills along the way. You will develop a solid understanding of Quantum's business model, performance metrics, publisher ecosystem, and the markets we opera",
       "tags": [
-        "Sales"
+        "Marketing"
       ],
       "source": "Arbeitnow",
-      "posted": "2026-12-17T06:40:14.000Z",
-      "score": 20,
+      "posted": "2026-12-18T06:40:12.000Z",
+      "score": 35,
       "regions": [
         "Europe"
       ],
@@ -994,24 +910,23 @@
       "roleRelevant": true,
       "reasons": [
         "role in description",
-        "seniority mismatch",
         "region: Europe"
       ]
     },
     {
-      "id": "arbeitnow-regional-sales-director-enterprise-uki-london-2221",
-      "title": "Regional Sales Director, Enterprise (UKI)",
-      "company": "Cognition",
-      "location": "London",
+      "id": "arbeitnow-data-center-warehouse-specialist-harlow-465263",
+      "title": "Data Center Warehouse Specialist",
+      "company": "Nebius",
+      "location": "Harlow",
       "remote": false,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/cognition/regional-sales-director-enterprise-uki-london-2221",
-      "description": "We are an applied AI lab building end-to-end software agents. We're the makers of Devin, the first AI software engineer. Our team is extremely talent-dense. Among our founding team, we have world-class competitive programmers, former founders, and leaders from companies at the cutting edge of AI including Scale AI, Palantir, Cursor, Waymo, Tesla, Lunchclub, Modal, Google DeepMind, and Nuro. Building Devin is just the first step—our hardest challenges still lie ahead. If you’re excited to solve some of the world’s biggest problems and build AI that can reason on real-world tasks, apply to join us. Regional Sales Director, Enterprise London, United Kingdom About the Role We're looking for a Regional Sales Director to lead a team of Account Directors driving net-new and expansion revenue across large, established enterprises: companies whose engineering organizations are ready to be transformed by AI. This is a player-coach role in a high-ownership environment. You will set strategy, close alongside your team on the largest deals, and build one of the most consequential enterprise sales teams in AI. You will be a key player in one of the fastest growing parts of our business, and work",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/data-center-warehouse-specialist-harlow-465263",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Nebius:&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.&lt;/p&gt; &lt;p&gt;Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.&lt;/p&gt; &lt;p&gt;Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&amp;amp;D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&amp;amp;D.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;The role&lt;/strong&gt;&lt;br&gt;As a Data Center Warehouse Specialist, you will manage day-to-day warehouse operations at a Nebius data center. You will receive, store and issue high-value hardware, maintain accurate stock and asset records, and en",
       "tags": [
-        "Sales"
+        "Product & Infrastructure"
       ],
       "source": "Arbeitnow",
-      "posted": "2026-12-17T06:40:14.000Z",
-      "score": 20,
+      "posted": "2026-12-18T03:55:25.000Z",
+      "score": 35,
       "regions": [
         "Europe"
       ],
@@ -1019,48 +934,22 @@
       "roleRelevant": true,
       "reasons": [
         "role in description",
-        "seniority mismatch",
         "region: Europe"
       ]
     },
     {
-      "id": "arbeitnow-regional-sales-director-enterprise-digital-native-benelux-amsterdam-486036",
-      "title": "Regional Sales Director, Enterprise - Digital Native (Benelux)",
-      "company": "Cognition",
-      "location": "Benelux",
+      "id": "arbeitnow-head-of-dc-facility-operations-western-europe-43658",
+      "title": "Head of DC Facility Operations Western Europe",
+      "company": "Nebius",
+      "location": "Not specified",
       "remote": false,
-      "url": "https://www.arbeitnow.nl/jobs/companies/cognition/regional-sales-director-enterprise-digital-native-benelux-amsterdam-486036",
-      "description": "We are an applied AI lab building end-to-end software agents. We're the makers of Devin, the first AI software engineer. Our team is extremely talent-dense. Among our founding team, we have world-class competitive programmers, former founders, and leaders from companies at the cutting edge of AI including Scale AI, Palantir, Cursor, Waymo, Tesla, Lunchclub, Modal, Google DeepMind, and Nuro. Building Devin is just the first step—our hardest challenges still lie ahead. If you’re excited to solve some of the world’s biggest problems and build AI that can reason on real-world tasks, apply to join us. Regional Sales Director, Enterprise Benelux, including Digital Natives Amsterdam, Netherlands About the Role We're looking for a Regional Sales Director to lead a team of Account Directors driving net-new and expansion revenue across large, established enterprises: companies whose engineering organizations are ready to be transformed by AI. This is a player-coach role in a high-ownership environment. You will set strategy, close alongside your team on the largest deals, and build one of the most consequential enterprise sales teams in AI. You will be a key player in one of the fastest grow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/nebius/head-of-dc-facility-operations-western-europe-43658",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Nebius:&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.&lt;/p&gt; &lt;p&gt;Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.&lt;/p&gt; &lt;p&gt;Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&amp;amp;D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&amp;amp;D.&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;_3iDTPbvLZJ renderer-heading-wrapper&quot; data-testid=&quot;renderer-heading-wrapper&quot; data-level=&quot;2&quot;&gt; &lt;h2 id=&quot;The-Role&quot; data-local-id=&quot;42dd3bad8580&quot; data-renderer-start-pos=&quot;117&quot;&gt;The Role&lt;/h2&gt",
       "tags": [
-        "Sales"
+        "Product & Infrastructure"
       ],
       "source": "Arbeitnow",
-      "posted": "2026-12-17T06:40:15.000Z",
-      "score": 20,
-      "regions": [
-        "Europe"
-      ],
-      "sponsorshipFriendly": false,
-      "roleRelevant": true,
-      "reasons": [
-        "role in description",
-        "seniority mismatch",
-        "region: Europe"
-      ]
-    },
-    {
-      "id": "arbeitnow-regional-sales-director-majors-netherlands-benelux-amsterdam-210676",
-      "title": "Regional Sales Director, Majors - Netherlands (Benelux)",
-      "company": "Cognition",
-      "location": "Benelux",
-      "remote": false,
-      "url": "https://www.arbeitnow.nl/jobs/companies/cognition/regional-sales-director-majors-netherlands-benelux-amsterdam-210676",
-      "description": "We are an applied AI lab building end-to-end software agents. We're the makers of Devin, the first AI software engineer. Our team is extremely talent-dense. Among our founding team, we have world-class competitive programmers, former founders, and leaders from companies at the cutting edge of AI including Scale AI, Palantir, Cursor, Waymo, Tesla, Lunchclub, Modal, Google DeepMind, and Nuro. Building Devin is just the first step—our hardest challenges still lie ahead. If you’re excited to solve some of the world’s biggest problems and build AI that can reason on real-world tasks, apply to join us. Regional Sales Director, Majors Netherlands Amsterdam, Netherlands About the Role We're looking for a Regional Sales Director to lead a team of Account Directors driving net-new and expansion revenue across our largest strategic accounts: top Fortune-ranked companies and large enterprises operating at global scale. This is a player-coach role in a high-ownership environment. You will set strategy, close alongside your team on the largest deals, and build one of the most consequential enterprise sales teams in AI. You will be a key player in the Majors segment, and work in close partnership",
-      "tags": [
-        "Sales"
-      ],
-      "source": "Arbeitnow",
-      "posted": "2026-12-17T06:40:15.000Z",
+      "posted": "2026-12-18T03:55:25.000Z",
       "score": 20,
       "regions": [
         "Europe"
