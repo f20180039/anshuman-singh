@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T10:26:26.107Z",
-  "count": 45,
+  "generatedAt": "2026-12-27T10:35:35.609Z",
+  "count": 51,
   "sourcesLive": 3,
   "jobs": [
     {
@@ -78,6 +78,34 @@
       ]
     },
     {
+      "id": "arbeitnow-remote-senior-cloud-software-engineer-bonn-115614",
+      "title": "Senior Cloud Software Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "remote": true,
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-115614",
+      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden einen Senior Cloud Software Engineer (m/w/d). Projektstandort: Bonn/Nürnberg Zeitraum: 8.Februar 2027 bis 30.Juni 2027 Arbeitsmix: 82 Tage Remote/ 8 Tage vor Ort Wichtig: Remote-Arbeit nur in Deutschland möglich Wichtig: Projektsprache in deutsch Wichtig: Bereitschaft zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz DEINE MISSION Bei unserem Kunden werden Anwendungen und Applikationen im Cloud Umfeld bearbeitet. Dazu gehört das Testing, Dokumentation und Erstellen von Schulungsmaterial. Die Aufgaben im Detail: Applikationen auf die ODC Cloud überführen und bereitstellen bzw. ausrollen Erstellung von Test-Cases zum Überprüfen des automatischen Deployments und Validierung bestimmter Software-Features Integration von Testcases in CI/CD-Pipelines in deklarativen Deployments mit Git und Helm Charts Erprobung und Verbesserung von Open und Closed Source Software Durchführen von Code Audits und ggf. B",
+      "tags": [
+        "Customer Cluster Defense & Public Securi",
+        "Remote"
+      ],
+      "source": "Arbeitnow",
+      "posted": "2026-12-27T00:51:44.000Z",
+      "score": 85,
+      "regions": [
+        "Europe",
+        "Remote"
+      ],
+      "sponsorshipFriendly": false,
+      "roleRelevant": true,
+      "reasons": [
+        "role in title",
+        "seniority fit",
+        "region: Europe/Remote",
+        "remote"
+      ]
+    },
+    {
       "id": "remotive-2069746",
       "title": "Tech Lead Full-Stack Rails Engineer",
       "company": "Mitre Media",
@@ -114,6 +142,43 @@
       ]
     },
     {
+      "id": "remoteok-1139530",
+      "title": "Full Stack Software Engineer",
+      "company": "SkyCell AG",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+      "description": "Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma cold-chain visibility that helps temperature-sensitive medicines move safely around the world, to ULD tracking for airlines. You'll own features from refinement to production, across backend and frontend, in a regulated environment where quality and reliability matter. ð Location: We are open to candidates based anywhere within Poland, Spain and Romania, with remote full working available within these countries . Founded in Switzerland in 2012, SkyCell is transforming global pharmaceutical supply chains through a combination of advanced temperature-controlled containers, IoT connectivity, and digital solutions. Our integrated product ecosystem helps leading pharmaceutical companies reduce risk, improve operational efficiency, and ensure the safe delivery of life-saving medicines worldwide. Today, SkyCell operates at the intersection of hardware, software, data, and logistics - combining Swiss engineering excellence with a growing digital platform to shape the future of connected phar",
+      "tags": [
+        "full stack",
+        "dev",
+        "design",
+        "react",
+        "front end",
+        "infosec",
+        "docker",
+        "technical",
+        "customer support",
+        "testing",
+        "marketing",
+        "quality assurance"
+      ],
+      "source": "RemoteOK",
+      "posted": "2026-12-26T00:00:04+00:00",
+      "score": 70,
+      "regions": [
+        "Europe",
+        "Remote"
+      ],
+      "sponsorshipFriendly": false,
+      "roleRelevant": true,
+      "reasons": [
+        "role in title",
+        "region: Europe/Remote",
+        "remote"
+      ]
+    },
+    {
       "id": "remoteok-1139447",
       "title": "Senior Staff Software Engineer (R14418)",
       "company": "Oportun",
@@ -138,6 +203,81 @@
         "seniority fit",
         "seniority mismatch",
         "region: India/Remote",
+        "remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-embedded-software-engineer-munich-136610",
+      "title": "Senior Embedded Software Engineer",
+      "company": "Hypersonica",
+      "location": "Munich",
+      "remote": false,
+      "url": "https://www.arbeitnow.com/jobs/companies/hypersonica/senior-embedded-software-engineer-munich-136610",
+      "description": "Help Build Europe's Hypersonic Capability &nbsp; At Hypersonica , we’re redefining what’s possible in European defence technology. We exist to deliver speed, resilience, and technological independence at a pace that sets a new standard. We are a small, elite team working on problems that matter, and solving them fast. &nbsp; By joining Hypersonica , you’re not stepping into a predefined role. You’re joining a talent dense environment where every individual shapes the direction of the company. Our philosophy is to hire a small number of exceptional people with broad, deep technical capability, strong judgement, and the ability to operate autonomously. &nbsp; We hire for talent, not rigid boxes. This role represents a business need, but the way it evolves will be shaped by the individual. If you’ve achieved what others said was impossible, or you bring a unique combination of skills that doesn’t fit a traditional mould, we want to hear from you. The work you do here directly contributes to Europe’s technological independence. What you'll do Design, develop, and maintain embedded software that runs close to hardware on flight and ground systems. Implement real time software on Embedde",
+      "tags": [
+        "Software"
+      ],
+      "source": "Arbeitnow",
+      "posted": "2026-12-27T03:27:34.000Z",
+      "score": 70,
+      "regions": [
+        "Europe"
+      ],
+      "sponsorshipFriendly": false,
+      "roleRelevant": true,
+      "reasons": [
+        "role in title",
+        "seniority fit",
+        "region: Europe"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-frontend-engineer-react-berlin-145815",
+      "title": "Senior Frontend Engineer - React",
+      "company": "Researchgate",
+      "location": "Berlin",
+      "remote": false,
+      "url": "https://www.arbeitnow.com/jobs/companies/researchgate/senior-frontend-engineer-react-berlin-145815",
+      "description": "ResearchGate is the professional network for scientists and researchers. From climate change and emerging diseases to food security and the responsible development of AI, the challenges facing our world are complex. Still, we’re optimistic about the power of millions of scientists working together to tackle them. We provide scientists with the help and support they need by connecting them to the world’s most active scientific community. We've built a platform that gives the world's scientists the tools and services they need to connect, collaborate, and advance their research. Over 25 million members from 193 countries use ResearchGate to share, discover, and discuss research. Objective of the role We're looking for an enthusiastic frontend engineer with the skills and ability to turn great ideas into reality. You should have an in-depth understanding of current web technologies and front-end development, and be passionate about creating a great user experience. Your input will help us grow and maintain our React front-end. Join a team that encourages you to explore, learn, and go beyond, while seeing your work lead to actionable results. Put your creative problem-solving and devel",
+      "tags": [
+        "Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted": "2026-12-27T03:27:32.000Z",
+      "score": 70,
+      "regions": [
+        "Europe"
+      ],
+      "sponsorshipFriendly": false,
+      "roleRelevant": true,
+      "reasons": [
+        "role in title",
+        "seniority fit",
+        "region: Europe"
+      ]
+    },
+    {
+      "id": "arbeitnow-remote-software-engineer-operations-research-212898",
+      "title": "Software Engineer, Operations Research",
+      "company": "Circuithub",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-operations-research-212898",
+      "description": "About CircuitHub CircuitHub is reshaping electronics manufacturing with The Grid, a factory-scale robotics platform that makes small-batch, high-mix electronics assembly radically more efficient. Think semiconductor-fab precision applied to the chaotic world of prototyping and low-volume production: a 10x throughput improvement in one of the world's most foundational industries. We've raised $45M from top-tier investors including Plural, Y Combinator and Google Ventures, and we're already profitable. Our customers include a major EV maker, a top AI lab and many of the worlds largest companies. The Grid isn't a prototype. It's live, scaling fast and delivering real revenue, and we're building the team that will scale it further. What you'll do CircuitHub builds circuit boards on demand, every order different. Each day thousands of decisions are made: which orders run on which machines, which parts to buy and when, what to promise a customer and what to charge. You'll build the models behind those decisions. Plan the factory. Schedule orders, panels and machines across our factories for throughput and on-time delivery, and know days ahead when we will run out of work or capacity. Mod",
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted": "2026-12-26T21:40:12.000Z",
+      "score": 70,
+      "regions": [
+        "Remote"
+      ],
+      "sponsorshipFriendly": false,
+      "roleRelevant": true,
+      "reasons": [
+        "role in title",
+        "region: Remote",
         "remote"
       ]
     },
@@ -170,18 +310,18 @@
       ]
     },
     {
-      "id": "arbeitnow-senior-software-engineer-golang-engine-berlin-frankfurt-munich-319492",
-      "title": "Senior Software Engineer (GOlang, Engine)",
-      "company": "workato",
-      "location": "Berlin; Frankfurt; Munich",
+      "id": "arbeitnow-senior-backend-software-engineer-uk-london-39621",
+      "title": "Senior Backend Software Engineer (UK)",
+      "company": "Pigment",
+      "location": "London",
       "remote": false,
-      "url": "https://www.arbeitnow.com/jobs/companies/workato/senior-software-engineer-golang-engine-berlin-frankfurt-munich-319492",
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h1 style=&quot;text-align: justify;&quot;&gt;&lt;strong&gt;About Workato&lt;/strong&gt;&lt;/h1&gt; &lt;p style=&quot;text-align: justify;&quot;&gt;Workato is the leading Control and Execution Platform for Enterprise AI – the neutral platform enterprises trust to put AI to work across their business. Workato unifies data, applications, and processes into a single platform so AI can reliably orchestrate business processes in production at enterprise scale. Built on more than a decade of running mission-critical processes for over half the Fortune 500 – including Nasdaq, Cisco, Vodafone, Atlassian, and Lucid Motors – Workato turns over 17,000 enterprise systems AI needs to act on into one governed execution layer. For more information, visit &lt;span style=&quot;color: rgb(255, 120, 232);&quot;&gt;&lt;a style=&quot;color: rgb(255, 120, 232);&quot; href=&quot;https://www.workato.com/&quot; target=&quot;_blank&quot;&gt;workato.com&lt;/a&gt;&lt;/span&gt;&lt;/p&gt; &lt;h1 style=&quot;text-align: justify;&quot;&gt;&lt;strong&gt;Why join us?&lt;/strong&gt;&lt;/h1&gt; &lt;p style=&quot;text-align: justify;&quot;&gt;At Workato, we’re building wha",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/pigment/senior-backend-software-engineer-uk-london-39621",
+      "description": "Join&nbsp;Pigment:&nbsp;The&nbsp;AI&nbsp;Platform&nbsp;Redefining&nbsp;Business&nbsp;Planning &nbsp; Pigment is the AI powered business planning and performance management platform built for agility and scale. We connect people, data, and processes in one intuitive, feature-rich solution, empowering every team—from Finance to HR—to build, adapt, and align strategic plans in real time. &nbsp; Founded&nbsp;in&nbsp;2019,&nbsp;Pigment&nbsp;is&nbsp;one&nbsp;of&nbsp;the&nbsp;fastest growing&nbsp;SaaS&nbsp;companies&nbsp;globally.&nbsp;Industry&nbsp;leaders&nbsp;like&nbsp;Unilever,&nbsp;Snowflake,&nbsp;Siemens,&nbsp;and&nbsp;DPD&nbsp;use&nbsp;Pigment&nbsp;daily&nbsp;to&nbsp;make&nbsp;more&nbsp;informed&nbsp;decisions&nbsp;and&nbsp;confidently&nbsp;navigate&nbsp;any&nbsp;scenario. &nbsp; With&nbsp;a&nbsp;team&nbsp;of&nbsp;500+&nbsp;across&nbsp;Paris,&nbsp;London,&nbsp;New&nbsp;York,&nbsp;San&nbsp;Francisco,&nbsp;and&nbsp;Toronto,&nbsp;we've&nbsp;raised&nbsp;nearly&nbsp;$400M&nbsp;from&nbsp;top-tier&nbsp;investors&nbsp;and&nbsp;were&nbsp;named&nbsp;a&nbsp;Visionary&nbsp;in&nbsp;the&nbsp;2024&nbsp;Gartner®&nbsp;Magic&nbsp;Quadrant™&nbsp;for&nbsp;Financial&nbsp;Planning&nbsp;Software. &nbsp; ",
       "tags": [
-        "Product & Engineering"
+        "Engineering"
       ],
       "source": "Arbeitnow",
-      "posted": "2026-12-25T18:55:28.000Z",
+      "posted": "2026-12-27T03:27:34.000Z",
       "score": 70,
       "regions": [
         "Europe"
@@ -195,30 +335,79 @@
       ]
     },
     {
-      "id": "arbeitnow-senior-fullstack-engineer-scale-london-125077",
-      "title": "Senior Fullstack Engineer, Scale",
-      "company": "Airwallex",
-      "location": "UK - London",
+      "id": "arbeitnow-senior-software-engineer-axon-ai-london-350546",
+      "title": "Senior Software Engineer, Axon AI",
+      "company": "Axon",
+      "location": "London",
       "remote": false,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/airwallex/senior-fullstack-engineer-scale-london-125077",
-      "description": "About Airwallex Airwallex is the AI-native financial operating system for a real-time, intelligent economy. More than 675,000 businesses, including McLaren Racing, Qantas, SHEIN, and TikTok, use us, directly or through our platform partners, to run their financial operations or build and monetize financial products of their own. We started in Melbourne in 2015 to build the infrastructure global commerce runs on. We're the regulated backbone behind global payments: not by accident, but by design. A decade plus, 85+ licenses, and a financial infrastructure spanning North America, Europe, the Middle East, and Asia-Pacific. We're co-headquartered in San Francisco and Singapore, with more than 2,700 people across 27 offices. We hire builders with founder-level energy, people who move fast with good judgment, dig in with real curiosity, and make calls from first principles rather than waiting to be told what to do. Read our operating principles to see it in full. How you'll make impact Own the frontend work for the Scale team, taking responsibility for the design, implementation, and ongoing quality of user-facing experiences across our platform products. You'll work independently on amb",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/axon/senior-software-engineer-axon-ai-london-350546",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h4&gt;&lt;strong&gt;Join Axon and be a Force for Good.&lt;/strong&gt;&lt;/h4&gt; &lt;p&gt;At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out diverse perspectives from our customers, communities and each other.&lt;br&gt;&lt;br&gt;Life at Axon is fast-paced, challenging and meaningful. Here, you’ll take ownership and drive real change. Constantly grow as you work hard for a mission that matters at a company where you matter.&lt;/p&gt;&lt;/div&gt;&lt;h3&gt;Your Impact&lt;/h3&gt; &lt;p&gt;This role is for builders who thrive in 0→1. In Axon’s Global Artificial Intelligence pillar, you’ll build a stealth product with a small team and a big mission: deliver something the market hasn’t seen, and do it with pace.&lt;br&gt;&lt;br&gt;As a Senior Software Engineer I, you’ll lead key areas of the product from concept through launch. You’ll make pragmatic architecture decisions, keep quality high while moving fast, and help the team turn proto",
       "tags": [
-        "Engineering"
+        "Axon EVG_R&D"
       ],
       "source": "Arbeitnow",
-      "posted": "2026-12-26T00:40:15.000Z",
+      "posted": "2026-12-26T18:55:24.000Z",
       "score": 70,
       "regions": [
-        "Singapore",
-        "Europe",
-        "Australia"
+        "Europe"
       ],
       "sponsorshipFriendly": false,
       "roleRelevant": true,
       "reasons": [
         "role in title",
         "seniority fit",
-        "region: Singapore/Europe/Australia"
+        "region: Europe"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-software-engineer-london-489213",
+      "title": "Senior Software Engineer",
+      "company": "Axon",
+      "location": "London",
+      "remote": false,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/axon/senior-software-engineer-london-489213",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h4&gt;&lt;strong&gt;Join Axon and be a Force for Good.&lt;/strong&gt;&lt;/h4&gt; &lt;p&gt;At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out diverse perspectives from our customers, communities and each other.&lt;br&gt;&lt;br&gt;Life at Axon is fast-paced, challenging and meaningful. Here, you’ll take ownership and drive real change. Constantly grow as you work hard for a mission that matters at a company where you matter.&lt;/p&gt;&lt;/div&gt;&lt;h3&gt;Your Impact&lt;/h3&gt; &lt;p&gt;As a senior engineer on the team, you will be intimately involved in architecture decisions that shape this product. You live and breathe cloud services that require high availability and fast, consistent performance.&lt;br&gt;&lt;br&gt;You operate in an AI-first engineering environment, where you leverage advanced AI systems to inform design decisions, accelerate development, and improve system reliability. You are expected to drive adoption of AI-e",
+      "tags": [
+        "Axon EVG_R&D"
+      ],
+      "source": "Arbeitnow",
+      "posted": "2026-12-26T18:55:24.000Z",
+      "score": 70,
+      "regions": [
+        "Europe"
+      ],
+      "sponsorshipFriendly": false,
+      "roleRelevant": true,
+      "reasons": [
+        "role in title",
+        "seniority fit",
+        "region: Europe"
+      ]
+    },
+    {
+      "id": "arbeitnow-full-stack-software-engineer-paris-289487",
+      "title": "Full Stack Software Engineer",
+      "company": "Infinit",
+      "location": "Paris",
+      "remote": false,
+      "url": "https://www.arbeitnow.fr/jobs/companies/infinit/full-stack-software-engineer-paris-289487",
+      "description": "Job Title: &nbsp;Full Stack Software Engineer Type: Full-time Location: Paris &nbsp; What about us? &nbsp; Launched in 2023, INFINIT is a fast-growing fintech scale-up operating in multiple countries across Europe and Americas. &nbsp; At INFINIT we are on a mission to reshape the future of SMEs with AI at the forefront. Our all-in-one operating system has banking at its core, and empowers small business owners and their teams to seamlessly manage and optimize every aspect of their business with AI agents. &nbsp; By focussing on specific industries, INFINIT delivers tailored, high-value solutions, while building innovative AI products to further unlock significant growth opportunities for our customers. INFINIT operates globally, with ambitions to further expand its footprint to redefine the fintech landscape for SMEs worldwide. &nbsp; Join us on the INFINIT journey as we revolutionise the SME economy and drive meaningful impact through innovation 🚀&nbsp; &nbsp; The Role &nbsp; We are hiring a Full Stack Software Engineer to drive our product development cycle. This role is built on the philosophy that the best engineers don't just write code, they build solutions. Your primary res",
+      "tags": [
+        "Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted": "2026-12-26T12:07:29.000Z",
+      "score": 70,
+      "regions": [
+        "Europe",
+        "Remote"
+      ],
+      "sponsorshipFriendly": false,
+      "roleRelevant": true,
+      "reasons": [
+        "role in title",
+        "region: Europe/Remote",
+        "remote"
       ]
     },
     {
@@ -247,43 +436,18 @@
       ]
     },
     {
-      "id": "arbeitnow-senior-software-engineer-product-engineering-zurich-405040",
-      "title": "Senior Software Engineer - Product Engineering",
-      "company": "Intonate",
-      "location": "Zurich HQ",
+      "id": "arbeitnow-senior-frontend-engineer-technical-lead-amsterdam-192036",
+      "title": "Senior Frontend Engineer / Technical Lead",
+      "company": "Athora Netherlands",
+      "location": "Amsterdam, Noord-Holland, Nederland",
       "remote": false,
-      "url": "https://www.arbeitnow.ch/jobs/companies/intonate/senior-software-engineer-product-engineering-zurich-405040",
-      "description": "About Us intonate is redefining how administrative work in healthcare gets done. Not built for clinicians, built with them. Our AI-native platform lets medical professionals move faster, complete administrative tasks more efficiently, and operate with greater precision. We cut through complexity and focus on building end-to-end integrated workflows that operate in sync with the existing healthcare software and hardware landscape. 1000+ organisations and doctors trust us in their day-by-day clinical work life. We've scaled to 3.5M+ patient session per year with a team operating from Switzerland, and continue to expand across Europe. If you're driven by impact, pace, and raising the bar, we'd love to speak with you. The Role We are looking for a strong Software Engineer to join our team and help build the technical foundations of intonate. As an early member of our engineering team, you will have significant technical ownership and autonomy. This is an opportunity to shape our product, architecture, and engineering practices from an early stage. We are looking for engineers who thrive on end-to-end execution, from concept to deployment, in a fast-paced environment. You'll work closel",
+      "url": "https://www.arbeitnow.nl/jobs/companies/athora-netherlands/senior-frontend-engineer-technical-lead-amsterdam-192036",
+      "description": "Wil jij niet alleen bouwen aan frontendoplossingen, maar ook richting geven aan hoe we onze websites en digitale platformen de komende jaren ontwikkelen? Wat je over ons moet weten? Wij zijn Athora Netherlands, een verzekeringsbedrijf met de bekende merken Zwitserleven en Reaal. Wij houden ons voornamelijk bezig met pensioenen en levensverzekeringen op de Nederlandse markt. Dat doen wij als onderdeel van een Europese groep met vestigingen in Ierland, het Verenigd Koninkrijk, België, Duitsland en Italië. Wij zijn een sterk bedrijf met ruim één miljoen klanten en wij willen de komende jaren doorgroeien tot een van de belangrijkste spelers in de snel veranderende pensioenmarkt. Daarom zoeken wij mensen die niet terugdeinzen voor verandering, die van aanpakken weten, die de ambitie hebben om resultaten neer te zetten en die daarom het beste uit zichzelf en hun team weten te halen. Slimmer samen, noemen wij dat. Wat ga je doen? Voor ons Websites &amp; Portals Platform team zoeken we een ervaren frontend engineer die technisch leiderschap combineert met sterke hands-on kennis van Angular. Iemand die vooruitkijkt, een frontend visie en roadmap kan neerzetten en andere teams kan meenemen i",
       "tags": [
-        "Engineering"
+        "Technology"
       ],
       "source": "Arbeitnow",
-      "posted": "2026-12-24T12:40:18.000Z",
-      "score": 70,
-      "regions": [
-        "Europe"
-      ],
-      "sponsorshipFriendly": false,
-      "roleRelevant": true,
-      "reasons": [
-        "role in title",
-        "seniority fit",
-        "region: Europe"
-      ]
-    },
-    {
-      "id": "arbeitnow-senior-software-engineer-platform-zurich-14619",
-      "title": "Senior Software Engineer - Platform",
-      "company": "Intonate",
-      "location": "Zurich HQ",
-      "remote": false,
-      "url": "https://www.arbeitnow.ch/jobs/companies/intonate/senior-software-engineer-platform-zurich-14619",
-      "description": "About Us intonate is redefining how administrative work in healthcare gets done. Not built for clinicians, built with them. Our AI-native platform lets medical professionals move faster, complete administrative tasks more efficiently, and operate with greater precision. We cut through complexity and focus on building end-to-end integrated workflows that operate in sync with the existing healthcare software and hardware landscape. 1000+ organisations and doctors trust us in their day-by-day clinical work life. We've scaled to 3.5M+ patient session per year with a team operating from Switzerland, and continue to expand across Europe. If you're driven by impact, pace, and raising the bar, we'd love to speak with you. The Role We are looking for a strong Software Engineer to join our team and help build the technical foundations of intonate. As an early member of our engineering team, you will have significant technical ownership and autonomy. This is an opportunity to shape our product, architecture, and engineering practices from an early stage. We are looking for engineers who thrive on end-to-end execution, from concept to deployment, in a fast-paced environment. You'll work closel",
-      "tags": [
-        "Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted": "2026-12-24T12:40:18.000Z",
+      "posted": "2026-12-26T09:31:33.000Z",
       "score": 70,
       "regions": [
         "Europe"
@@ -430,18 +594,40 @@
       ]
     },
     {
-      "id": "arbeitnow-software-engineer-london-29130",
-      "title": "Software Engineer",
-      "company": "ABC Industries",
-      "location": "London",
+      "id": "arbeitnow-embedded-software-engineer-munich-182695",
+      "title": "Embedded Software Engineer",
+      "company": "Hypersonica",
+      "location": "Munich",
       "remote": false,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/abc-industries/software-engineer-london-29130",
-      "description": "We’re a company with the culture and spirit of a fast-moving, disruptive tech company. We’re very much like other tech companies, but better: fairer, easier to use and designed to demystify tech for everyone. We employ more than 2000 people across the UK. Our technologists are at the very heart of our company and enjoy working in a fast-paced environment that is all about building things, creating new stuff, and disruptive technology that keeps us on the cutting edge of fintech. We empower you to make decisions regardless of what your primary responsibilities may be, innovation and collaboration will be at the core of everything you do. Help is never far away in our open culture, you will find support in your team and from across the business, we are in this together! We don't ask that you have experience in all of this, but if you do, that's great! Java, which makes up the majority of our backend codebase AWS &amp; GCP - we're cloud-native Microservice based architecture Kubernetes (EKS) TeamCity for CI / CD (lots of team are releasing code 15-20 times per day!) Terraform and Grafana Benefits: • 25 days holiday • An extra day’s holiday for your birthday • Annual leave is increased",
+      "url": "https://www.arbeitnow.com/jobs/companies/hypersonica/embedded-software-engineer-munich-182695",
+      "description": "What you'll do Design, develop, and maintain embedded software that runs close to hardware on flight and ground systems. Implement real time software on Embedded Linux, RTOS, or bare metal platforms, with a focus on determinism, reliability, and performance. Develop and maintain low level drivers, interfaces, and middleware for sensors, actuators, and avionics hardware. Write high quality C and/or C++ code that meets the demands of safety critical, high performance systems. Work closely with electronics, avionics, and systems engineers to co-design hardware and software interfaces. Support integration, debugging, and testing on real hardware, including bring up, fault isolation, and performance tuning. Where useful, leverage model based design and code generation (e.g. MATLAB/Simulink) to accelerate development and reduce error. Contribute to FPGA adjacent development or VHDL based workflows where they interface with embedded software. Who you are An embedded software engineer with 3+ years’ experience working close to hardware in aerospace, defence, or similarly demanding systems. Comfortable developing on Embedded Linux, RTOS, or bare-metal platforms, with a strong intuition for ",
       "tags": [
-        "Engineering"
+        "Software"
       ],
       "source": "Arbeitnow",
-      "posted": "2026-12-26T03:09:29.000Z",
+      "posted": "2026-12-27T03:27:34.000Z",
+      "score": 55,
+      "regions": [],
+      "sponsorshipFriendly": false,
+      "roleRelevant": true,
+      "reasons": [
+        "role in title",
+        "seniority fit"
+      ]
+    },
+    {
+      "id": "arbeitnow-software-engineer-ml-ops-london-27369",
+      "title": "Software Engineer, ML Ops",
+      "company": "Cohere",
+      "location": "London",
+      "remote": false,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/cohere/software-engineer-ml-ops-london-27369",
+      "description": "Who are we? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that. We obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a team of researchers, engineers, designers, and more, who are all passionate about their craft. We are a global technology company headquartered in Toronto with key offices in London, New York City, San Francisco, Montreal, Paris, Berlin and Seoul. Join us! Why this team? Internal Infrastructure builds the infrastructure and tools used to train, evaluate, and serve Cohere's foundation models. You will work with AI researchers and ML engineers on stability, scalability, and observability. The work accelerates the models behind Cohere's platform, North. You will own the developer platform researcher",
+      "tags": [
+        "Engineering & Infra"
+      ],
+      "source": "Arbeitnow",
+      "posted": "2026-12-27T03:40:13.000Z",
       "score": 55,
       "regions": [
         "Europe"
@@ -450,6 +636,58 @@
       "roleRelevant": true,
       "reasons": [
         "role in title",
+        "region: Europe"
+      ]
+    },
+    {
+      "id": "arbeitnow-staff-software-engineer-london-446092",
+      "title": "Staff Software Engineer",
+      "company": "Axon",
+      "location": "London",
+      "remote": false,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/axon/staff-software-engineer-london-446092",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h4&gt;&lt;strong&gt;Join Axon and be a Force for Good.&lt;/strong&gt;&lt;/h4&gt; &lt;p&gt;At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out diverse perspectives from our customers, communities and each other.&lt;br&gt;&lt;br&gt;Life at Axon is fast-paced, challenging and meaningful. Here, you’ll take ownership and drive real change. Constantly grow as you work hard for a mission that matters at a company where you matter.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;Your Impact&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;You are a Staff Software Engineer with experience building large-scale software applications and distributed systems. In this role, you will help shape the technical direction for DEMS, a mission-critical product area where reliability, security, and usability matter deeply. You will collaborate with other senior and staff engineers, engineering managers, product managers, and designers to solve complex customer problems an",
+      "tags": [
+        "2012 Sensors - DEMS"
+      ],
+      "source": "Arbeitnow",
+      "posted": "2026-12-26T18:55:24.000Z",
+      "score": 55,
+      "regions": [
+        "Europe"
+      ],
+      "sponsorshipFriendly": false,
+      "roleRelevant": true,
+      "reasons": [
+        "role in title",
+        "seniority fit",
+        "seniority mismatch",
+        "region: Europe"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-staff-software-engineer-data-platform-london-13820",
+      "title": "Senior/Staff Software Engineer, Data Platform",
+      "company": "Evervault",
+      "location": "London",
+      "remote": false,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/evervault/senior-staff-software-engineer-data-platform-london-13820",
+      "description": "About Evervault Evervault offers modular payments infrastructure for companies building their own payments stack. We keep raw card data off your systems, cut PCI compliance work, improve acceptance, mitigate fraud and chargebacks and decrease your cost of payments, so you keep full control. Trusted by Ramp, Rippling, Modern Treasury and Overwolf; Series B, led by Ribbit Capital. Role Overview You’ll be the first engineer dedicated to our data platform, and you’ll design and build it largely from scratch. You’ll own the platform that collects our event data, models it, and serves it to customers with roughly 15-second freshness, including building our time-series foundations. This is a senior, hands-on role: you’ll set the architecture, write most of the code and set the bar for the data team that grows around you. You’ll work closely with our VP of Engineering, Product and our leadership team. Product decides which data products to build; you own how they’re built and what the data can support. What You’ll Be Doing Designing and building real-time ingestion for three sources: events our platform already emits, new instrumentation in our product, and data our customers send us Rebui",
+      "tags": [
+        "Product & Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted": "2026-12-26T18:40:14.000Z",
+      "score": 55,
+      "regions": [
+        "Europe"
+      ],
+      "sponsorshipFriendly": false,
+      "roleRelevant": true,
+      "reasons": [
+        "role in title",
+        "seniority fit",
+        "seniority mismatch",
         "region: Europe"
       ]
     },
@@ -478,28 +716,6 @@
       ]
     },
     {
-      "id": "arbeitnow-senior-full-stack-engineer-paris-387739",
-      "title": "Senior full stack engineer",
-      "company": "Nabla",
-      "location": "Paris office",
-      "remote": false,
-      "url": "https://www.arbeitnow.fr/jobs/companies/nabla/senior-full-stack-engineer-paris-387739",
-      "description": "The best of AI at the service of healthcare Nabla’s phenomenal traction is the result of 3 years of diligent product development. Led by former Meta AI Research engineers, our team has consistently anticipated how AI can revolutionize healthcare delivery. Our Machine Learning team continually leverages the latest advancements to unlock AI’s full potential in healthcare. Yann LeCun, Meta’s ex-Chief AI Scientist and Turing award winner, is an advisor to Nabla. He’s now focused on AMI Labs, with whom we have a close partnership. Engineering at Nabla Engineering at Nabla is lean, fast-moving, and deeply technical. Our teams span machine learning, native desktop applications, and platform infrastructure to deliver AI into clinical settings reliably and at scale. Your team At Nabla, product development is led jointly by Engineering and Product and organized into cross-functional squads, each focused on a specific product area. Squads bring together product managers, designers, engineers of different profiles, and domain experts, and operate with a high level of ownership. As a Full-stack Engineer, you'll join one of these squads and contribute end to end to a specific part of the product",
-      "tags": [
-        "Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted": "2026-12-25T12:40:27.000Z",
-      "score": 55,
-      "regions": [],
-      "sponsorshipFriendly": false,
-      "roleRelevant": true,
-      "reasons": [
-        "role in title",
-        "seniority fit"
-      ]
-    },
-    {
       "id": "arbeitnow-software-engineer-web-crawling-zurich-56042",
       "title": "Software Engineer, Web Crawling",
       "company": "Exa",
@@ -522,150 +738,6 @@
       "reasons": [
         "role in title",
         "region: Singapore/Europe"
-      ]
-    },
-    {
-      "id": "arbeitnow-software-engineer-product-zurich-117351",
-      "title": "Software Engineer - Product",
-      "company": "Intonate",
-      "location": "Zurich HQ",
-      "remote": false,
-      "url": "https://www.arbeitnow.ch/jobs/companies/intonate/software-engineer-product-zurich-117351",
-      "description": "About Us intonate is redefining how administrative work in healthcare gets done. Not built for clinicians, built with them. Our AI-native platform lets medical professionals move faster, complete administrative tasks more efficiently, and operate with greater precision. We cut through complexity and focus on building end-to-end integrated workflows that operate in sync with the existing healthcare software and hardware landscape. 1000+ organisations and doctors trust us in their day-by-day clinical work life. We've scaled to 3.5M+ patient session per year with a team operating from Switzerland, and continue to expand across Europe. If you're driven by impact, pace, and raising the bar, we'd love to speak with you. The Role We are looking for a strong Software Engineer to join our team and help build the technical foundations of intonate. As an early member of our engineering team, you will have significant technical ownership and autonomy. This is an opportunity to shape our product, architecture, and engineering practices from an early stage. We are looking for engineers who thrive on end-to-end execution, from concept to deployment, in a fast-paced environment. You'll work closel",
-      "tags": [
-        "Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted": "2026-12-24T12:40:18.000Z",
-      "score": 55,
-      "regions": [
-        "Europe"
-      ],
-      "sponsorshipFriendly": false,
-      "roleRelevant": true,
-      "reasons": [
-        "role in title",
-        "region: Europe"
-      ]
-    },
-    {
-      "id": "arbeitnow-software-engineer-platform-zurich-202223",
-      "title": "Software Engineer - Platform",
-      "company": "Intonate",
-      "location": "Zurich HQ",
-      "remote": false,
-      "url": "https://www.arbeitnow.ch/jobs/companies/intonate/software-engineer-platform-zurich-202223",
-      "description": "About Us intonate is redefining how administrative work in healthcare gets done. Not built for clinicians, built with them. Our AI-native platform lets medical professionals move faster, complete administrative tasks more efficiently, and operate with greater precision. We cut through complexity and focus on building end-to-end integrated workflows that operate in sync with the existing healthcare software and hardware landscape. 1000+ organisations and doctors trust us in their day-by-day clinical work life. We've scaled to 3.5M+ patient session per year with a team operating from Switzerland, and continue to expand across Europe. If you're driven by impact, pace, and raising the bar, we'd love to speak with you. The Role We are looking for a strong Software Engineer to join our team and help build the technical foundations of intonate. As an early member of our engineering team, you will have significant technical ownership and autonomy. This is an opportunity to shape our product, architecture, and engineering practices from an early stage. We are looking for engineers who thrive on end-to-end execution, from concept to deployment, in a fast-paced environment. You'll work closel",
-      "tags": [
-        "Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted": "2026-12-24T12:40:18.000Z",
-      "score": 55,
-      "regions": [
-        "Europe"
-      ],
-      "sponsorshipFriendly": false,
-      "roleRelevant": true,
-      "reasons": [
-        "role in title",
-        "region: Europe"
-      ]
-    },
-    {
-      "id": "arbeitnow-software-engineer-product-engineering-zurich-235189",
-      "title": "Software Engineer - Product Engineering",
-      "company": "Intonate",
-      "location": "Zurich HQ",
-      "remote": false,
-      "url": "https://www.arbeitnow.ch/jobs/companies/intonate/software-engineer-product-engineering-zurich-235189",
-      "description": "About Us intonate is redefining how administrative work in healthcare gets done. Not built for clinicians, built with them. Our AI-native platform lets medical professionals move faster, complete administrative tasks more efficiently, and operate with greater precision. We cut through complexity and focus on building end-to-end integrated workflows that operate in sync with the existing healthcare software and hardware landscape. 1000+ organisations and doctors trust us in their day-by-day clinical work life. We've scaled to 3.5M+ patient session per year with a team operating from Switzerland, and continue to expand across Europe. If you're driven by impact, pace, and raising the bar, we'd love to speak with you. The Role We are looking for a strong Software Engineer to join our team and help build the technical foundations of intonate. As an early member of our engineering team, you will have significant technical ownership and autonomy. This is an opportunity to shape our product, architecture, and engineering practices from an early stage. We are looking for engineers who thrive on end-to-end execution, from concept to deployment, in a fast-paced environment. You'll work closel",
-      "tags": [
-        "Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted": "2026-12-24T12:40:18.000Z",
-      "score": 55,
-      "regions": [
-        "Europe"
-      ],
-      "sponsorshipFriendly": false,
-      "roleRelevant": true,
-      "reasons": [
-        "role in title",
-        "region: Europe"
-      ]
-    },
-    {
-      "id": "arbeitnow-ai-software-engineer-zurich-371332",
-      "title": "AI Software Engineer",
-      "company": "Intonate",
-      "location": "Zurich HQ",
-      "remote": false,
-      "url": "https://www.arbeitnow.ch/jobs/companies/intonate/ai-software-engineer-zurich-371332",
-      "description": "About Us intonate is redefining how administrative work in healthcare gets done. Not built for clinicians, built with them. Our AI-native platform lets medical professionals move faster, complete administrative tasks more efficiently, and operate with greater precision. We cut through complexity and focus on building end-to-end integrated workflows that operate in sync with the existing healthcare software and hardware landscape. 1000+ organisations and doctors trust us in their day-by-day clinical work life. We've scaled to 3.5M+ patient session per year with a team operating from Switzerland, and continue to expand across Europe. If you're driven by impact, pace, and raising the bar, we'd love to speak with you. The Role We are looking for a strong Software Engineer to join our team and help build the technical foundations of intonate. As an early member of our engineering team, you will have significant technical ownership and autonomy. This is an opportunity to shape our product, architecture, and engineering practices from an early stage. We are looking for engineers who thrive on end-to-end execution, from concept to deployment, in a fast-paced environment. You'll work closel",
-      "tags": [
-        "Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted": "2026-12-24T12:40:18.000Z",
-      "score": 55,
-      "regions": [
-        "Europe"
-      ],
-      "sponsorshipFriendly": false,
-      "roleRelevant": true,
-      "reasons": [
-        "role in title",
-        "region: Europe"
-      ]
-    },
-    {
-      "id": "arbeitnow-fullstack-engineer-product-engineering-zurich-146666",
-      "title": "Fullstack Engineer - Product Engineering",
-      "company": "Intonate",
-      "location": "Zurich HQ",
-      "remote": false,
-      "url": "https://www.arbeitnow.ch/jobs/companies/intonate/fullstack-engineer-product-engineering-zurich-146666",
-      "description": "About Us intonate is redefining how administrative work in healthcare gets done. Not built for clinicians, built with them. Our AI-native platform lets medical professionals move faster, complete administrative tasks more efficiently, and operate with greater precision. We cut through complexity and focus on building end-to-end integrated workflows that operate in sync with the existing healthcare software and hardware landscape. 1000+ organisations and doctors trust us in their day-by-day clinical work life. We've scaled to 3.5M+ patient session per year with a team operating from Switzerland, and continue to expand across Europe. If you're driven by impact, pace, and raising the bar, we'd love to speak with you. The Role We are looking for a strong Software Engineer to join our team and help build the technical foundations of intonate. As an early member of our engineering team, you will have significant technical ownership and autonomy. This is an opportunity to shape our product, architecture, and engineering practices from an early stage. We are looking for engineers who thrive on end-to-end execution, from concept to deployment, in a fast-paced environment. You'll work closel",
-      "tags": [
-        "Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted": "2026-12-24T12:40:18.000Z",
-      "score": 55,
-      "regions": [
-        "Europe"
-      ],
-      "sponsorshipFriendly": false,
-      "roleRelevant": true,
-      "reasons": [
-        "role in title",
-        "region: Europe"
-      ]
-    },
-    {
-      "id": "arbeitnow-software-engineer-zurich-298234",
-      "title": "Software Engineer",
-      "company": "Intonate",
-      "location": "Zurich HQ",
-      "remote": false,
-      "url": "https://www.arbeitnow.ch/jobs/companies/intonate/software-engineer-zurich-298234",
-      "description": "About Us intonate is redefining how administrative work in healthcare gets done. Not built for clinicians, built with them. Our AI-native platform lets medical professionals move faster, complete administrative tasks more efficiently, and operate with greater precision. We cut through complexity and focus on building end-to-end integrated workflows that operate in sync with the existing healthcare software and hardware landscape. 1000+ organisations and doctors trust us in their day-by-day clinical work life. We've scaled to 3.5M+ patient session per year with a team operating from Switzerland, and continue to expand across Europe. If you're driven by impact, pace, and raising the bar, we'd love to speak with you. The Role We are looking for a strong Software Engineer to join our team and help build the technical foundations of intonate. As an early member of our engineering team, you will have significant technical ownership and autonomy. This is an opportunity to shape our product, architecture, and engineering practices from an early stage. We are looking for engineers who thrive on end-to-end execution, from concept to deployment, in a fast-paced environment. You'll work closel",
-      "tags": [
-        "Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted": "2026-12-24T12:40:18.000Z",
-      "score": 55,
-      "regions": [
-        "Europe"
-      ],
-      "sponsorshipFriendly": false,
-      "roleRelevant": true,
-      "reasons": [
-        "role in title",
-        "region: Europe"
       ]
     },
     {
@@ -836,6 +908,32 @@
       ]
     },
     {
+      "id": "arbeitnow-group-financial-accountant-uk-36171",
+      "title": "Group Financial Accountant",
+      "company": "Circuithub",
+      "location": "UK",
+      "remote": false,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/circuithub/group-financial-accountant-uk-36171",
+      "description": "About CircuitHub CircuitHub is reshaping electronics manufacturing with The Grid, a factory-scale robotics platform that makes small-batch, high-mix electronics assembly radically more efficient. Think semiconductor-fab precision applied to the chaotic world of prototyping and low-volume production: a 10x throughput improvement in one of the world's most foundational industries. We've raised $45M from top-tier investors including Plural, Y Combinator and Google Ventures, and we're already profitable. Our customers include a major EV maker, a top AI lab and many of the worlds largest companies. The Grid isn't a prototype. It's live, scaling fast and delivering real revenue, and we're building the team that will scale it further. Remote within the UK, or from our offices in London or Cambridge if you prefer. The opportunity CircuitHub is trying to solve a difficult problem: why can software engineers iterate almost instantly while hardware engineers can still wait weeks or months to manufacture a new design? The company was founded by engineers who had experienced that frustration first-hand. What began as software to make ordering electronics easier has evolved into a much more ambi",
+      "tags": [
+        "Finance"
+      ],
+      "source": "Arbeitnow",
+      "posted": "2026-12-26T21:40:12.000Z",
+      "score": 50,
+      "regions": [
+        "Europe",
+        "Remote"
+      ],
+      "sponsorshipFriendly": false,
+      "roleRelevant": true,
+      "reasons": [
+        "role in description",
+        "region: Europe/Remote",
+        "remote"
+      ]
+    },
+    {
       "id": "arbeitnow-robotics-operations-specialist-paris-207797",
       "title": "Robotics Operations Specialist",
       "company": "Mistral.ai",
@@ -953,27 +1051,6 @@
       ]
     },
     {
-      "id": "arbeitnow-software-engineer-net-woerden-54303",
-      "title": "Software Engineer (.NET)",
-      "company": "CCS Connects",
-      "location": "Woerden, Utrecht, Nederland",
-      "remote": false,
-      "url": "https://www.arbeitnow.nl/jobs/companies/ccs-connects/software-engineer-net-woerden-54303",
-      "description": "Your Mission As a Software Engineer at CCS, you'll play a key role in our modernization journey—bridging legacy systems with future-ready solutions. You’ll help deliver innovative, high-quality software that transforms how our clients operate. Modernization is not just about adopting new technologies—it’s about continuously improving how we build, learn, and grow. You love experimenting, learning by doing, and inspiring others to raise the bar. What You’ll Do You’ll join a team focused on modernizing our insurance back-office systems—critical components in our clients' ecosystems. Your main focus will be on SureCore , our next-gen solution that works in tandem with Level , our trusted legacy platform. This hybrid approach lets us evolve system functionality domain by domain. You enjoy working at the intersection of old and new tech, and you thrive on technical challenges that require creativity and collaboration. Your Skills &amp; Experience &nbsp; Must-have: &nbsp; Strong experience with .NET Hands-on knowledge of Domain-Driven Design (DDD) Comfortable with Docker and container orchestration Proficient in GitHub for version control and collaboration Familiar with both relational a",
-      "tags": [
-        "Development"
-      ],
-      "source": "Arbeitnow",
-      "posted": "2026-12-25T06:31:33.000Z",
-      "score": 40,
-      "regions": [],
-      "sponsorshipFriendly": false,
-      "roleRelevant": true,
-      "reasons": [
-        "role in title"
-      ]
-    },
-    {
       "id": "remoteok-1139457",
       "title": "System Software Integration and CI Engineer",
       "company": "NVIDIA",
@@ -1022,18 +1099,112 @@
       ]
     },
     {
-      "id": "arbeitnow-data-center-it-technician-bethune-pas-de-calais-72397",
-      "title": "Data Center IT Technician",
-      "company": "Nebius",
-      "location": "Béthune, Pas-de-Calais",
+      "id": "arbeitnow-ppc-lead-london-486064",
+      "title": "PPC Lead",
+      "company": "Quantum",
+      "location": "London",
       "remote": false,
-      "url": "https://www.arbeitnow.fr/jobs/companies/nebius/data-center-it-technician-bethune-pas-de-calais-72397",
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Nebius:&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.&lt;/p&gt; &lt;p&gt;Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.&lt;/p&gt; &lt;p&gt;Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&amp;amp;D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&amp;amp;D.&lt;/p&gt;&lt;/div&gt;&lt;h2 id=&quot;The-role&quot; data-local-id=&quot;80d45579-1cba-4db0-88d1-b0bb724adb6f&quot; data-renderer-start-pos=&quot;150&quot;&gt;The role&lt;/h2&gt; &lt;p data-renderer-start-pos=&quot;160&quot; data-local-id=&quot;5b80ae5e-400b-40bd-9688-ef163b8c0340&quot;&gt;We’",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/quantum/ppc-lead-london-486064",
+      "description": "Our Company At Quantum, we connect brands with the right people at the right moment, wherever the decision happens. We do it by understanding intent better than anyone else and building audiences that come back to us direct. Our growth is driven by data-driven affiliate marketing built for performance from day one. Every campaign is measurable, optimised in real time and designed to scale. With in-house tech, full-stack analytics and a compliance-first mindset, we give our partners an edge in regulated and high-growth sectors. We’ve helped ambitious brands grow faster, smarter and globally. The Role Our Performance Marketing team is growing! We’re looking for a PPC Lead to join our team in London. In this role you will own paid search and display performance across our iGaming and Rewards brands, managing an external PPC agency while remaining hands-on enough to audit, restructure and optimise accounts directly. You will be highly analytical with a proven ability to make data-driven decisions in a fast-paced environment. Key Responsibilities Develop and execute the PPC strategy for our aggregator brands, ensuring the channel delivers the required volume and ROI across Google Ads an",
       "tags": [
-        "Infrastructure"
+        "Marketing"
       ],
       "source": "Arbeitnow",
-      "posted": "2026-12-25T15:55:34.000Z",
+      "posted": "2026-12-27T03:40:13.000Z",
+      "score": 35,
+      "regions": [
+        "Europe"
+      ],
+      "sponsorshipFriendly": false,
+      "roleRelevant": true,
+      "reasons": [
+        "role in description",
+        "region: Europe"
+      ]
+    },
+    {
+      "id": "arbeitnow-product-manager-cdi-paris-theodo-retailtech-163109",
+      "title": "Product Manager - CDI Paris - Theodo RetailTech",
+      "company": "Theodo",
+      "location": "Paris",
+      "remote": false,
+      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/product-manager-cdi-paris-theodo-retailtech-163109",
+      "description": "L’histoire du groupe Theodo et son succès Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le développement et le déploiement de produits digitaux ingénieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identité Numérique - en tirant parti du meilleur de la technologie et de l’approche Lean. &nbsp; Theodo connait une croissance exceptionnelle depuis 15 ans : nos équipes rassemblent plus de 750 Theodoers, principalement des Software Engineers, passionnés de technologie et d’amélioration continue. En 2025, le groupe Theodo génère 100M€ de CA. &nbsp; La practice RetailTech regroupe nos clients du retail et de l'e-commerce : des acteurs qui transforment l'expérience d'achat de millions d'utilisateurs, en magasin comme en ligne. Elle rassemble les équipes produit, tech et design qui les accompagnent au quotidien sur des programmes à fort enjeu business.&nbsp; &nbsp; C'est un domaine en pleine structuration : on y construit la communauté produit, on outille le staffing, on anime les rituels collectifs (all-hands, dojos) et on contribue aux avant-ventes pour faire grandie le portefeuille.&nbsp; Tes futures missions : En tant que P",
+      "tags": [
+        "Product Management"
+      ],
+      "source": "Arbeitnow",
+      "posted": "2026-12-26T12:07:29.000Z",
+      "score": 35,
+      "regions": [
+        "Europe"
+      ],
+      "sponsorshipFriendly": false,
+      "roleRelevant": true,
+      "reasons": [
+        "role in description",
+        "region: Europe"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-avaloq-credit-developer-basel-62131",
+      "title": "Senior Avaloq Credit Developer",
+      "company": "SwissPeak Partners GmbH",
+      "location": "Basel, Basel-Stadt, Switzerland",
+      "remote": false,
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-avaloq-credit-developer-basel-62131",
+      "description": "A private bank in Basel is looking for an experienced Avaloq developer for its credit area, on a permanent, full-time basis. You work on the credit set-up in the core banking system and on its connections to surrounding systems, and you act as a technical contact for colleagues in IT, operations and the business. The role suits someone with solid Avaloq development experience and a first background in credit. What you will do Design, build and maintain credit functionality in Avaloq for mortgages, loans and collaterals. Make margin and loan-to-value calculations, and the workflows around them, more efficient. Adapt and extend the standard Avaloq credit modules to the bank's needs, and develop and maintain the interfaces to connected systems. Analyse and fix production incidents, and support operations and service teams as an expert contact. Support test phases and go-lives of credit changes, and act as the link between IT, operations and the business on credit topics. What you bring A university or university of applied sciences degree in IT or business informatics, or a comparable qualification. Five years of Avaloq development work in practice, plus Avaloq Certified Professional ",
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted": "2026-12-26T15:31:29.000Z",
+      "score": 35,
+      "regions": [],
+      "sponsorshipFriendly": false,
+      "roleRelevant": true,
+      "reasons": [
+        "role in description",
+        "seniority fit"
+      ]
+    },
+    {
+      "id": "arbeitnow-pcb-design-engineer-80-100-ruthi-249400",
+      "title": "PCB DESIGN ENGINEER 80-100% (m/f/d)",
+      "company": "Veratron AG",
+      "location": "Rüthi, Sankt Gallen, Schweiz",
+      "remote": false,
+      "url": "https://www.arbeitnow.ch/jobs/companies/veratron-ag/pcb-design-engineer-80-100-ruthi-249400",
+      "description": "Wer wir sind Wir sind die Veratron AG - ein weltweit operierendes Entwicklungs- und Produktionsunternehmen, welches seit dem Jahr 1972 anspruchsvolle und innovative Instrumentierungen für Fahrzeuge aller Art vertreibt. Angefangen mit Geschwindigkeits- und Drehzahlmessern für Personenwagen über Motorrad- und Fahrradtachos, Sensoren, Steuermodule und weitere spannende Produkte ist die Veratron AG heute das Kompetenzzentrum für Elektronik-Systeme mit Schwerpunkt auf den Märkten Sonderfahrzeuge und Freizeitschifffahrt. Im Hinblick auf eine bevorstehende Pensionierung suchen wir Verstärkung im Rahmen unserer langfristigen Nachfolgeplanung. In einem kleinen, engagierten Team gestaltest du unsere Leiterplattendesigns von der ersten Idee bis zur Serienreife aktiv mit. Du erstellst Schaltpläne und Layouts, pflegst unsere ECAD-Daten und Libraries und stellst die notwendigen Produktionsunterlagen bereit. Dabei arbeitest du selbstständig an deinen Projekten mit dem Hardware- und Mechanik-Ingenieur sowie der Produktion zusammen und koordinierst bei Bedarf auch externe Layout-Partner. YOUR PLAYGROUND Entwicklung und Design von Leiterplatten inklusive Schaltplan- und Layouterstellung mittels ECAD",
+      "tags": [
+        "Electrical & Software Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted": "2026-12-26T09:31:33.000Z",
+      "score": 35,
+      "regions": [
+        "Europe"
+      ],
+      "sponsorshipFriendly": false,
+      "roleRelevant": true,
+      "reasons": [
+        "role in description",
+        "region: Europe"
+      ]
+    },
+    {
+      "id": "arbeitnow-engineering-manager-mammography-amsterdam-rotterdam-15224",
+      "title": "Engineering Manager, Mammography",
+      "company": "DeepHealth",
+      "location": "Amsterdam / Rotterdam, Noord-Holland, Netherlands",
+      "remote": false,
+      "url": "https://www.arbeitnow.nl/jobs/companies/deephealth/engineering-manager-mammography-amsterdam-rotterdam-15224",
+      "description": "Job Summary The Engineering Manager, Mammography leads the engineering team behind Mammo Dx, DeepHealth's FDA- and CE-cleared breast cancer detection AI for 2D mammography and 3D tomosynthesis, within the Clinical AI organization that brings together engineering, AI, clinical, and regulatory teams across the US and Europe. The role also acts as Technical Delivery Manager for the team, owning delivery of every release from plan to production. Working with the Mammo product lead, QRC, and US teams, the Engineering Manager, Mammography ensures the right software reaches the right sites on time, with the quality a medical device requires. The role reports to the Software Engineering Manager, Clinical AI Devices. Essential Duties and Responsibilities Team Leadership &amp; Development Lead and mentor a team of 3 to 4 engineers; support their technical and professional growth. Set clear goals, run regular 1:1s and performance reviews, and give constructive feedback. Recruit, onboard and retain great engineers. Foster a culture of ownership, quality and continuous improvement. Release &amp; Delivery Management (TDM) Own the Mammo release plan jointly with the product lead: scope, sizing, m",
+      "tags": [
+        "R&D"
+      ],
+      "source": "Arbeitnow",
+      "posted": "2026-12-26T15:31:28.000Z",
       "score": 35,
       "regions": [
         "Europe"
@@ -1116,6 +1287,31 @@
       ]
     },
     {
+      "id": "arbeitnow-member-of-technical-staff-platform-london-139124",
+      "title": "Member of Technical Staff, Platform",
+      "company": "True Talent Solutions Partners",
+      "location": "London",
+      "remote": false,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/member-of-technical-staff-platform-london-139124",
+      "description": "About the Role Join a growing engineering team building an AI-powered research platform that helps organizations understand customers and make better decisions. This role combines product-focused work with platform engineering and end-to-end ownership of complex technical challenges. What You'll Do Build analysis and insights capabilities, including chat functionality within the platform. Develop incentives, recruitment features, and tools for self-serve workflows, lists, and panels. Contribute to the product experience, overall platform design, and design systems. Collaborate with product and design partners on product-heavy initiatives. Build and improve platform capabilities, including distributed systems and APIs. What We're Looking For At least 2 years of full-time software engineering experience, with 2 to 8 years in full-stack or platform engineering. Strong TypeScript proficiency and experience working with distributed systems. Experience building platform systems or product features from 0 to 1. A track record of engineering progression at a fast-growing, early-stage company and experience on a strong, collaborative engineering team. Founder-like ownership and comfort work",
+      "tags": [
+        "Client Roles"
+      ],
+      "source": "Arbeitnow",
+      "posted": "2026-12-27T03:40:14.000Z",
+      "score": 20,
+      "regions": [
+        "Europe"
+      ],
+      "sponsorshipFriendly": false,
+      "roleRelevant": true,
+      "reasons": [
+        "role in description",
+        "seniority mismatch",
+        "region: Europe"
+      ]
+    },
+    {
       "id": "arbeitnow-experienced-data-engineer-paris-247755",
       "title": "Experienced Data Engineer",
       "company": "Backmarket",
@@ -1134,28 +1330,6 @@
       "roleRelevant": true,
       "reasons": [
         "role in description"
-      ]
-    },
-    {
-      "id": "arbeitnow-principal-java-engineer-distributed-systems-serverless-elasticsearch-147626",
-      "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
-      "company": "Elastic",
-      "location": "Not specified",
-      "remote": false,
-      "url": "https://www.arbeitnow.ch/jobs/companies/elastic/principal-java-engineer-distributed-systems-serverless-elasticsearch-147626",
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data — securing and protecting private information more effectively — Elastic’s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.&lt;/p&gt;&lt;/div&gt;&lt;h3&gt;&lt;strong&gt;What Is The Role:&lt;/strong&gt;&lt;/h3&gt; &lt;p&gt;We are on the lookout for a &lt;strong&gt;Principal Software Engineer&lt;/strong&gt;&lt;span style=&quot;margin: 0px; padding: 0px;&quot;&gt;&lt;strong&gt; &lt;/strong&gt;&lt;/span&gt;to join our &lt;strong&gt;Elasticsearch - Distributed Systems team &lt;/strong&gt;and focus on how Elasticsearch provides scale, performance, and resilience, especially in the context of our Serverless offering. You will be tackling d",
-      "tags": [
-        "Platform - Elasticsearch"
-      ],
-      "source": "Arbeitnow",
-      "posted": "2026-12-24T12:55:21.000Z",
-      "score": 5,
-      "regions": [],
-      "sponsorshipFriendly": false,
-      "roleRelevant": true,
-      "reasons": [
-        "role in description",
-        "seniority mismatch"
       ]
     }
   ]
